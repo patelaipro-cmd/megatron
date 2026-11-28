@@ -1,0 +1,87 @@
+collecte_le,event_id,ligue,division,coup_envoi,domicile,exterieur,equipe,formation,joueur,joueur_id,poste,statut,source
+2026-11-28T22:49:55+00:00,401933722,usa.1,USA,2026-11-28T23:30:00+00:00,FC Cincinnati,Nashville SC,FC Cincinnati,3-4-1-2,Miles Robinson,249768,D,titulaire,espn
+2026-11-28T22:49:55+00:00,401933722,usa.1,USA,2026-11-28T23:30:00+00:00,FC Cincinnati,Nashville SC,FC Cincinnati,3-4-1-2,Samuel Gidi,363908,M,remplacant,espn
+2026-11-28T22:49:55+00:00,401933722,usa.1,USA,2026-11-28T23:30:00+00:00,FC Cincinnati,Nashville SC,FC Cincinnati,3-4-1-2,Gerardo Valenzuela,362895,M,remplacant,espn
+2026-11-28T22:49:55+00:00,401933722,usa.1,USA,2026-11-28T23:30:00+00:00,FC Cincinnati,Nashville SC,FC Cincinnati,3-4-1-2,Julian Malatini,309487,D,titulaire,espn
+2026-11-28T22:49:55+00:00,401933722,usa.1,USA,2026-11-28T23:30:00+00:00,FC Cincinnati,Nashville SC,FC Cincinnati,3-4-1-2,Pavel Bucha,279180,M,titulaire,espn
+2026-11-28T22:49:55+00:00,401933722,usa.1,USA,2026-11-28T23:30:00+00:00,FC Cincinnati,Nashville SC,FC Cincinnati,3-4-1-2,Evander,86436,M,titulaire,espn
+2026-11-28T22:49:55+00:00,401933722,usa.1,USA,2026-11-28T23:30:00+00:00,FC Cincinnati,Nashville SC,FC Cincinnati,3-4-1-2,Ender Echenique,361138,F,remplacant,espn
+2026-11-28T22:49:55+00:00,401933722,usa.1,USA,2026-11-28T23:30:00+00:00,FC Cincinnati,Nashville SC,FC Cincinnati,3-4-1-2,David Doudera,343937,M,titulaire,espn
+2026-11-28T22:49:55+00:00,401933722,usa.1,USA,2026-11-28T23:30:00+00:00,FC Cincinnati,Nashville SC,FC Cincinnati,3-4-1-2,Roman Celentano,315972,G,titulaire,espn
+2026-11-28T22:49:55+00:00,401933722,usa.1,USA,2026-11-28T23:30:00+00:00,FC Cincinnati,Nashville SC,FC Cincinnati,3-4-1-2,Tom Barlow,249926,F,titulaire,espn
+2026-11-28T22:49:55+00:00,401933722,usa.1,USA,2026-11-28T23:30:00+00:00,FC Cincinnati,Nashville SC,FC Cincinnati,3-4-1-2,Alvas Powell,159296,D,remplacant,espn
+2026-11-28T22:49:55+00:00,401933722,usa.1,USA,2026-11-28T23:30:00+00:00,FC Cincinnati,Nashville SC,FC Cincinnati,3-4-1-2,José Andrés Martínez,287014,M,remplacant,espn
+2026-11-28T22:49:55+00:00,401933722,usa.1,USA,2026-11-28T23:30:00+00:00,FC Cincinnati,Nashville SC,FC Cincinnati,3-4-1-2,Andrei Chirila,399987,D,remplacant,espn
+2026-11-28T22:49:55+00:00,401933722,usa.1,USA,2026-11-28T23:30:00+00:00,FC Cincinnati,Nashville SC,FC Cincinnati,3-4-1-2,Ayoub Jabbari,305664,F,remplacant,espn
+2026-11-28T22:49:55+00:00,401933722,usa.1,USA,2026-11-28T23:30:00+00:00,FC Cincinnati,Nashville SC,FC Cincinnati,3-4-1-2,Obinna Nwobodo,275106,M,titulaire,espn
+2026-11-28T22:49:55+00:00,401933722,usa.1,USA,2026-11-28T23:30:00+00:00,FC Cincinnati,Nashville SC,FC Cincinnati,3-4-1-2,Kenji Mboma Dem,388854,F,remplacant,espn
+2026-11-28T22:49:55+00:00,401933722,usa.1,USA,2026-11-28T23:30:00+00:00,FC Cincinnati,Nashville SC,FC Cincinnati,3-4-1-2,Tyrell Malacia,259863,D,titulaire,espn
+2026-11-28T22:49:55+00:00,401933722,usa.1,USA,2026-11-28T23:30:00+00:00,FC Cincinnati,Nashville SC,FC Cincinnati,3-4-1-2,Kévin Denkey,251694,F,titulaire,espn
+2026-11-28T22:49:55+00:00,401933722,usa.1,USA,2026-11-28T23:30:00+00:00,FC Cincinnati,Nashville SC,FC Cincinnati,3-4-1-2,Kyle Smith,236641,D,titulaire,espn
+2026-11-28T22:49:55+00:00,401933722,usa.1,USA,2026-11-28T23:30:00+00:00,FC Cincinnati,Nashville SC,FC Cincinnati,3-4-1-2,Evan Louro,242975,G,remplacant,espn
+2026-11-28T22:49:55+00:00,401933722,usa.1,USA,2026-11-28T23:30:00+00:00,FC Cincinnati,Nashville SC,Nashville SC,4-2-3-1,Brian Schwake,296695,G,titulaire,espn
+2026-11-28T22:49:55+00:00,401933722,usa.1,USA,2026-11-28T23:30:00+00:00,FC Cincinnati,Nashville SC,Nashville SC,4-2-3-1,Maxwell Woledzi,290031,D,titulaire,espn
+2026-11-28T22:49:55+00:00,401933722,usa.1,USA,2026-11-28T23:30:00+00:00,FC Cincinnati,Nashville SC,Nashville SC,4-2-3-1,Jeisson Palacios,167061,D,titulaire,espn
+2026-11-28T22:49:55+00:00,401933722,usa.1,USA,2026-11-28T23:30:00+00:00,FC Cincinnati,Nashville SC,Nashville SC,4-2-3-1,Andy Nájar,146355,D,titulaire,espn
+2026-11-28T22:49:55+00:00,401933722,usa.1,USA,2026-11-28T23:30:00+00:00,FC Cincinnati,Nashville SC,Nashville SC,4-2-3-1,Reed Baker-Whiting,304120,D,titulaire,espn
+2026-11-28T22:49:55+00:00,401933722,usa.1,USA,2026-11-28T23:30:00+00:00,FC Cincinnati,Nashville SC,Nashville SC,4-2-3-1,Matthew Corcoran,318341,M,titulaire,espn
+2026-11-28T22:49:55+00:00,401933722,usa.1,USA,2026-11-28T23:30:00+00:00,FC Cincinnati,Nashville SC,Nashville SC,4-2-3-1,Cristian Espinoza,73200,M,titulaire,espn
+2026-11-28T22:49:55+00:00,401933722,usa.1,USA,2026-11-28T23:30:00+00:00,FC Cincinnati,Nashville SC,Nashville SC,4-2-3-1,Elias Saad,323950,M,titulaire,espn
+2026-11-28T22:49:55+00:00,401933722,usa.1,USA,2026-11-28T23:30:00+00:00,FC Cincinnati,Nashville SC,Nashville SC,4-2-3-1,Hany Mukhtar,174548,M,titulaire,espn
+2026-11-28T22:49:55+00:00,401933722,usa.1,USA,2026-11-28T23:30:00+00:00,FC Cincinnati,Nashville SC,Nashville SC,4-2-3-1,Patrick Yazbek,315524,M,titulaire,espn
+2026-11-28T22:49:55+00:00,401933722,usa.1,USA,2026-11-28T23:30:00+00:00,FC Cincinnati,Nashville SC,Nashville SC,4-2-3-1,Sam Surridge,227627,F,titulaire,espn
+2026-11-28T22:49:55+00:00,401933722,usa.1,USA,2026-11-28T23:30:00+00:00,FC Cincinnati,Nashville SC,Nashville SC,4-2-3-1,Joe Willis,156217,M,remplacant,espn
+2026-11-28T22:49:55+00:00,401933722,usa.1,USA,2026-11-28T23:30:00+00:00,FC Cincinnati,Nashville SC,Nashville SC,4-2-3-1,Ahmed Qasim,313976,F,remplacant,espn
+2026-11-28T22:49:55+00:00,401933722,usa.1,USA,2026-11-28T23:30:00+00:00,FC Cincinnati,Nashville SC,Nashville SC,4-2-3-1,Josh Bauer,266454,D,remplacant,espn
+2026-11-28T22:49:55+00:00,401933722,usa.1,USA,2026-11-28T23:30:00+00:00,FC Cincinnati,Nashville SC,Nashville SC,4-2-3-1,Warren Madrigal,310068,F,remplacant,espn
+2026-11-28T22:49:55+00:00,401933722,usa.1,USA,2026-11-28T23:30:00+00:00,FC Cincinnati,Nashville SC,Nashville SC,4-2-3-1,Shakur Mohammed,325936,M,remplacant,espn
+2026-11-28T22:49:55+00:00,401933722,usa.1,USA,2026-11-28T23:30:00+00:00,FC Cincinnati,Nashville SC,Nashville SC,4-2-3-1,Daniel Lovitz,201353,D,remplacant,espn
+2026-11-28T22:49:55+00:00,401933722,usa.1,USA,2026-11-28T23:30:00+00:00,FC Cincinnati,Nashville SC,Nashville SC,4-2-3-1,Bryan Acosta,201136,M,remplacant,espn
+2026-11-28T22:49:55+00:00,401933722,usa.1,USA,2026-11-28T23:30:00+00:00,FC Cincinnati,Nashville SC,Nashville SC,4-2-3-1,Jack Maher,255501,D,remplacant,espn
+2026-11-28T22:49:55+00:00,401933722,usa.1,USA,2026-11-28T23:30:00+00:00,FC Cincinnati,Nashville SC,Nashville SC,4-2-3-1,Edvard Tagseth,290109,M,remplacant,espn
+2026-11-28T22:49:55+00:00,401936353,arg.1,ARG,2026-11-28T23:00:00+00:00,Vélez Sarsfield,Independiente,Vélez Sarsfield,4-2-3-1,Tomás Marchiori,216697,G,titulaire,espn
+2026-11-28T22:49:55+00:00,401936353,arg.1,ARG,2026-11-28T23:00:00+00:00,Vélez Sarsfield,Independiente,Vélez Sarsfield,4-2-3-1,Lisandro Magallán,195714,CD-L,titulaire,espn
+2026-11-28T22:49:55+00:00,401936353,arg.1,ARG,2026-11-28T23:00:00+00:00,Vélez Sarsfield,Independiente,Vélez Sarsfield,4-2-3-1,Thiago Silvero,387781,CD-R,titulaire,espn
+2026-11-28T22:49:55+00:00,401936353,arg.1,ARG,2026-11-28T23:00:00+00:00,Vélez Sarsfield,Independiente,Vélez Sarsfield,4-2-3-1,Elias Gomez,196592,LB,titulaire,espn
+2026-11-28T22:49:55+00:00,401936353,arg.1,ARG,2026-11-28T23:00:00+00:00,Vélez Sarsfield,Independiente,Vélez Sarsfield,4-2-3-1,Joaquín García,213346,RB,titulaire,espn
+2026-11-28T22:49:55+00:00,401936353,arg.1,ARG,2026-11-28T23:00:00+00:00,Vélez Sarsfield,Independiente,Vélez Sarsfield,4-2-3-1,Diego Valdés,70983,AM,titulaire,espn
+2026-11-28T22:49:55+00:00,401936353,arg.1,ARG,2026-11-28T23:00:00+00:00,Vélez Sarsfield,Independiente,Vélez Sarsfield,4-2-3-1,Claudio Baeza,177279,LM,titulaire,espn
+2026-11-28T22:49:55+00:00,401936353,arg.1,ARG,2026-11-28T23:00:00+00:00,Vélez Sarsfield,Independiente,Vélez Sarsfield,4-2-3-1,Rodrigo Aliendro,172387,RM,titulaire,espn
+2026-11-28T22:49:55+00:00,401936353,arg.1,ARG,2026-11-28T23:00:00+00:00,Vélez Sarsfield,Independiente,Vélez Sarsfield,4-2-3-1,Ronaldo Martínez,252617,F,titulaire,espn
+2026-11-28T22:49:55+00:00,401936353,arg.1,ARG,2026-11-28T23:00:00+00:00,Vélez Sarsfield,Independiente,Vélez Sarsfield,4-2-3-1,Manuel Lanzini,149381,AM-L,titulaire,espn
+2026-11-28T22:49:55+00:00,401936353,arg.1,ARG,2026-11-28T23:00:00+00:00,Vélez Sarsfield,Independiente,Vélez Sarsfield,4-2-3-1,Matías Pellegrini,276287,AM-R,titulaire,espn
+2026-11-28T22:49:55+00:00,401936353,arg.1,ARG,2026-11-28T23:00:00+00:00,Vélez Sarsfield,Independiente,Vélez Sarsfield,4-2-3-1,Leo Cristaldo,402586,D,remplacant,espn
+2026-11-28T22:49:55+00:00,401936353,arg.1,ARG,2026-11-28T23:00:00+00:00,Vélez Sarsfield,Independiente,Vélez Sarsfield,4-2-3-1,Jano Gordon,387780,D,remplacant,espn
+2026-11-28T22:49:55+00:00,401936353,arg.1,ARG,2026-11-28T23:00:00+00:00,Vélez Sarsfield,Independiente,Vélez Sarsfield,4-2-3-1,Simon Prima,3129788,F,remplacant,espn
+2026-11-28T22:49:55+00:00,401936353,arg.1,ARG,2026-11-28T23:00:00+00:00,Vélez Sarsfield,Independiente,Vélez Sarsfield,4-2-3-1,Lautaro Piola,3109149,F,remplacant,espn
+2026-11-28T22:49:55+00:00,401936353,arg.1,ARG,2026-11-28T23:00:00+00:00,Vélez Sarsfield,Independiente,Vélez Sarsfield,4-2-3-1,Benjamin Moyano,421206,G,remplacant,espn
+2026-11-28T22:49:55+00:00,401936353,arg.1,ARG,2026-11-28T23:00:00+00:00,Vélez Sarsfield,Independiente,Vélez Sarsfield,4-2-3-1,Facundo Sanguinetti,309411,G,remplacant,espn
+2026-11-28T22:49:55+00:00,401936353,arg.1,ARG,2026-11-28T23:00:00+00:00,Vélez Sarsfield,Independiente,Vélez Sarsfield,4-2-3-1,Matías Arias,407157,F,remplacant,espn
+2026-11-28T22:49:55+00:00,401936353,arg.1,ARG,2026-11-28T23:00:00+00:00,Vélez Sarsfield,Independiente,Vélez Sarsfield,4-2-3-1,Tomás Nosei Cordero,5334025,M,remplacant,espn
+2026-11-28T22:49:55+00:00,401936353,arg.1,ARG,2026-11-28T23:00:00+00:00,Vélez Sarsfield,Independiente,Vélez Sarsfield,4-2-3-1,Thiago Aguirre,422210,F,remplacant,espn
+2026-11-28T22:49:55+00:00,401936353,arg.1,ARG,2026-11-28T23:00:00+00:00,Vélez Sarsfield,Independiente,Vélez Sarsfield,4-2-3-1,Luca Feler,419308,M,remplacant,espn
+2026-11-28T22:49:55+00:00,401936353,arg.1,ARG,2026-11-28T23:00:00+00:00,Vélez Sarsfield,Independiente,Vélez Sarsfield,4-2-3-1,Thiago Villalba,3126435,M,remplacant,espn
+2026-11-28T22:49:55+00:00,401936353,arg.1,ARG,2026-11-28T23:00:00+00:00,Vélez Sarsfield,Independiente,Vélez Sarsfield,4-2-3-1,Dilan Godoy,402596,F,remplacant,espn
+2026-11-28T22:49:55+00:00,401936353,arg.1,ARG,2026-11-28T23:00:00+00:00,Vélez Sarsfield,Independiente,Independiente,4-2-3-1,Santiago Mele,203067,G,titulaire,espn
+2026-11-28T22:49:55+00:00,401936353,arg.1,ARG,2026-11-28T23:00:00+00:00,Vélez Sarsfield,Independiente,Independiente,4-2-3-1,Juan Migue Arrayago,3112633,CD-L,titulaire,espn
+2026-11-28T22:49:55+00:00,401936353,arg.1,ARG,2026-11-28T23:00:00+00:00,Vélez Sarsfield,Independiente,Independiente,4-2-3-1,Sebastian Valdez,236681,CD-R,titulaire,espn
+2026-11-28T22:49:55+00:00,401936353,arg.1,ARG,2026-11-28T23:00:00+00:00,Vélez Sarsfield,Independiente,Independiente,4-2-3-1,Nahuel Banegas,292059,LB,titulaire,espn
+2026-11-28T22:49:55+00:00,401936353,arg.1,ARG,2026-11-28T23:00:00+00:00,Vélez Sarsfield,Independiente,Independiente,4-2-3-1,Leonardo Godoy,187848,RB,titulaire,espn
+2026-11-28T22:49:55+00:00,401936353,arg.1,ARG,2026-11-28T23:00:00+00:00,Vélez Sarsfield,Independiente,Independiente,4-2-3-1,Maximiliano Meza,172539,AM,titulaire,espn
+2026-11-28T22:49:55+00:00,401936353,arg.1,ARG,2026-11-28T23:00:00+00:00,Vélez Sarsfield,Independiente,Independiente,4-2-3-1,Iván Marcone,127893,LM,titulaire,espn
+2026-11-28T22:49:55+00:00,401936353,arg.1,ARG,2026-11-28T23:00:00+00:00,Vélez Sarsfield,Independiente,Independiente,4-2-3-1,Mateo Pérez,317219,RM,titulaire,espn
+2026-11-28T22:49:55+00:00,401936353,arg.1,ARG,2026-11-28T23:00:00+00:00,Vélez Sarsfield,Independiente,Independiente,4-2-3-1,Felipe Tempone,420706,F,titulaire,espn
+2026-11-28T22:49:55+00:00,401936353,arg.1,ARG,2026-11-28T23:00:00+00:00,Vélez Sarsfield,Independiente,Independiente,4-2-3-1,Josias Palais,414360,AM-L,titulaire,espn
+2026-11-28T22:49:55+00:00,401936353,arg.1,ARG,2026-11-28T23:00:00+00:00,Vélez Sarsfield,Independiente,Independiente,4-2-3-1,Santiago Montiel,307331,AM-R,titulaire,espn
+2026-11-28T22:49:55+00:00,401936353,arg.1,ARG,2026-11-28T23:00:00+00:00,Vélez Sarsfield,Independiente,Independiente,4-2-3-1,Ruben Martinez,361260,M,remplacant,espn
+2026-11-28T22:49:55+00:00,401936353,arg.1,ARG,2026-11-28T23:00:00+00:00,Vélez Sarsfield,Independiente,Independiente,4-2-3-1,Facundo Lionel Cruz,3112632,M,remplacant,espn
+2026-11-28T22:49:55+00:00,401936353,arg.1,ARG,2026-11-28T23:00:00+00:00,Vélez Sarsfield,Independiente,Independiente,4-2-3-1,Juan Fedorco,293381,D,remplacant,espn
+2026-11-28T22:49:55+00:00,401936353,arg.1,ARG,2026-11-28T23:00:00+00:00,Vélez Sarsfield,Independiente,Independiente,4-2-3-1,Imanol Machuca,285040,F,remplacant,espn
+2026-11-28T22:49:55+00:00,401936353,arg.1,ARG,2026-11-28T23:00:00+00:00,Vélez Sarsfield,Independiente,Independiente,4-2-3-1,Rodrigo Rey,154747,G,remplacant,espn
+2026-11-28T22:49:55+00:00,401936353,arg.1,ARG,2026-11-28T23:00:00+00:00,Vélez Sarsfield,Independiente,Independiente,4-2-3-1,Franco Calderon,285042,D,remplacant,espn
+2026-11-28T22:49:55+00:00,401936353,arg.1,ARG,2026-11-28T23:00:00+00:00,Vélez Sarsfield,Independiente,Independiente,4-2-3-1,Iván Morales,242437,G,remplacant,espn
+2026-11-28T22:49:55+00:00,401936353,arg.1,ARG,2026-11-28T23:00:00+00:00,Vélez Sarsfield,Independiente,Independiente,4-2-3-1,Lautaro Millán,384667,M,remplacant,espn
+2026-11-28T22:49:55+00:00,401936353,arg.1,ARG,2026-11-28T23:00:00+00:00,Vélez Sarsfield,Independiente,Independiente,4-2-3-1,Tomás Parmo,379664,M,remplacant,espn
+2026-11-28T22:49:55+00:00,401936353,arg.1,ARG,2026-11-28T23:00:00+00:00,Vélez Sarsfield,Independiente,Independiente,4-2-3-1,Facundo Zabala,310003,D,remplacant,espn
+2026-11-28T22:49:55+00:00,401936353,arg.1,ARG,2026-11-28T23:00:00+00:00,Vélez Sarsfield,Independiente,Independiente,4-2-3-1,Horacio Junco,407282,F,remplacant,espn
+2026-11-28T22:49:55+00:00,401936353,arg.1,ARG,2026-11-28T23:00:00+00:00,Vélez Sarsfield,Independiente,Independiente,4-2-3-1,Matías Abaldo,359827,F,remplacant,espn
