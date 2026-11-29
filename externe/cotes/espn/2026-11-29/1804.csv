@@ -1,0 +1,2 @@
+collecte_le,source,bookmaker,type_ligne,division,coup_envoi,domicile,exterieur,evenement_id,cote_H,cote_D,cote_A,minutes_avant,horizon,url,sha256_brut,marche
+2026-11-29T18:04:00+00:00,espn,DraftKings,courante,D1,2026-11-29T18:30+00:00,Borussia Dortmund,Bayer Leverkusen,401884727,2.05,3.8,3.05,26.0,T-30,https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261129,10c2cee54ef6e0231f6b41e1f9acc3f5a40edec58497cba6889aded7c8c6e3ae,1X2
