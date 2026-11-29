@@ -1,0 +1,47 @@
+collecte_le,event_id,ligue,division,coup_envoi,domicile,exterieur,equipe,formation,joueur,joueur_id,poste,statut,source
+2026-11-29T21:47:44+00:00,401841328,bra.1,BRA,2026-11-29T22:30:00+00:00,Atlético-MG,Vasco da Gama,Atlético-MG,4-2-3-1,Éverson,223953,G,titulaire,espn
+2026-11-29T21:47:44+00:00,401841328,bra.1,BRA,2026-11-29T22:30:00+00:00,Atlético-MG,Vasco da Gama,Atlético-MG,4-2-3-1,Renan Lodi,245858,D,titulaire,espn
+2026-11-29T21:47:44+00:00,401841328,bra.1,BRA,2026-11-29T22:30:00+00:00,Atlético-MG,Vasco da Gama,Atlético-MG,4-2-3-1,Vitão,398934,D,titulaire,espn
+2026-11-29T21:47:44+00:00,401841328,bra.1,BRA,2026-11-29T22:30:00+00:00,Atlético-MG,Vasco da Gama,Atlético-MG,4-2-3-1,Natanael,304699,D,titulaire,espn
+2026-11-29T21:47:44+00:00,401841328,bra.1,BRA,2026-11-29T22:30:00+00:00,Atlético-MG,Vasco da Gama,Atlético-MG,4-2-3-1,Ruan,268693,D,titulaire,espn
+2026-11-29T21:47:44+00:00,401841328,bra.1,BRA,2026-11-29T22:30:00+00:00,Atlético-MG,Vasco da Gama,Atlético-MG,4-2-3-1,Alan Franco,262111,M,titulaire,espn
+2026-11-29T21:47:44+00:00,401841328,bra.1,BRA,2026-11-29T22:30:00+00:00,Atlético-MG,Vasco da Gama,Atlético-MG,4-2-3-1,Fred,161559,M,titulaire,espn
+2026-11-29T21:47:44+00:00,401841328,bra.1,BRA,2026-11-29T22:30:00+00:00,Atlético-MG,Vasco da Gama,Atlético-MG,4-2-3-1,Bernard,158272,M,titulaire,espn
+2026-11-29T21:47:44+00:00,401841328,bra.1,BRA,2026-11-29T22:30:00+00:00,Atlético-MG,Vasco da Gama,Atlético-MG,4-2-3-1,Victor Hugo,334382,M,titulaire,espn
+2026-11-29T21:47:44+00:00,401841328,bra.1,BRA,2026-11-29T22:30:00+00:00,Atlético-MG,Vasco da Gama,Atlético-MG,4-2-3-1,Kevin Castaño,307756,M,titulaire,espn
+2026-11-29T21:47:44+00:00,401841328,bra.1,BRA,2026-11-29T22:30:00+00:00,Atlético-MG,Vasco da Gama,Atlético-MG,4-2-3-1,Tomás Cuello,252197,F,titulaire,espn
+2026-11-29T21:47:44+00:00,401841328,bra.1,BRA,2026-11-29T22:30:00+00:00,Atlético-MG,Vasco da Gama,Atlético-MG,4-2-3-1,Mamady Cissé,417570,M,remplacant,espn
+2026-11-29T21:47:44+00:00,401841328,bra.1,BRA,2026-11-29T22:30:00+00:00,Atlético-MG,Vasco da Gama,Atlético-MG,4-2-3-1,Cauã Soares,417568,F,remplacant,espn
+2026-11-29T21:47:44+00:00,401841328,bra.1,BRA,2026-11-29T22:30:00+00:00,Atlético-MG,Vasco da Gama,Atlético-MG,4-2-3-1,Lyanco,220747,D,remplacant,espn
+2026-11-29T21:47:44+00:00,401841328,bra.1,BRA,2026-11-29T22:30:00+00:00,Atlético-MG,Vasco da Gama,Atlético-MG,4-2-3-1,Igor Gomes,268472,M,remplacant,espn
+2026-11-29T21:47:44+00:00,401841328,bra.1,BRA,2026-11-29T22:30:00+00:00,Atlético-MG,Vasco da Gama,Atlético-MG,4-2-3-1,Gustavo Scarpa,205074,M,remplacant,espn
+2026-11-29T21:47:44+00:00,401841328,bra.1,BRA,2026-11-29T22:30:00+00:00,Atlético-MG,Vasco da Gama,Atlético-MG,4-2-3-1,Dudu,178349,F,remplacant,espn
+2026-11-29T21:47:44+00:00,401841328,bra.1,BRA,2026-11-29T22:30:00+00:00,Atlético-MG,Vasco da Gama,Atlético-MG,4-2-3-1,Alexsander,336386,M,remplacant,espn
+2026-11-29T21:47:44+00:00,401841328,bra.1,BRA,2026-11-29T22:30:00+00:00,Atlético-MG,Vasco da Gama,Atlético-MG,4-2-3-1,Léo Duarte,234015,D,remplacant,espn
+2026-11-29T21:47:44+00:00,401841328,bra.1,BRA,2026-11-29T22:30:00+00:00,Atlético-MG,Vasco da Gama,Atlético-MG,4-2-3-1,Vitor Hugo,191995,D,remplacant,espn
+2026-11-29T21:47:44+00:00,401841328,bra.1,BRA,2026-11-29T22:30:00+00:00,Atlético-MG,Vasco da Gama,Atlético-MG,4-2-3-1,Kauã Pascini,417569,D,remplacant,espn
+2026-11-29T21:47:44+00:00,401841328,bra.1,BRA,2026-11-29T22:30:00+00:00,Atlético-MG,Vasco da Gama,Atlético-MG,4-2-3-1,Gabriel Delfim,318191,G,remplacant,espn
+2026-11-29T21:47:44+00:00,401841328,bra.1,BRA,2026-11-29T22:30:00+00:00,Atlético-MG,Vasco da Gama,Atlético-MG,4-2-3-1,Tomás Pérez,361299,M,remplacant,espn
+2026-11-29T21:47:44+00:00,401841328,bra.1,BRA,2026-11-29T22:30:00+00:00,Atlético-MG,Vasco da Gama,Vasco da Gama,4-1-4-1,Léo Jardim,205464,G,titulaire,espn
+2026-11-29T21:47:44+00:00,401841328,bra.1,BRA,2026-11-29T22:30:00+00:00,Atlético-MG,Vasco da Gama,Vasco da Gama,4-1-4-1,Thiago Mendes,201717,M,titulaire,espn
+2026-11-29T21:47:44+00:00,401841328,bra.1,BRA,2026-11-29T22:30:00+00:00,Atlético-MG,Vasco da Gama,Vasco da Gama,4-1-4-1,Marino Hinestroza,285203,F,remplacant,espn
+2026-11-29T21:47:44+00:00,401841328,bra.1,BRA,2026-11-29T22:30:00+00:00,Atlético-MG,Vasco da Gama,Vasco da Gama,4-1-4-1,Brenner,257744,F,titulaire,espn
+2026-11-29T21:47:44+00:00,401841328,bra.1,BRA,2026-11-29T22:30:00+00:00,Atlético-MG,Vasco da Gama,Vasco da Gama,4-1-4-1,Nuno Moreira,323815,M,remplacant,espn
+2026-11-29T21:47:44+00:00,401841328,bra.1,BRA,2026-11-29T22:30:00+00:00,Atlético-MG,Vasco da Gama,Vasco da Gama,4-1-4-1,Loide,318606,F,remplacant,espn
+2026-11-29T21:47:44+00:00,401841328,bra.1,BRA,2026-11-29T22:30:00+00:00,Atlético-MG,Vasco da Gama,Vasco da Gama,4-1-4-1,Gabriel Pereira,285142,D,titulaire,espn
+2026-11-29T21:47:44+00:00,401841328,bra.1,BRA,2026-11-29T22:30:00+00:00,Atlético-MG,Vasco da Gama,Vasco da Gama,4-1-4-1,Lucas Freitas,312657,D,titulaire,espn
+2026-11-29T21:47:44+00:00,401841328,bra.1,BRA,2026-11-29T22:30:00+00:00,Atlético-MG,Vasco da Gama,Vasco da Gama,4-1-4-1,Bruno Duarte,292259,F,titulaire,espn
+2026-11-29T21:47:44+00:00,401841328,bra.1,BRA,2026-11-29T22:30:00+00:00,Atlético-MG,Vasco da Gama,Vasco da Gama,4-1-4-1,José Luis Rodríguez,43711,D,titulaire,espn
+2026-11-29T21:47:44+00:00,401841328,bra.1,BRA,2026-11-29T22:30:00+00:00,Atlético-MG,Vasco da Gama,Vasco da Gama,4-1-4-1,Walace,398521,D,remplacant,espn
+2026-11-29T21:47:44+00:00,401841328,bra.1,BRA,2026-11-29T22:30:00+00:00,Atlético-MG,Vasco da Gama,Vasco da Gama,4-1-4-1,Alan Lescano,336485,M,titulaire,espn
+2026-11-29T21:47:44+00:00,401841328,bra.1,BRA,2026-11-29T22:30:00+00:00,Atlético-MG,Vasco da Gama,Vasco da Gama,4-1-4-1,Matheus Carvalho,346179,M,remplacant,espn
+2026-11-29T21:47:44+00:00,401841328,bra.1,BRA,2026-11-29T22:30:00+00:00,Atlético-MG,Vasco da Gama,Vasco da Gama,4-1-4-1,Adson,315293,F,remplacant,espn
+2026-11-29T21:47:44+00:00,401841328,bra.1,BRA,2026-11-29T22:30:00+00:00,Atlético-MG,Vasco da Gama,Vasco da Gama,4-1-4-1,Santiago Sosa,271473,D,titulaire,espn
+2026-11-29T21:47:44+00:00,401841328,bra.1,BRA,2026-11-29T22:30:00+00:00,Atlético-MG,Vasco da Gama,Vasco da Gama,4-1-4-1,Jair,196873,M,remplacant,espn
+2026-11-29T21:47:44+00:00,401841328,bra.1,BRA,2026-11-29T22:30:00+00:00,Atlético-MG,Vasco da Gama,Vasco da Gama,4-1-4-1,Ramon Rique,402641,M,remplacant,espn
+2026-11-29T21:47:44+00:00,401841328,bra.1,BRA,2026-11-29T22:30:00+00:00,Atlético-MG,Vasco da Gama,Vasco da Gama,4-1-4-1,Cuiabano,334756,D,titulaire,espn
+2026-11-29T21:47:44+00:00,401841328,bra.1,BRA,2026-11-29T22:30:00+00:00,Atlético-MG,Vasco da Gama,Vasco da Gama,4-1-4-1,Andrés Gómez,330924,F,titulaire,espn
+2026-11-29T21:47:44+00:00,401841328,bra.1,BRA,2026-11-29T22:30:00+00:00,Atlético-MG,Vasco da Gama,Vasco da Gama,4-1-4-1,Daniel Fuzato,252052,G,remplacant,espn
+2026-11-29T21:47:44+00:00,401841328,bra.1,BRA,2026-11-29T22:30:00+00:00,Atlético-MG,Vasco da Gama,Vasco da Gama,4-1-4-1,Jotavve Fonseca,417752,D,remplacant,espn
+2026-11-29T21:47:44+00:00,401841328,bra.1,BRA,2026-11-29T22:30:00+00:00,Atlético-MG,Vasco da Gama,Vasco da Gama,4-1-4-1,Lucas Piton,287862,D,remplacant,espn
+2026-11-29T21:47:44+00:00,401841328,bra.1,BRA,2026-11-29T22:30:00+00:00,Atlético-MG,Vasco da Gama,Vasco da Gama,4-1-4-1,Claudio Spinelli,250733,F,remplacant,espn
