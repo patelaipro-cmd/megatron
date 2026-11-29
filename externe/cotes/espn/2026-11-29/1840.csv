@@ -1,0 +1,3 @@
+collecte_le,source,bookmaker,type_ligne,division,coup_envoi,domicile,exterieur,evenement_id,cote_H,cote_D,cote_A,minutes_avant,horizon,url,sha256_brut,marche
+2026-11-29T18:40:00+00:00,espn,DraftKings,courante,F1,2026-11-29T19:45+00:00,Lyon,AS Monaco,401876389,2.3,3.45,3.1,65.0,T-60,https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20261129,f646b96a4a27114942fb6cf333cd989d05e787a4d3f071679940271e53624021,1X2
+2026-11-29T18:40:00+00:00,espn,DraftKings,courante,I1,2026-11-29T19:45+00:00,Como,Juventus,401874994,1.8696,3.4,3.9,65.0,T-60,https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261129,8dce9a1244feb0cdd4e64adafefedd8ef0b6fcbf297f9230b8d130d9ebc3185c,1X2
