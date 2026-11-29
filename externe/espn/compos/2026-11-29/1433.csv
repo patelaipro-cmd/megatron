@@ -1,0 +1,238 @@
+collecte_le,event_id,ligue,division,coup_envoi,domicile,exterieur,equipe,formation,joueur,joueur_id,poste,statut,source
+2026-11-29T14:33:06+00:00,401878330,sco.1,SC0,2026-11-29T15:00:00+00:00,Heart of Midlothian,Celtic,Heart of Midlothian,4-2-3-1,Beau Reus,277882,G,titulaire,espn
+2026-11-29T14:33:06+00:00,401878330,sco.1,SC0,2026-11-29T15:00:00+00:00,Heart of Midlothian,Celtic,Heart of Midlothian,4-2-3-1,Stuart Findlay,198906,CD-L,titulaire,espn
+2026-11-29T14:33:06+00:00,401878330,sco.1,SC0,2026-11-29T15:00:00+00:00,Heart of Midlothian,Celtic,Heart of Midlothian,4-2-3-1,Jamie McCart,225632,CD-R,titulaire,espn
+2026-11-29T14:33:06+00:00,401878330,sco.1,SC0,2026-11-29T15:00:00+00:00,Heart of Midlothian,Celtic,Heart of Midlothian,4-2-3-1,Christian Borchgrevink,252741,LB,titulaire,espn
+2026-11-29T14:33:06+00:00,401878330,sco.1,SC0,2026-11-29T15:00:00+00:00,Heart of Midlothian,Celtic,Heart of Midlothian,4-2-3-1,Jordi Altena,367663,RB,titulaire,espn
+2026-11-29T14:33:06+00:00,401878330,sco.1,SC0,2026-11-29T15:00:00+00:00,Heart of Midlothian,Celtic,Heart of Midlothian,4-2-3-1,Cláudio Braga,405624,AM,titulaire,espn
+2026-11-29T14:33:06+00:00,401878330,sco.1,SC0,2026-11-29T15:00:00+00:00,Heart of Midlothian,Celtic,Heart of Midlothian,4-2-3-1,Laurent Mendy,408614,LM,titulaire,espn
+2026-11-29T14:33:06+00:00,401878330,sco.1,SC0,2026-11-29T15:00:00+00:00,Heart of Midlothian,Celtic,Heart of Midlothian,4-2-3-1,Leart Kabashi,397295,RM,titulaire,espn
+2026-11-29T14:33:06+00:00,401878330,sco.1,SC0,2026-11-29T15:00:00+00:00,Heart of Midlothian,Celtic,Heart of Midlothian,4-2-3-1,Pierre Landry Kabore,315335,F,titulaire,espn
+2026-11-29T14:33:06+00:00,401878330,sco.1,SC0,2026-11-29T15:00:00+00:00,Heart of Midlothian,Celtic,Heart of Midlothian,4-2-3-1,Joshua McPake,271194,AM-L,titulaire,espn
+2026-11-29T14:33:06+00:00,401878330,sco.1,SC0,2026-11-29T15:00:00+00:00,Heart of Midlothian,Celtic,Heart of Midlothian,4-2-3-1,Sabah Kerjota,407780,AM-R,titulaire,espn
+2026-11-29T14:33:06+00:00,401878330,sco.1,SC0,2026-11-29T15:00:00+00:00,Heart of Midlothian,Celtic,Heart of Midlothian,4-2-3-1,Severin Sabri Guendouz,366334,F,remplacant,espn
+2026-11-29T14:33:06+00:00,401878330,sco.1,SC0,2026-11-29T15:00:00+00:00,Heart of Midlothian,Celtic,Heart of Midlothian,4-2-3-1,James Wilson,362560,F,remplacant,espn
+2026-11-29T14:33:06+00:00,401878330,sco.1,SC0,2026-11-29T15:00:00+00:00,Heart of Midlothian,Celtic,Heart of Midlothian,4-2-3-1,Aron Benjaminsen,383884,F,remplacant,espn
+2026-11-29T14:33:06+00:00,401878330,sco.1,SC0,2026-11-29T15:00:00+00:00,Heart of Midlothian,Celtic,Heart of Midlothian,4-2-3-1,Rogers Mato,333609,F,remplacant,espn
+2026-11-29T14:33:06+00:00,401878330,sco.1,SC0,2026-11-29T15:00:00+00:00,Heart of Midlothian,Celtic,Heart of Midlothian,4-2-3-1,Yan Dhanda,204352,F,remplacant,espn
+2026-11-29T14:33:06+00:00,401878330,sco.1,SC0,2026-11-29T15:00:00+00:00,Heart of Midlothian,Celtic,Heart of Midlothian,4-2-3-1,Matthew Gillies,387534,D,remplacant,espn
+2026-11-29T14:33:06+00:00,401878330,sco.1,SC0,2026-11-29T15:00:00+00:00,Heart of Midlothian,Celtic,Heart of Midlothian,4-2-3-1,Ryan Fulton,222211,G,remplacant,espn
+2026-11-29T14:33:06+00:00,401878330,sco.1,SC0,2026-11-29T15:00:00+00:00,Heart of Midlothian,Celtic,Heart of Midlothian,4-2-3-1,Ageu,334759,M,remplacant,espn
+2026-11-29T14:33:06+00:00,401878330,sco.1,SC0,2026-11-29T15:00:00+00:00,Heart of Midlothian,Celtic,Heart of Midlothian,4-2-3-1,Jerome Williams,256238,F,remplacant,espn
+2026-11-29T14:33:06+00:00,401878330,sco.1,SC0,2026-11-29T15:00:00+00:00,Heart of Midlothian,Celtic,Celtic,4-3-3,Sam Johnstone,162338,G,titulaire,espn
+2026-11-29T14:33:06+00:00,401878330,sco.1,SC0,2026-11-29T15:00:00+00:00,Heart of Midlothian,Celtic,Celtic,4-3-3,Liam Scales,288959,CD-L,titulaire,espn
+2026-11-29T14:33:06+00:00,401878330,sco.1,SC0,2026-11-29T15:00:00+00:00,Heart of Midlothian,Celtic,Celtic,4-3-3,Cameron Carter-Vickers,219273,CD-R,titulaire,espn
+2026-11-29T14:33:06+00:00,401878330,sco.1,SC0,2026-11-29T15:00:00+00:00,Heart of Midlothian,Celtic,Celtic,4-3-3,Kieran Tierney,214794,LB,titulaire,espn
+2026-11-29T14:33:06+00:00,401878330,sco.1,SC0,2026-11-29T15:00:00+00:00,Heart of Midlothian,Celtic,Celtic,4-3-3,Colby Donovan,387200,RB,titulaire,espn
+2026-11-29T14:33:06+00:00,401878330,sco.1,SC0,2026-11-29T15:00:00+00:00,Heart of Midlothian,Celtic,Celtic,4-3-3,Callum McGregor,84049,CM,titulaire,espn
+2026-11-29T14:33:06+00:00,401878330,sco.1,SC0,2026-11-29T15:00:00+00:00,Heart of Midlothian,Celtic,Celtic,4-3-3,Alex Oxlade-Chamberlain,145392,LM,titulaire,espn
+2026-11-29T14:33:06+00:00,401878330,sco.1,SC0,2026-11-29T15:00:00+00:00,Heart of Midlothian,Celtic,Celtic,4-3-3,Luke McCowan,259208,RM,titulaire,espn
+2026-11-29T14:33:06+00:00,401878330,sco.1,SC0,2026-11-29T15:00:00+00:00,Heart of Midlothian,Celtic,Celtic,4-3-3,Camilo Durán,367591,F,titulaire,espn
+2026-11-29T14:33:06+00:00,401878330,sco.1,SC0,2026-11-29T15:00:00+00:00,Heart of Midlothian,Celtic,Celtic,4-3-3,James Forrest,141303,LF,titulaire,espn
+2026-11-29T14:33:06+00:00,401878330,sco.1,SC0,2026-11-29T15:00:00+00:00,Heart of Midlothian,Celtic,Celtic,4-3-3,Yang Hyun-Jun,350711,RF,titulaire,espn
+2026-11-29T14:33:06+00:00,401878330,sco.1,SC0,2026-11-29T15:00:00+00:00,Heart of Midlothian,Celtic,Celtic,4-3-3,Callum Osmand,365343,F,remplacant,espn
+2026-11-29T14:33:06+00:00,401878330,sco.1,SC0,2026-11-29T15:00:00+00:00,Heart of Midlothian,Celtic,Celtic,4-3-3,Shim Mheuka,372013,F,remplacant,espn
+2026-11-29T14:33:06+00:00,401878330,sco.1,SC0,2026-11-29T15:00:00+00:00,Heart of Midlothian,Celtic,Celtic,4-3-3,Sebastian Tounekti,303702,F,remplacant,espn
+2026-11-29T14:33:06+00:00,401878330,sco.1,SC0,2026-11-29T15:00:00+00:00,Heart of Midlothian,Celtic,Celtic,4-3-3,Jota,258915,F,remplacant,espn
+2026-11-29T14:33:06+00:00,401878330,sco.1,SC0,2026-11-29T15:00:00+00:00,Heart of Midlothian,Celtic,Celtic,4-3-3,Auston Trusty,228619,D,remplacant,espn
+2026-11-29T14:33:06+00:00,401878330,sco.1,SC0,2026-11-29T15:00:00+00:00,Heart of Midlothian,Celtic,Celtic,4-3-3,Joel Van Den Berg,384374,M,remplacant,espn
+2026-11-29T14:33:06+00:00,401878330,sco.1,SC0,2026-11-29T15:00:00+00:00,Heart of Midlothian,Celtic,Celtic,4-3-3,Viljami Sinisalo,307098,G,remplacant,espn
+2026-11-29T14:33:06+00:00,401878330,sco.1,SC0,2026-11-29T15:00:00+00:00,Heart of Midlothian,Celtic,Celtic,4-3-3,Oliver Sørensen,297751,M,remplacant,espn
+2026-11-29T14:33:06+00:00,401878330,sco.1,SC0,2026-11-29T15:00:00+00:00,Heart of Midlothian,Celtic,Celtic,4-3-3,Anthony Ralston,224305,D,remplacant,espn
+2026-11-29T14:33:06+00:00,401882794,esp.1,SP1,2026-11-29T15:15:00+00:00,Deportivo,Barcelona,Deportivo,3-5-2,Leo Román,300926,G,titulaire,espn
+2026-11-29T14:33:06+00:00,401882794,esp.1,SP1,2026-11-29T15:15:00+00:00,Deportivo,Barcelona,Deportivo,3-5-2,Miguel Loureiro,259915,CD,titulaire,espn
+2026-11-29T14:33:06+00:00,401882794,esp.1,SP1,2026-11-29T15:15:00+00:00,Deportivo,Barcelona,Deportivo,3-5-2,José María Giménez,188398,CD-L,titulaire,espn
+2026-11-29T14:33:06+00:00,401882794,esp.1,SP1,2026-11-29T15:15:00+00:00,Deportivo,Barcelona,Deportivo,3-5-2,Adrià Altimira,308006,CD-R,titulaire,espn
+2026-11-29T14:33:06+00:00,401882794,esp.1,SP1,2026-11-29T15:15:00+00:00,Deportivo,Barcelona,Deportivo,3-5-2,Yeremay Hernández,312392,CM-L,titulaire,espn
+2026-11-29T14:33:06+00:00,401882794,esp.1,SP1,2026-11-29T15:15:00+00:00,Deportivo,Barcelona,Deportivo,3-5-2,Lorenzo Amatucci,356639,CM-R,titulaire,espn
+2026-11-29T14:33:06+00:00,401882794,esp.1,SP1,2026-11-29T15:15:00+00:00,Deportivo,Barcelona,Deportivo,3-5-2,Marc Casadó,345489,AM,titulaire,espn
+2026-11-29T14:33:06+00:00,401882794,esp.1,SP1,2026-11-29T15:15:00+00:00,Deportivo,Barcelona,Deportivo,3-5-2,Giacomo Quagliata,275924,LM,titulaire,espn
+2026-11-29T14:33:06+00:00,401882794,esp.1,SP1,2026-11-29T15:15:00+00:00,Deportivo,Barcelona,Deportivo,3-5-2,David Mella,375390,RM,titulaire,espn
+2026-11-29T14:33:06+00:00,401882794,esp.1,SP1,2026-11-29T15:15:00+00:00,Deportivo,Barcelona,Deportivo,3-5-2,Pierre-Emerick Aubameyang,122260,CF-L,titulaire,espn
+2026-11-29T14:33:06+00:00,401882794,esp.1,SP1,2026-11-29T15:15:00+00:00,Deportivo,Barcelona,Deportivo,3-5-2,Bil Nsongo,414299,CF-R,titulaire,espn
+2026-11-29T14:33:06+00:00,401882794,esp.1,SP1,2026-11-29T15:15:00+00:00,Deportivo,Barcelona,Deportivo,3-5-2,Zakaria Eddahchouri,286769,F,remplacant,espn
+2026-11-29T14:33:06+00:00,401882794,esp.1,SP1,2026-11-29T15:15:00+00:00,Deportivo,Barcelona,Deportivo,3-5-2,Angeliño,214319,D,remplacant,espn
+2026-11-29T14:33:06+00:00,401882794,esp.1,SP1,2026-11-29T15:15:00+00:00,Deportivo,Barcelona,Deportivo,3-5-2,Luismi Cruz,324166,F,remplacant,espn
+2026-11-29T14:33:06+00:00,401882794,esp.1,SP1,2026-11-29T15:15:00+00:00,Deportivo,Barcelona,Deportivo,3-5-2,Lucas Noubi,321112,D,remplacant,espn
+2026-11-29T14:33:06+00:00,401882794,esp.1,SP1,2026-11-29T15:15:00+00:00,Deportivo,Barcelona,Deportivo,3-5-2,Ximo Navarro,157568,D,remplacant,espn
+2026-11-29T14:33:06+00:00,401882794,esp.1,SP1,2026-11-29T15:15:00+00:00,Deportivo,Barcelona,Deportivo,3-5-2,Jonathan Asp Jensen,384414,M,remplacant,espn
+2026-11-29T14:33:06+00:00,401882794,esp.1,SP1,2026-11-29T15:15:00+00:00,Deportivo,Barcelona,Deportivo,3-5-2,Diego Villares,331742,M,remplacant,espn
+2026-11-29T14:33:06+00:00,401882794,esp.1,SP1,2026-11-29T15:15:00+00:00,Deportivo,Barcelona,Deportivo,3-5-2,Arnau Comas,300333,D,remplacant,espn
+2026-11-29T14:33:06+00:00,401882794,esp.1,SP1,2026-11-29T15:15:00+00:00,Deportivo,Barcelona,Deportivo,3-5-2,Riki Rodríguez,279609,M,remplacant,espn
+2026-11-29T14:33:06+00:00,401882794,esp.1,SP1,2026-11-29T15:15:00+00:00,Deportivo,Barcelona,Deportivo,3-5-2,Álvaro Fernández,96060,G,remplacant,espn
+2026-11-29T14:33:06+00:00,401882794,esp.1,SP1,2026-11-29T15:15:00+00:00,Deportivo,Barcelona,Deportivo,3-5-2,Adama Traoré,220626,F,remplacant,espn
+2026-11-29T14:33:06+00:00,401882794,esp.1,SP1,2026-11-29T15:15:00+00:00,Deportivo,Barcelona,Deportivo,3-5-2,Mario Soriano Carreno,297353,M,remplacant,espn
+2026-11-29T14:33:06+00:00,401882794,esp.1,SP1,2026-11-29T15:15:00+00:00,Deportivo,Barcelona,Barcelona,4-3-3,Joan García,297362,G,titulaire,espn
+2026-11-29T14:33:06+00:00,401882794,esp.1,SP1,2026-11-29T15:15:00+00:00,Deportivo,Barcelona,Barcelona,4-3-3,Eric García,128714,D,titulaire,espn
+2026-11-29T14:33:06+00:00,401882794,esp.1,SP1,2026-11-29T15:15:00+00:00,Deportivo,Barcelona,Barcelona,4-3-3,Pau Cubarsí,368992,D,titulaire,espn
+2026-11-29T14:33:06+00:00,401882794,esp.1,SP1,2026-11-29T15:15:00+00:00,Deportivo,Barcelona,Barcelona,4-3-3,João Cancelo,176399,D,titulaire,espn
+2026-11-29T14:33:06+00:00,401882794,esp.1,SP1,2026-11-29T15:15:00+00:00,Deportivo,Barcelona,Barcelona,4-3-3,Gerard Martín,312015,D,titulaire,espn
+2026-11-29T14:33:06+00:00,401882794,esp.1,SP1,2026-11-29T15:15:00+00:00,Deportivo,Barcelona,Barcelona,4-3-3,Dani Olmo,227765,M,titulaire,espn
+2026-11-29T14:33:06+00:00,401882794,esp.1,SP1,2026-11-29T15:15:00+00:00,Deportivo,Barcelona,Barcelona,4-3-3,Pedri,250465,M,titulaire,espn
+2026-11-29T14:33:06+00:00,401882794,esp.1,SP1,2026-11-29T15:15:00+00:00,Deportivo,Barcelona,Barcelona,4-3-3,Frenkie de Jong,219022,M,titulaire,espn
+2026-11-29T14:33:06+00:00,401882794,esp.1,SP1,2026-11-29T15:15:00+00:00,Deportivo,Barcelona,Barcelona,4-3-3,Lamine Yamal,362150,F,titulaire,espn
+2026-11-29T14:33:06+00:00,401882794,esp.1,SP1,2026-11-29T15:15:00+00:00,Deportivo,Barcelona,Barcelona,4-3-3,Raphinha,231050,F,titulaire,espn
+2026-11-29T14:33:06+00:00,401882794,esp.1,SP1,2026-11-29T15:15:00+00:00,Deportivo,Barcelona,Barcelona,4-3-3,Anthony Gordon,268782,F,titulaire,espn
+2026-11-29T14:33:06+00:00,401882794,esp.1,SP1,2026-11-29T15:15:00+00:00,Deportivo,Barcelona,Barcelona,4-3-3,Brian Fariñas,403575,M,remplacant,espn
+2026-11-29T14:33:06+00:00,401882794,esp.1,SP1,2026-11-29T15:15:00+00:00,Deportivo,Barcelona,Barcelona,4-3-3,Gavi,323702,M,remplacant,espn
+2026-11-29T14:33:06+00:00,401882794,esp.1,SP1,2026-11-29T15:15:00+00:00,Deportivo,Barcelona,Barcelona,4-3-3,Gabriel Jesus,217289,F,remplacant,espn
+2026-11-29T14:33:06+00:00,401882794,esp.1,SP1,2026-11-29T15:15:00+00:00,Deportivo,Barcelona,Barcelona,4-3-3,Wojciech Szczesny,131634,G,remplacant,espn
+2026-11-29T14:33:06+00:00,401882794,esp.1,SP1,2026-11-29T15:15:00+00:00,Deportivo,Barcelona,Barcelona,4-3-3,Álex Campos,94947,D,remplacant,espn
+2026-11-29T14:33:06+00:00,401882794,esp.1,SP1,2026-11-29T15:15:00+00:00,Deportivo,Barcelona,Barcelona,4-3-3,Rodri,231828,M,remplacant,espn
+2026-11-29T14:33:06+00:00,401882794,esp.1,SP1,2026-11-29T15:15:00+00:00,Deportivo,Barcelona,Barcelona,4-3-3,Andreas Christensen,186430,D,remplacant,espn
+2026-11-29T14:33:06+00:00,401882794,esp.1,SP1,2026-11-29T15:15:00+00:00,Deportivo,Barcelona,Barcelona,4-3-3,Dominik Livakovic,187946,G,remplacant,espn
+2026-11-29T14:33:06+00:00,401882794,esp.1,SP1,2026-11-29T15:15:00+00:00,Deportivo,Barcelona,Barcelona,4-3-3,Jules Koundé,231692,D,remplacant,espn
+2026-11-29T14:33:06+00:00,401882794,esp.1,SP1,2026-11-29T15:15:00+00:00,Deportivo,Barcelona,Barcelona,4-3-3,Karim Adeyemi,274913,F,remplacant,espn
+2026-11-29T14:33:06+00:00,401882794,esp.1,SP1,2026-11-29T15:15:00+00:00,Deportivo,Barcelona,Barcelona,4-3-3,Orian Goren,416496,M,remplacant,espn
+2026-11-29T14:33:06+00:00,401882295,esp.2,SP2,2026-11-29T15:15:00+00:00,Mallorca,Castellón,Mallorca,4-4-2,Arnau Tenas,290043,G,titulaire,espn
+2026-11-29T14:33:06+00:00,401882295,esp.2,SP2,2026-11-29T15:15:00+00:00,Mallorca,Castellón,Mallorca,4-4-2,Antonio Raíllo,222333,D,titulaire,espn
+2026-11-29T14:33:06+00:00,401882295,esp.2,SP2,2026-11-29T15:15:00+00:00,Mallorca,Castellón,Mallorca,4-4-2,Arnau Puigmal,291437,D,titulaire,espn
+2026-11-29T14:33:06+00:00,401882295,esp.2,SP2,2026-11-29T15:15:00+00:00,Mallorca,Castellón,Mallorca,4-4-2,Aboubaka Soumahoro,381633,D,titulaire,espn
+2026-11-29T14:33:06+00:00,401882295,esp.2,SP2,2026-11-29T15:15:00+00:00,Mallorca,Castellón,Mallorca,4-4-2,Martin Valjent,193397,D,titulaire,espn
+2026-11-29T14:33:06+00:00,401882295,esp.2,SP2,2026-11-29T15:15:00+00:00,Mallorca,Castellón,Mallorca,4-4-2,Sergi Darder,165519,M,titulaire,espn
+2026-11-29T14:33:06+00:00,401882295,esp.2,SP2,2026-11-29T15:15:00+00:00,Mallorca,Castellón,Mallorca,4-4-2,Josep Cerdà,354218,M,titulaire,espn
+2026-11-29T14:33:06+00:00,401882295,esp.2,SP2,2026-11-29T15:15:00+00:00,Mallorca,Castellón,Mallorca,4-4-2,Álex Sala,119310,M,titulaire,espn
+2026-11-29T14:33:06+00:00,401882295,esp.2,SP2,2026-11-29T15:15:00+00:00,Mallorca,Castellón,Mallorca,4-4-2,Adrián Liso,381682,M,titulaire,espn
+2026-11-29T14:33:06+00:00,401882295,esp.2,SP2,2026-11-29T15:15:00+00:00,Mallorca,Castellón,Mallorca,4-4-2,Pablo Torre,206110,F,titulaire,espn
+2026-11-29T14:33:06+00:00,401882295,esp.2,SP2,2026-11-29T15:15:00+00:00,Mallorca,Castellón,Mallorca,4-4-2,Fuentes,331787,F,titulaire,espn
+2026-11-29T14:33:06+00:00,401882295,esp.2,SP2,2026-11-29T15:15:00+00:00,Mallorca,Castellón,Mallorca,4-4-2,Lucas Bergstrom,296406,G,remplacant,espn
+2026-11-29T14:33:06+00:00,401882295,esp.2,SP2,2026-11-29T15:15:00+00:00,Mallorca,Castellón,Mallorca,4-4-2,Abdón Prats,155935,F,remplacant,espn
+2026-11-29T14:33:06+00:00,401882295,esp.2,SP2,2026-11-29T15:15:00+00:00,Mallorca,Castellón,Mallorca,4-4-2,Guille Fernández,388286,M,remplacant,espn
+2026-11-29T14:33:06+00:00,401882295,esp.2,SP2,2026-11-29T15:15:00+00:00,Mallorca,Castellón,Mallorca,4-4-2,Toni Lato,232275,D,remplacant,espn
+2026-11-29T14:33:06+00:00,401882295,esp.2,SP2,2026-11-29T15:15:00+00:00,Mallorca,Castellón,Mallorca,4-4-2,David López,371688,D,remplacant,espn
+2026-11-29T14:33:06+00:00,401882295,esp.2,SP2,2026-11-29T15:15:00+00:00,Mallorca,Castellón,Mallorca,4-4-2,Alberto Moreno,172998,D,remplacant,espn
+2026-11-29T14:33:06+00:00,401882295,esp.2,SP2,2026-11-29T15:15:00+00:00,Mallorca,Castellón,Mallorca,4-4-2,Miguel Calatayud,422183,D,remplacant,espn
+2026-11-29T14:33:06+00:00,401882295,esp.2,SP2,2026-11-29T15:15:00+00:00,Mallorca,Castellón,Mallorca,4-4-2,Zito Luvumbo,297035,F,remplacant,espn
+2026-11-29T14:33:06+00:00,401882295,esp.2,SP2,2026-11-29T15:15:00+00:00,Mallorca,Castellón,Mallorca,4-4-2,Iván Cuéllar,32501,G,remplacant,espn
+2026-11-29T14:33:06+00:00,401882295,esp.2,SP2,2026-11-29T15:15:00+00:00,Mallorca,Castellón,Mallorca,4-4-2,Jandro García,415866,M,remplacant,espn
+2026-11-29T14:33:06+00:00,401882295,esp.2,SP2,2026-11-29T15:15:00+00:00,Mallorca,Castellón,Mallorca,4-4-2,Luis Orejuela,190569,D,remplacant,espn
+2026-11-29T14:33:06+00:00,401882295,esp.2,SP2,2026-11-29T15:15:00+00:00,Mallorca,Castellón,Mallorca,4-4-2,Adam Buksa,257211,F,remplacant,espn
+2026-11-29T14:33:06+00:00,401882295,esp.2,SP2,2026-11-29T15:15:00+00:00,Mallorca,Castellón,Castellón,4-4-2,Romain Matthys,290546,G,titulaire,espn
+2026-11-29T14:33:06+00:00,401882295,esp.2,SP2,2026-11-29T15:15:00+00:00,Mallorca,Castellón,Castellón,4-4-2,Alberto,192132,D,titulaire,espn
+2026-11-29T14:33:06+00:00,401882295,esp.2,SP2,2026-11-29T15:15:00+00:00,Mallorca,Castellón,Castellón,4-4-2,Agustín Sienra,303324,D,titulaire,espn
+2026-11-29T14:33:06+00:00,401882295,esp.2,SP2,2026-11-29T15:15:00+00:00,Mallorca,Castellón,Castellón,4-4-2,Iñigo Córdoba,227414,D,titulaire,espn
+2026-11-29T14:33:06+00:00,401882295,esp.2,SP2,2026-11-29T15:15:00+00:00,Mallorca,Castellón,Castellón,4-4-2,Jeremy Mellot,289894,D,titulaire,espn
+2026-11-29T14:33:06+00:00,401882295,esp.2,SP2,2026-11-29T15:15:00+00:00,Mallorca,Castellón,Castellón,4-4-2,Matías Orozco,405713,M,titulaire,espn
+2026-11-29T14:33:06+00:00,401882295,esp.2,SP2,2026-11-29T15:15:00+00:00,Mallorca,Castellón,Castellón,4-4-2,Adam Jakobsen,274984,M,titulaire,espn
+2026-11-29T14:33:06+00:00,401882295,esp.2,SP2,2026-11-29T15:15:00+00:00,Mallorca,Castellón,Castellón,4-4-2,Diego Hernández Barriuso,261186,M,titulaire,espn
+2026-11-29T14:33:06+00:00,401882295,esp.2,SP2,2026-11-29T15:15:00+00:00,Mallorca,Castellón,Castellón,4-4-2,Juanjo,251935,M,titulaire,espn
+2026-11-29T14:33:06+00:00,401882295,esp.2,SP2,2026-11-29T15:15:00+00:00,Mallorca,Castellón,Castellón,4-4-2,Álvaro Martín,331546,F,titulaire,espn
+2026-11-29T14:33:06+00:00,401882295,esp.2,SP2,2026-11-29T15:15:00+00:00,Mallorca,Castellón,Castellón,4-4-2,Ousmane Camara,412188,F,titulaire,espn
+2026-11-29T14:33:06+00:00,401882295,esp.2,SP2,2026-11-29T15:15:00+00:00,Mallorca,Castellón,Castellón,4-4-2,Varo,311793,F,remplacant,espn
+2026-11-29T14:33:06+00:00,401882295,esp.2,SP2,2026-11-29T15:15:00+00:00,Mallorca,Castellón,Castellón,4-4-2,Pablo Santiago,375769,F,remplacant,espn
+2026-11-29T14:33:06+00:00,401882295,esp.2,SP2,2026-11-29T15:15:00+00:00,Mallorca,Castellón,Castellón,4-4-2,Amir Saipi,288729,G,remplacant,espn
+2026-11-29T14:33:06+00:00,401882295,esp.2,SP2,2026-11-29T15:15:00+00:00,Mallorca,Castellón,Castellón,4-4-2,Martín Conde,354041,D,remplacant,espn
+2026-11-29T14:33:06+00:00,401882295,esp.2,SP2,2026-11-29T15:15:00+00:00,Mallorca,Castellón,Castellón,4-4-2,Antonio Gala,89223,M,remplacant,espn
+2026-11-29T14:33:06+00:00,401882295,esp.2,SP2,2026-11-29T15:15:00+00:00,Mallorca,Castellón,Castellón,4-4-2,Israel Suero,278015,M,remplacant,espn
+2026-11-29T14:33:06+00:00,401882295,esp.2,SP2,2026-11-29T15:15:00+00:00,Mallorca,Castellón,Castellón,4-4-2,Federico Ceccherini,153315,D,remplacant,espn
+2026-11-29T14:33:06+00:00,401882295,esp.2,SP2,2026-11-29T15:15:00+00:00,Mallorca,Castellón,Castellón,4-4-2,Jari Vlak,272720,M,remplacant,espn
+2026-11-29T14:33:06+00:00,401882295,esp.2,SP2,2026-11-29T15:15:00+00:00,Mallorca,Castellón,Castellón,4-4-2,Raúl Sánchez,264285,F,remplacant,espn
+2026-11-29T14:33:06+00:00,401882295,esp.2,SP2,2026-11-29T15:15:00+00:00,Mallorca,Castellón,Castellón,4-4-2,Hamza Bellari,401594,F,remplacant,espn
+2026-11-29T14:33:06+00:00,401882295,esp.2,SP2,2026-11-29T15:15:00+00:00,Mallorca,Castellón,Castellón,4-4-2,Ilias Kostis,355900,D,remplacant,espn
+2026-11-29T14:33:06+00:00,401882295,esp.2,SP2,2026-11-29T15:15:00+00:00,Mallorca,Castellón,Castellón,4-4-2,Lucas Alcázar,388057,D,remplacant,espn
+2026-11-29T14:33:06+00:00,401878928,bel.1,B1,2026-11-29T15:00:00+00:00,Antwerp,Anderlecht,Antwerp,4-3-3,Taishi Nozawa,297237,G,titulaire,espn
+2026-11-29T14:33:06+00:00,401878928,bel.1,B1,2026-11-29T15:00:00+00:00,Antwerp,Anderlecht,Antwerp,4-3-3,Aaron Ibrahim,3107328,D,titulaire,espn
+2026-11-29T14:33:06+00:00,401878928,bel.1,B1,2026-11-29T15:00:00+00:00,Antwerp,Anderlecht,Antwerp,4-3-3,Luca Schelfhout,419595,D,titulaire,espn
+2026-11-29T14:33:06+00:00,401878928,bel.1,B1,2026-11-29T15:00:00+00:00,Antwerp,Anderlecht,Antwerp,4-3-3,Daam Foulon,271729,D,titulaire,espn
+2026-11-29T14:33:06+00:00,401878928,bel.1,B1,2026-11-29T15:00:00+00:00,Antwerp,Anderlecht,Antwerp,4-3-3,Yuto Tsunashima,378866,D,titulaire,espn
+2026-11-29T14:33:06+00:00,401878928,bel.1,B1,2026-11-29T15:00:00+00:00,Antwerp,Anderlecht,Antwerp,4-3-3,Bahmed Deuff,408952,M,titulaire,espn
+2026-11-29T14:33:06+00:00,401878928,bel.1,B1,2026-11-29T15:00:00+00:00,Antwerp,Anderlecht,Antwerp,4-3-3,Mauricio Benitez,349711,M,titulaire,espn
+2026-11-29T14:33:06+00:00,401878928,bel.1,B1,2026-11-29T15:00:00+00:00,Antwerp,Anderlecht,Antwerp,4-3-3,Arthur Vermeeren,345805,M,titulaire,espn
+2026-11-29T14:33:06+00:00,401878928,bel.1,B1,2026-11-29T15:00:00+00:00,Antwerp,Anderlecht,Antwerp,4-3-3,Carlos Daniel Mejia Klinger,3098700,F,titulaire,espn
+2026-11-29T14:33:06+00:00,401878928,bel.1,B1,2026-11-29T15:00:00+00:00,Antwerp,Anderlecht,Antwerp,4-3-3,Modibo Fofana,422279,F,titulaire,espn
+2026-11-29T14:33:06+00:00,401878928,bel.1,B1,2026-11-29T15:00:00+00:00,Antwerp,Anderlecht,Antwerp,4-3-3,Snayder Porozo,387541,F,titulaire,espn
+2026-11-29T14:33:06+00:00,401878928,bel.1,B1,2026-11-29T15:00:00+00:00,Antwerp,Anderlecht,Antwerp,4-3-3,Youssef Hamdaoui,399247,M,remplacant,espn
+2026-11-29T14:33:06+00:00,401878928,bel.1,B1,2026-11-29T15:00:00+00:00,Antwerp,Anderlecht,Antwerp,4-3-3,Ibrahim Salah,333257,F,remplacant,espn
+2026-11-29T14:33:06+00:00,401878928,bel.1,B1,2026-11-29T15:00:00+00:00,Antwerp,Anderlecht,Antwerp,4-3-3,Christopher Scott,43199,M,remplacant,espn
+2026-11-29T14:33:06+00:00,401878928,bel.1,B1,2026-11-29T15:00:00+00:00,Antwerp,Anderlecht,Antwerp,4-3-3,Maxime Busi,276839,D,remplacant,espn
+2026-11-29T14:33:06+00:00,401878928,bel.1,B1,2026-11-29T15:00:00+00:00,Antwerp,Anderlecht,Antwerp,4-3-3,Luis Narh,3098702,F,remplacant,espn
+2026-11-29T14:33:06+00:00,401878928,bel.1,B1,2026-11-29T15:00:00+00:00,Antwerp,Anderlecht,Antwerp,4-3-3,Niels Devalckeneer,345960,G,remplacant,espn
+2026-11-29T14:33:06+00:00,401878928,bel.1,B1,2026-11-29T15:00:00+00:00,Antwerp,Anderlecht,Antwerp,4-3-3,Eran Tuypens,376388,D,remplacant,espn
+2026-11-29T14:33:06+00:00,401878928,bel.1,B1,2026-11-29T15:00:00+00:00,Antwerp,Anderlecht,Antwerp,4-3-3,Rein Van Helden,336732,D,remplacant,espn
+2026-11-29T14:33:06+00:00,401878928,bel.1,B1,2026-11-29T15:00:00+00:00,Antwerp,Anderlecht,Antwerp,4-3-3,Farouck Adekami,390494,M,remplacant,espn
+2026-11-29T14:33:06+00:00,401896719,gre.1,G1,2026-11-29T15:00:00+00:00,Atromitos,Panathinaikos,Atromitos,4-2-3-1,Lefteris Choutesiotis,206411,G,titulaire,espn
+2026-11-29T14:33:06+00:00,401896719,gre.1,G1,2026-11-29T15:00:00+00:00,Atromitos,Panathinaikos,Atromitos,4-2-3-1,Hördur Magnússon,154751,CD-L,titulaire,espn
+2026-11-29T14:33:06+00:00,401896719,gre.1,G1,2026-11-29T15:00:00+00:00,Atromitos,Panathinaikos,Atromitos,4-2-3-1,Gerasimos Mitoglou,292734,CD-R,titulaire,espn
+2026-11-29T14:33:06+00:00,401896719,gre.1,G1,2026-11-29T15:00:00+00:00,Atromitos,Panathinaikos,Atromitos,4-2-3-1,Georgios Papadopoulos,134049,LB,titulaire,espn
+2026-11-29T14:33:06+00:00,401896719,gre.1,G1,2026-11-29T15:00:00+00:00,Atromitos,Panathinaikos,Atromitos,4-2-3-1,Mattheos Mountes,356225,RB,titulaire,espn
+2026-11-29T14:33:06+00:00,401896719,gre.1,G1,2026-11-29T15:00:00+00:00,Atromitos,Panathinaikos,Atromitos,4-2-3-1,Steven Zuber,121505,AM,titulaire,espn
+2026-11-29T14:33:06+00:00,401896719,gre.1,G1,2026-11-29T15:00:00+00:00,Atromitos,Panathinaikos,Atromitos,4-2-3-1,Dani García,192734,LM,titulaire,espn
+2026-11-29T14:33:06+00:00,401896719,gre.1,G1,2026-11-29T15:00:00+00:00,Atromitos,Panathinaikos,Atromitos,4-2-3-1,Thanasis Karamanis,360400,RM,titulaire,espn
+2026-11-29T14:33:06+00:00,401896719,gre.1,G1,2026-11-29T15:00:00+00:00,Atromitos,Panathinaikos,Atromitos,4-2-3-1,Juan Perea,293915,F,titulaire,espn
+2026-11-29T14:33:06+00:00,401896719,gre.1,G1,2026-11-29T15:00:00+00:00,Atromitos,Panathinaikos,Atromitos,4-2-3-1,Serginho,264237,AM-L,titulaire,espn
+2026-11-29T14:33:06+00:00,401896719,gre.1,G1,2026-11-29T15:00:00+00:00,Atromitos,Panathinaikos,Atromitos,4-2-3-1,Samuel Moutoussamy,260932,AM-R,titulaire,espn
+2026-11-29T14:33:06+00:00,401896719,gre.1,G1,2026-11-29T15:00:00+00:00,Atromitos,Panathinaikos,Atromitos,4-2-3-1,Dimitris Tsakmakis,365715,D,remplacant,espn
+2026-11-29T14:33:06+00:00,401896719,gre.1,G1,2026-11-29T15:00:00+00:00,Atromitos,Panathinaikos,Atromitos,4-2-3-1,Theocharis Tsiggaras,291545,M,remplacant,espn
+2026-11-29T14:33:06+00:00,401896719,gre.1,G1,2026-11-29T15:00:00+00:00,Atromitos,Panathinaikos,Atromitos,4-2-3-1,Christopher Nuñez,121756,M,remplacant,espn
+2026-11-29T14:33:06+00:00,401896719,gre.1,G1,2026-11-29T15:00:00+00:00,Atromitos,Panathinaikos,Atromitos,4-2-3-1,Jere Uronen,172923,D,remplacant,espn
+2026-11-29T14:33:06+00:00,401896719,gre.1,G1,2026-11-29T15:00:00+00:00,Atromitos,Panathinaikos,Atromitos,4-2-3-1,Anastasios Kotsis,3130257,M,remplacant,espn
+2026-11-29T14:33:06+00:00,401896719,gre.1,G1,2026-11-29T15:00:00+00:00,Atromitos,Panathinaikos,Atromitos,4-2-3-1,Elton Hoxha,413662,M,remplacant,espn
+2026-11-29T14:33:06+00:00,401896719,gre.1,G1,2026-11-29T15:00:00+00:00,Atromitos,Panathinaikos,Atromitos,4-2-3-1,Kelvin Ofori,291442,M,remplacant,espn
+2026-11-29T14:33:06+00:00,401896719,gre.1,G1,2026-11-29T15:00:00+00:00,Atromitos,Panathinaikos,Atromitos,4-2-3-1,Seny Dieng,205253,G,remplacant,espn
+2026-11-29T14:33:06+00:00,401896719,gre.1,G1,2026-11-29T15:00:00+00:00,Atromitos,Panathinaikos,Atromitos,4-2-3-1,Panagiotis Tsantilas,392995,F,remplacant,espn
+2026-11-29T14:33:06+00:00,401896719,gre.1,G1,2026-11-29T15:00:00+00:00,Atromitos,Panathinaikos,Atromitos,4-2-3-1,Giorgos Tzovaras,289440,F,remplacant,espn
+2026-11-29T14:33:06+00:00,401896719,gre.1,G1,2026-11-29T15:00:00+00:00,Atromitos,Panathinaikos,Atromitos,4-2-3-1,Petros Tsagdis,3141568,D,remplacant,espn
+2026-11-29T14:33:06+00:00,401896719,gre.1,G1,2026-11-29T15:00:00+00:00,Atromitos,Panathinaikos,Atromitos,4-2-3-1,Eleutherios Lyratzis,270292,D,remplacant,espn
+2026-11-29T14:33:06+00:00,401896719,gre.1,G1,2026-11-29T15:00:00+00:00,Atromitos,Panathinaikos,Panathinaikos,4-2-3-1,Iñaki Peña,282680,G,titulaire,espn
+2026-11-29T14:33:06+00:00,401896719,gre.1,G1,2026-11-29T15:00:00+00:00,Atromitos,Panathinaikos,Panathinaikos,4-2-3-1,Rick Van Drongelen,229562,CD-L,titulaire,espn
+2026-11-29T14:33:06+00:00,401896719,gre.1,G1,2026-11-29T15:00:00+00:00,Atromitos,Panathinaikos,Panathinaikos,4-2-3-1,Stefan de Vrij,141443,CD-R,titulaire,espn
+2026-11-29T14:33:06+00:00,401896719,gre.1,G1,2026-11-29T15:00:00+00:00,Atromitos,Panathinaikos,Panathinaikos,4-2-3-1,Anass Salah-Eddine,297296,LB,titulaire,espn
+2026-11-29T14:33:06+00:00,401896719,gre.1,G1,2026-11-29T15:00:00+00:00,Atromitos,Panathinaikos,Panathinaikos,4-2-3-1,Davide Calabria,194747,RB,titulaire,espn
+2026-11-29T14:33:06+00:00,401896719,gre.1,G1,2026-11-29T15:00:00+00:00,Atromitos,Panathinaikos,Panathinaikos,4-2-3-1,Levi García,224632,AM,titulaire,espn
+2026-11-29T14:33:06+00:00,401896719,gre.1,G1,2026-11-29T15:00:00+00:00,Atromitos,Panathinaikos,Panathinaikos,4-2-3-1,Kings Kangwa,289073,LM,titulaire,espn
+2026-11-29T14:33:06+00:00,401896719,gre.1,G1,2026-11-29T15:00:00+00:00,Atromitos,Panathinaikos,Panathinaikos,4-2-3-1,Etienne Camara,312550,RM,titulaire,espn
+2026-11-29T14:33:06+00:00,401896719,gre.1,G1,2026-11-29T15:00:00+00:00,Atromitos,Panathinaikos,Panathinaikos,4-2-3-1,Cyriel Dessers,212250,F,titulaire,espn
+2026-11-29T14:33:06+00:00,401896719,gre.1,G1,2026-11-29T15:00:00+00:00,Atromitos,Panathinaikos,Panathinaikos,4-2-3-1,Andrews Tetteh,365703,AM-L,titulaire,espn
+2026-11-29T14:33:06+00:00,401896719,gre.1,G1,2026-11-29T15:00:00+00:00,Atromitos,Panathinaikos,Panathinaikos,4-2-3-1,Vicente Taborda,324043,AM-R,titulaire,espn
+2026-11-29T14:33:06+00:00,401896719,gre.1,G1,2026-11-29T15:00:00+00:00,Atromitos,Panathinaikos,Panathinaikos,4-2-3-1,Georgios Katris,366064,D,remplacant,espn
+2026-11-29T14:33:06+00:00,401896719,gre.1,G1,2026-11-29T15:00:00+00:00,Atromitos,Panathinaikos,Panathinaikos,4-2-3-1,Victor Kristiansen,310991,D,remplacant,espn
+2026-11-29T14:33:06+00:00,401896719,gre.1,G1,2026-11-29T15:00:00+00:00,Atromitos,Panathinaikos,Panathinaikos,4-2-3-1,Imran Louza,283699,M,remplacant,espn
+2026-11-29T14:33:06+00:00,401896719,gre.1,G1,2026-11-29T15:00:00+00:00,Atromitos,Panathinaikos,Panathinaikos,4-2-3-1,Lucas Cháves,215870,G,remplacant,espn
+2026-11-29T14:33:06+00:00,401896719,gre.1,G1,2026-11-29T15:00:00+00:00,Atromitos,Panathinaikos,Panathinaikos,4-2-3-1,Konstantinos Kotsaris,214534,G,remplacant,espn
+2026-11-29T14:33:06+00:00,401896719,gre.1,G1,2026-11-29T15:00:00+00:00,Atromitos,Panathinaikos,Panathinaikos,4-2-3-1,Erik Palmer-Brown,191847,D,remplacant,espn
+2026-11-29T14:33:06+00:00,401896719,gre.1,G1,2026-11-29T15:00:00+00:00,Atromitos,Panathinaikos,Panathinaikos,4-2-3-1,Sotiris Terzis,415169,F,remplacant,espn
+2026-11-29T14:33:06+00:00,401896719,gre.1,G1,2026-11-29T15:00:00+00:00,Atromitos,Panathinaikos,Panathinaikos,4-2-3-1,Adriano Jagusic,402292,M,remplacant,espn
+2026-11-29T14:33:06+00:00,401896719,gre.1,G1,2026-11-29T15:00:00+00:00,Atromitos,Panathinaikos,Panathinaikos,4-2-3-1,Sotiris Kontouris,368536,M,remplacant,espn
+2026-11-29T14:33:06+00:00,401896719,gre.1,G1,2026-11-29T15:00:00+00:00,Atromitos,Panathinaikos,Panathinaikos,4-2-3-1,Pedro Chirivella,222212,M,remplacant,espn
+2026-11-29T14:33:06+00:00,401896719,gre.1,G1,2026-11-29T15:00:00+00:00,Atromitos,Panathinaikos,Panathinaikos,4-2-3-1,Triantafyllos Tsapras,346306,M,remplacant,espn
+2026-11-29T14:33:06+00:00,401896719,gre.1,G1,2026-11-29T15:00:00+00:00,Atromitos,Panathinaikos,Panathinaikos,4-2-3-1,Elmin Rastoder,320850,F,remplacant,espn
+2026-11-29T14:33:06+00:00,401874552,den.1,DEN,2026-11-29T15:00:00+00:00,F.C. København,FC Midtjylland,F.C. København,3-4-2-1,Rúnar Rúnarsson,199330,G,titulaire,espn
+2026-11-29T14:33:06+00:00,401874552,den.1,DEN,2026-11-29T15:00:00+00:00,F.C. København,FC Midtjylland,F.C. København,3-4-2-1,Felix Beijmo,255253,D,titulaire,espn
+2026-11-29T14:33:06+00:00,401874552,den.1,DEN,2026-11-29T15:00:00+00:00,F.C. København,FC Midtjylland,F.C. København,3-4-2-1,Ákos Markgráf,385889,D,titulaire,espn
+2026-11-29T14:33:06+00:00,401874552,den.1,DEN,2026-11-29T15:00:00+00:00,F.C. København,FC Midtjylland,F.C. København,3-4-2-1,Junnosuke Suzuki,333663,D,titulaire,espn
+2026-11-29T14:33:06+00:00,401874552,den.1,DEN,2026-11-29T15:00:00+00:00,F.C. København,FC Midtjylland,F.C. København,3-4-2-1,Birger Meling,192115,M,titulaire,espn
+2026-11-29T14:33:06+00:00,401874552,den.1,DEN,2026-11-29T15:00:00+00:00,F.C. København,FC Midtjylland,F.C. København,3-4-2-1,Mohamed Elyounoussi,162484,M,titulaire,espn
+2026-11-29T14:33:06+00:00,401874552,den.1,DEN,2026-11-29T15:00:00+00:00,F.C. København,FC Midtjylland,F.C. København,3-4-2-1,Rodrigo Huescas,317453,M,titulaire,espn
+2026-11-29T14:33:06+00:00,401874552,den.1,DEN,2026-11-29T15:00:00+00:00,F.C. København,FC Midtjylland,F.C. København,3-4-2-1,Alex Král,257085,M,titulaire,espn
+2026-11-29T14:33:06+00:00,401874552,den.1,DEN,2026-11-29T15:00:00+00:00,F.C. København,FC Midtjylland,F.C. København,3-4-2-1,Robert,363213,M,titulaire,espn
+2026-11-29T14:33:06+00:00,401874552,den.1,DEN,2026-11-29T15:00:00+00:00,F.C. København,FC Midtjylland,F.C. København,3-4-2-1,William Clem,332428,M,titulaire,espn
+2026-11-29T14:33:06+00:00,401874552,den.1,DEN,2026-11-29T15:00:00+00:00,F.C. København,FC Midtjylland,F.C. København,3-4-2-1,Andreas Cornelius,176668,F,titulaire,espn
+2026-11-29T14:33:06+00:00,401874552,den.1,DEN,2026-11-29T15:00:00+00:00,F.C. København,FC Midtjylland,F.C. København,3-4-2-1,Hunor Németh,397863,M,remplacant,espn
+2026-11-29T14:33:06+00:00,401874552,den.1,DEN,2026-11-29T15:00:00+00:00,F.C. København,FC Midtjylland,F.C. København,3-4-2-1,Viktor Dadason,411168,F,remplacant,espn
+2026-11-29T14:33:06+00:00,401874552,den.1,DEN,2026-11-29T15:00:00+00:00,F.C. København,FC Midtjylland,F.C. København,3-4-2-1,Geovanni Vianney,418782,F,remplacant,espn
+2026-11-29T14:33:06+00:00,401874552,den.1,DEN,2026-11-29T15:00:00+00:00,F.C. København,FC Midtjylland,F.C. København,3-4-2-1,Thomas Delaney,151757,M,remplacant,espn
+2026-11-29T14:33:06+00:00,401874552,den.1,DEN,2026-11-29T15:00:00+00:00,F.C. København,FC Midtjylland,F.C. København,3-4-2-1,Kenay Myrie,399114,D,remplacant,espn
+2026-11-29T14:33:06+00:00,401874552,den.1,DEN,2026-11-29T15:00:00+00:00,F.C. København,FC Midtjylland,F.C. København,3-4-2-1,Maher Carrizo,376476,F,remplacant,espn
+2026-11-29T14:33:06+00:00,401874552,den.1,DEN,2026-11-29T15:00:00+00:00,F.C. København,FC Midtjylland,F.C. København,3-4-2-1,Thapelo Maseko,335450,F,remplacant,espn
+2026-11-29T14:33:06+00:00,401874552,den.1,DEN,2026-11-29T15:00:00+00:00,F.C. København,FC Midtjylland,F.C. København,3-4-2-1,Marcos López,151053,D,remplacant,espn
+2026-11-29T14:33:06+00:00,401874552,den.1,DEN,2026-11-29T15:00:00+00:00,F.C. København,FC Midtjylland,F.C. København,3-4-2-1,Tobias Breum-Harild,403042,G,remplacant,espn
+2026-11-29T14:33:06+00:00,401874552,den.1,DEN,2026-11-29T15:00:00+00:00,F.C. København,FC Midtjylland,FC Midtjylland,3-4-1-2,Elias Ólafsson,260843,G,titulaire,espn
+2026-11-29T14:33:06+00:00,401874552,den.1,DEN,2026-11-29T15:00:00+00:00,F.C. København,FC Midtjylland,FC Midtjylland,3-4-1-2,Andreas Maxsø,180719,D,titulaire,espn
+2026-11-29T14:33:06+00:00,401874552,den.1,DEN,2026-11-29T15:00:00+00:00,F.C. København,FC Midtjylland,FC Midtjylland,3-4-1-2,Ousmane Diao,357804,D,titulaire,espn
+2026-11-29T14:33:06+00:00,401874552,den.1,DEN,2026-11-29T15:00:00+00:00,F.C. København,FC Midtjylland,FC Midtjylland,3-4-1-2,Mads Bech Sørensen,239004,D,titulaire,espn
+2026-11-29T14:33:06+00:00,401874552,den.1,DEN,2026-11-29T15:00:00+00:00,F.C. København,FC Midtjylland,FC Midtjylland,3-4-1-2,Viktor Bak,320879,M,titulaire,espn
+2026-11-29T14:33:06+00:00,401874552,den.1,DEN,2026-11-29T15:00:00+00:00,F.C. København,FC Midtjylland,FC Midtjylland,3-4-1-2,Philip Billing,192660,M,titulaire,espn
+2026-11-29T14:33:06+00:00,401874552,den.1,DEN,2026-11-29T15:00:00+00:00,F.C. København,FC Midtjylland,FC Midtjylland,3-4-1-2,Pedro Bravo,316526,M,titulaire,espn
+2026-11-29T14:33:06+00:00,401874552,den.1,DEN,2026-11-29T15:00:00+00:00,F.C. København,FC Midtjylland,FC Midtjylland,3-4-1-2,Sofus Johannesen,392978,M,titulaire,espn
+2026-11-29T14:33:06+00:00,401874552,den.1,DEN,2026-11-29T15:00:00+00:00,F.C. København,FC Midtjylland,FC Midtjylland,3-4-1-2,Rasmus Kristensen,234787,M,titulaire,espn
+2026-11-29T14:33:06+00:00,401874552,den.1,DEN,2026-11-29T15:00:00+00:00,F.C. København,FC Midtjylland,FC Midtjylland,3-4-1-2,Cho Gue-Sung,303464,F,titulaire,espn
+2026-11-29T14:33:06+00:00,401874552,den.1,DEN,2026-11-29T15:00:00+00:00,F.C. København,FC Midtjylland,FC Midtjylland,3-4-1-2,Friday Etim,333739,F,titulaire,espn
+2026-11-29T14:33:06+00:00,401874552,den.1,DEN,2026-11-29T15:00:00+00:00,F.C. København,FC Midtjylland,FC Midtjylland,3-4-1-2,Ovie Ejeheri,310290,G,remplacant,espn
+2026-11-29T14:33:06+00:00,401874552,den.1,DEN,2026-11-29T15:00:00+00:00,F.C. København,FC Midtjylland,FC Midtjylland,3-4-1-2,Magnus Jensen,301297,D,remplacant,espn
+2026-11-29T14:33:06+00:00,401874552,den.1,DEN,2026-11-29T15:00:00+00:00,F.C. København,FC Midtjylland,FC Midtjylland,3-4-1-2,Mikel Gogorza,368628,F,remplacant,espn
+2026-11-29T14:33:06+00:00,401874552,den.1,DEN,2026-11-29T15:00:00+00:00,F.C. København,FC Midtjylland,FC Midtjylland,3-4-1-2,Stanley Iheanacho,370490,F,remplacant,espn
+2026-11-29T14:33:06+00:00,401874552,den.1,DEN,2026-11-29T15:00:00+00:00,F.C. København,FC Midtjylland,FC Midtjylland,3-4-1-2,Mileta Rajovic,357141,F,remplacant,espn
+2026-11-29T14:33:06+00:00,401874552,den.1,DEN,2026-11-29T15:00:00+00:00,F.C. København,FC Midtjylland,FC Midtjylland,3-4-1-2,Hong Hyun-Seok,271701,M,remplacant,espn
+2026-11-29T14:33:06+00:00,401874552,den.1,DEN,2026-11-29T15:00:00+00:00,F.C. København,FC Midtjylland,FC Midtjylland,3-4-1-2,Martin Erlic,216579,D,remplacant,espn
+2026-11-29T14:33:06+00:00,401874552,den.1,DEN,2026-11-29T15:00:00+00:00,F.C. København,FC Midtjylland,FC Midtjylland,3-4-1-2,Julius Emefile,418783,M,remplacant,espn
+2026-11-29T14:33:06+00:00,401874552,den.1,DEN,2026-11-29T15:00:00+00:00,F.C. København,FC Midtjylland,FC Midtjylland,3-4-1-2,Abdou Ndiaye,393751,D,remplacant,espn
