@@ -1,0 +1,168 @@
+collecte_le,event_id,ligue,division,coup_envoi,domicile,exterieur,equipe,formation,joueur,joueur_id,poste,statut,source
+2026-11-30T17:25:19+00:00,401875095,ita.1,I1,2026-11-30T17:30:00+00:00,Lecce,Atalanta,Lecce,4-3-3,Wladimiro Falcone,177812,G,titulaire,espn
+2026-11-30T17:25:19+00:00,401875095,ita.1,I1,2026-11-30T17:30:00+00:00,Lecce,Atalanta,Lecce,4-3-3,Elijah Scott,399632,D,remplacant,espn
+2026-11-30T17:25:19+00:00,401875095,ita.1,I1,2026-11-30T17:30:00+00:00,Lecce,Atalanta,Lecce,4-3-3,Olaf Gorter,374812,M,remplacant,espn
+2026-11-30T17:25:19+00:00,401875095,ita.1,I1,2026-11-30T17:30:00+00:00,Lecce,Atalanta,Lecce,4-3-3,Amar Ahmed,330550,F,titulaire,espn
+2026-11-30T17:25:19+00:00,401875095,ita.1,I1,2026-11-30T17:30:00+00:00,Lecce,Atalanta,Lecce,4-3-3,Sadik Fofana,324661,M,remplacant,espn
+2026-11-30T17:25:19+00:00,401875095,ita.1,I1,2026-11-30T17:30:00+00:00,Lecce,Atalanta,Lecce,4-3-3,Joel Monteiro,307893,F,titulaire,espn
+2026-11-30T17:25:19+00:00,401875095,ita.1,I1,2026-11-30T17:30:00+00:00,Lecce,Atalanta,Lecce,4-3-3,Corrie Ndaba,287673,D,remplacant,espn
+2026-11-30T17:25:19+00:00,401875095,ita.1,I1,2026-11-30T17:30:00+00:00,Lecce,Atalanta,Lecce,4-3-3,Youssef Maleh,241405,M,remplacant,espn
+2026-11-30T17:25:19+00:00,401875095,ita.1,I1,2026-11-30T17:30:00+00:00,Lecce,Atalanta,Lecce,4-3-3,Danilo Veiga,344844,D,titulaire,espn
+2026-11-30T17:25:19+00:00,401875095,ita.1,I1,2026-11-30T17:30:00+00:00,Lecce,Atalanta,Lecce,4-3-3,Ali Dembélé,356576,D,remplacant,espn
+2026-11-30T17:25:19+00:00,401875095,ita.1,I1,2026-11-30T17:30:00+00:00,Lecce,Atalanta,Lecce,4-3-3,Kialonda Gaspar,318604,D,titulaire,espn
+2026-11-30T17:25:19+00:00,401875095,ita.1,I1,2026-11-30T17:30:00+00:00,Lecce,Atalanta,Lecce,4-3-3,Antonino Gallo,277441,D,titulaire,espn
+2026-11-30T17:25:19+00:00,401875095,ita.1,I1,2026-11-30T17:30:00+00:00,Lecce,Atalanta,Lecce,4-3-3,Lassana Coulibaly,223947,M,titulaire,espn
+2026-11-30T17:25:19+00:00,401875095,ita.1,I1,2026-11-30T17:30:00+00:00,Lecce,Atalanta,Lecce,4-3-3,Marco Bleve,192570,G,remplacant,espn
+2026-11-30T17:25:19+00:00,401875095,ita.1,I1,2026-11-30T17:30:00+00:00,Lecce,Atalanta,Lecce,4-3-3,Francisco Esteban Sánchez,3123406,F,remplacant,espn
+2026-11-30T17:25:19+00:00,401875095,ita.1,I1,2026-11-30T17:30:00+00:00,Lecce,Atalanta,Lecce,4-3-3,Gaby Jean,346283,D,remplacant,espn
+2026-11-30T17:25:19+00:00,401875095,ita.1,I1,2026-11-30T17:30:00+00:00,Lecce,Atalanta,Lecce,4-3-3,Medon Berisha,341756,M,titulaire,espn
+2026-11-30T17:25:19+00:00,401875095,ita.1,I1,2026-11-30T17:30:00+00:00,Lecce,Atalanta,Lecce,4-3-3,Omri Gandelman,326642,M,remplacant,espn
+2026-11-30T17:25:19+00:00,401875095,ita.1,I1,2026-11-30T17:30:00+00:00,Lecce,Atalanta,Lecce,4-3-3,Jamil Siebert,307391,D,titulaire,espn
+2026-11-30T17:25:19+00:00,401875095,ita.1,I1,2026-11-30T17:30:00+00:00,Lecce,Atalanta,Lecce,4-3-3,Oumar Ngom,334793,M,titulaire,espn
+2026-11-30T17:25:19+00:00,401875095,ita.1,I1,2026-11-30T17:30:00+00:00,Lecce,Atalanta,Lecce,4-3-3,Nikola Stulic,304512,F,remplacant,espn
+2026-11-30T17:25:19+00:00,401875095,ita.1,I1,2026-11-30T17:30:00+00:00,Lecce,Atalanta,Lecce,4-3-3,Willem Geubbels,259744,F,titulaire,espn
+2026-11-30T17:25:19+00:00,401875095,ita.1,I1,2026-11-30T17:30:00+00:00,Lecce,Atalanta,Lecce,4-3-3,Alexandru Borbei,308318,G,remplacant,espn
+2026-11-30T17:25:19+00:00,401875095,ita.1,I1,2026-11-30T17:30:00+00:00,Lecce,Atalanta,Lecce,4-3-3,Konan N’Dri,286582,F,remplacant,espn
+2026-11-30T17:25:19+00:00,401875095,ita.1,I1,2026-11-30T17:30:00+00:00,Lecce,Atalanta,Atalanta,4-2-3-1,Marco Sportiello,174915,G,titulaire,espn
+2026-11-30T17:25:19+00:00,401875095,ita.1,I1,2026-11-30T17:30:00+00:00,Lecce,Atalanta,Atalanta,4-2-3-1,Giorgio Scalvini,309812,D,titulaire,espn
+2026-11-30T17:25:19+00:00,401875095,ita.1,I1,2026-11-30T17:30:00+00:00,Lecce,Atalanta,Atalanta,4-2-3-1,Davide Zappacosta,182627,D,titulaire,espn
+2026-11-30T17:25:19+00:00,401875095,ita.1,I1,2026-11-30T17:30:00+00:00,Lecce,Atalanta,Atalanta,4-2-3-1,Raoul Bellanova,268452,D,titulaire,espn
+2026-11-30T17:25:19+00:00,401875095,ita.1,I1,2026-11-30T17:30:00+00:00,Lecce,Atalanta,Atalanta,4-2-3-1,Thomas Kristensen,99909,D,titulaire,espn
+2026-11-30T17:25:19+00:00,401875095,ita.1,I1,2026-11-30T17:30:00+00:00,Lecce,Atalanta,Atalanta,4-2-3-1,Eljif Elmas,237435,M,titulaire,espn
+2026-11-30T17:25:19+00:00,401875095,ita.1,I1,2026-11-30T17:30:00+00:00,Lecce,Atalanta,Atalanta,4-2-3-1,Nicola Zalewski,288488,M,titulaire,espn
+2026-11-30T17:25:19+00:00,401875095,ita.1,I1,2026-11-30T17:30:00+00:00,Lecce,Atalanta,Atalanta,4-2-3-1,Mario Pasalic,189668,M,titulaire,espn
+2026-11-30T17:25:19+00:00,401875095,ita.1,I1,2026-11-30T17:30:00+00:00,Lecce,Atalanta,Atalanta,4-2-3-1,Charles De Ketelaere,296319,M,titulaire,espn
+2026-11-30T17:25:19+00:00,401875095,ita.1,I1,2026-11-30T17:30:00+00:00,Lecce,Atalanta,Atalanta,4-2-3-1,Franck Kessié,194711,M,titulaire,espn
+2026-11-30T17:25:19+00:00,401875095,ita.1,I1,2026-11-30T17:30:00+00:00,Lecce,Atalanta,Atalanta,4-2-3-1,Nikola Krstovic,258158,F,titulaire,espn
+2026-11-30T17:25:19+00:00,401875095,ita.1,I1,2026-11-30T17:30:00+00:00,Lecce,Atalanta,Atalanta,4-2-3-1,Kamaldeen Sulemana,303115,F,remplacant,espn
+2026-11-30T17:25:19+00:00,401875095,ita.1,I1,2026-11-30T17:30:00+00:00,Lecce,Atalanta,Atalanta,4-2-3-1,Lorenzo Bernasconi,303988,D,remplacant,espn
+2026-11-30T17:25:19+00:00,401875095,ita.1,I1,2026-11-30T17:30:00+00:00,Lecce,Atalanta,Atalanta,4-2-3-1,Relja Obric,399540,D,remplacant,espn
+2026-11-30T17:25:19+00:00,401875095,ita.1,I1,2026-11-30T17:30:00+00:00,Lecce,Atalanta,Atalanta,4-2-3-1,Sead Kolasinac,170553,D,remplacant,espn
+2026-11-30T17:25:19+00:00,401875095,ita.1,I1,2026-11-30T17:30:00+00:00,Lecce,Atalanta,Atalanta,4-2-3-1,Mattia Sonzogni,3130628,G,remplacant,espn
+2026-11-30T17:25:19+00:00,401875095,ita.1,I1,2026-11-30T17:30:00+00:00,Lecce,Atalanta,Atalanta,4-2-3-1,Lazar Samardzic,303296,M,remplacant,espn
+2026-11-30T17:25:19+00:00,401875095,ita.1,I1,2026-11-30T17:30:00+00:00,Lecce,Atalanta,Atalanta,4-2-3-1,Gianluca Gaetano,276692,M,remplacant,espn
+2026-11-30T17:25:19+00:00,401875095,ita.1,I1,2026-11-30T17:30:00+00:00,Lecce,Atalanta,Atalanta,4-2-3-1,Éderson,278210,M,remplacant,espn
+2026-11-30T17:25:19+00:00,401875095,ita.1,I1,2026-11-30T17:30:00+00:00,Lecce,Atalanta,Atalanta,4-2-3-1,Jon Rowe,118279,F,remplacant,espn
+2026-11-30T17:25:19+00:00,401875095,ita.1,I1,2026-11-30T17:30:00+00:00,Lecce,Atalanta,Atalanta,4-2-3-1,Piotr Pardel,421471,G,remplacant,espn
+2026-11-30T17:25:19+00:00,401875095,ita.1,I1,2026-11-30T17:30:00+00:00,Lecce,Atalanta,Atalanta,4-2-3-1,Gianluca Scamacca,233140,F,remplacant,espn
+2026-11-30T17:25:19+00:00,401888237,tur.1,T1,2026-11-30T18:00:00+00:00,Besiktas,Galatasaray,Besiktas,4-1-4-1,Alexander Nübel,205750,G,titulaire,espn
+2026-11-30T17:25:19+00:00,401888237,tur.1,T1,2026-11-30T18:00:00+00:00,Besiktas,Galatasaray,Besiktas,4-1-4-1,Emir Han Topcu,280711,CD-L,titulaire,espn
+2026-11-30T17:25:19+00:00,401888237,tur.1,T1,2026-11-30T18:00:00+00:00,Besiktas,Galatasaray,Besiktas,4-1-4-1,Emmanuel Agbadou,308449,CD-R,titulaire,espn
+2026-11-30T17:25:19+00:00,401888237,tur.1,T1,2026-11-30T18:00:00+00:00,Besiktas,Galatasaray,Besiktas,4-1-4-1,Salih Özcan,225563,DM,titulaire,espn
+2026-11-30T17:25:19+00:00,401888237,tur.1,T1,2026-11-30T18:00:00+00:00,Besiktas,Galatasaray,Besiktas,4-1-4-1,Ridvan Yilmaz,283691,LB,titulaire,espn
+2026-11-30T17:25:19+00:00,401888237,tur.1,T1,2026-11-30T18:00:00+00:00,Besiktas,Galatasaray,Besiktas,4-1-4-1,Amir Murillo,216420,RB,titulaire,espn
+2026-11-30T17:25:19+00:00,401888237,tur.1,T1,2026-11-30T18:00:00+00:00,Besiktas,Galatasaray,Besiktas,4-1-4-1,Orkun Kökçü,272700,CM-L,titulaire,espn
+2026-11-30T17:25:19+00:00,401888237,tur.1,T1,2026-11-30T18:00:00+00:00,Besiktas,Galatasaray,Besiktas,4-1-4-1,Wilfred Ndidi,187638,CM-R,titulaire,espn
+2026-11-30T17:25:19+00:00,401888237,tur.1,T1,2026-11-30T18:00:00+00:00,Besiktas,Galatasaray,Besiktas,4-1-4-1,Leandro Trossard,174980,LM,titulaire,espn
+2026-11-30T17:25:19+00:00,401888237,tur.1,T1,2026-11-30T18:00:00+00:00,Besiktas,Galatasaray,Besiktas,4-1-4-1,Ernest Poku,318534,RM,titulaire,espn
+2026-11-30T17:25:19+00:00,401888237,tur.1,T1,2026-11-30T18:00:00+00:00,Besiktas,Galatasaray,Besiktas,4-1-4-1,Dusan Vlahovic,235677,F,titulaire,espn
+2026-11-30T17:25:19+00:00,401888237,tur.1,T1,2026-11-30T18:00:00+00:00,Besiktas,Galatasaray,Besiktas,4-1-4-1,Oh Hyeon-Gyu,302434,F,remplacant,espn
+2026-11-30T17:25:19+00:00,401888237,tur.1,T1,2026-11-30T18:00:00+00:00,Besiktas,Galatasaray,Besiktas,4-1-4-1,Junior Olaitan,319985,M,remplacant,espn
+2026-11-30T17:25:19+00:00,401888237,tur.1,T1,2026-11-30T18:00:00+00:00,Besiktas,Galatasaray,Besiktas,4-1-4-1,Václav Cerný,217476,F,remplacant,espn
+2026-11-30T17:25:19+00:00,401888237,tur.1,T1,2026-11-30T18:00:00+00:00,Besiktas,Galatasaray,Besiktas,4-1-4-1,Fabio Miretti,323975,M,remplacant,espn
+2026-11-30T17:25:19+00:00,401888237,tur.1,T1,2026-11-30T18:00:00+00:00,Besiktas,Galatasaray,Besiktas,4-1-4-1,Ilhan Fakili,384290,F,remplacant,espn
+2026-11-30T17:25:19+00:00,401888237,tur.1,T1,2026-11-30T18:00:00+00:00,Besiktas,Galatasaray,Besiktas,4-1-4-1,Tiago Djaló,283682,D,remplacant,espn
+2026-11-30T17:25:19+00:00,401888237,tur.1,T1,2026-11-30T18:00:00+00:00,Besiktas,Galatasaray,Besiktas,4-1-4-1,Dogan Alemdar,278790,G,remplacant,espn
+2026-11-30T17:25:19+00:00,401888237,tur.1,T1,2026-11-30T18:00:00+00:00,Besiktas,Galatasaray,Besiktas,4-1-4-1,Taylan Bulut,372033,D,remplacant,espn
+2026-11-30T17:25:19+00:00,401888237,tur.1,T1,2026-11-30T18:00:00+00:00,Besiktas,Galatasaray,Besiktas,4-1-4-1,Kassoum Ouattara,345243,D,remplacant,espn
+2026-11-30T17:25:19+00:00,401888237,tur.1,T1,2026-11-30T18:00:00+00:00,Besiktas,Galatasaray,Besiktas,4-1-4-1,Kartal Kayra Yilmaz,283930,M,remplacant,espn
+2026-11-30T17:25:19+00:00,401888237,tur.1,T1,2026-11-30T18:00:00+00:00,Besiktas,Galatasaray,Galatasaray,4-2-3-1,Ugurcan Çakir,222922,G,titulaire,espn
+2026-11-30T17:25:19+00:00,401888237,tur.1,T1,2026-11-30T18:00:00+00:00,Besiktas,Galatasaray,Galatasaray,4-2-3-1,Abdülkerim Bardakçi,193149,CD-L,titulaire,espn
+2026-11-30T17:25:19+00:00,401888237,tur.1,T1,2026-11-30T18:00:00+00:00,Besiktas,Galatasaray,Galatasaray,4-2-3-1,Davinson Sánchez,197105,CD-R,titulaire,espn
+2026-11-30T17:25:19+00:00,401888237,tur.1,T1,2026-11-30T18:00:00+00:00,Besiktas,Galatasaray,Galatasaray,4-2-3-1,Ismail Jakobs,268796,LB,titulaire,espn
+2026-11-30T17:25:19+00:00,401888237,tur.1,T1,2026-11-30T18:00:00+00:00,Besiktas,Galatasaray,Galatasaray,4-2-3-1,Wilfried Singo,286569,RB,titulaire,espn
+2026-11-30T17:25:19+00:00,401888237,tur.1,T1,2026-11-30T18:00:00+00:00,Besiktas,Galatasaray,Galatasaray,4-2-3-1,Alexey Batrakov,355113,AM,titulaire,espn
+2026-11-30T17:25:19+00:00,401888237,tur.1,T1,2026-11-30T18:00:00+00:00,Besiktas,Galatasaray,Galatasaray,4-2-3-1,Mario Lemina,181729,LM,titulaire,espn
+2026-11-30T17:25:19+00:00,401888237,tur.1,T1,2026-11-30T18:00:00+00:00,Besiktas,Galatasaray,Galatasaray,4-2-3-1,Lucas Torreira,212973,RM,titulaire,espn
+2026-11-30T17:25:19+00:00,401888237,tur.1,T1,2026-11-30T18:00:00+00:00,Besiktas,Galatasaray,Galatasaray,4-2-3-1,Baris Alper Yilmaz,322538,F,titulaire,espn
+2026-11-30T17:25:19+00:00,401888237,tur.1,T1,2026-11-30T18:00:00+00:00,Besiktas,Galatasaray,Galatasaray,4-2-3-1,Eren Elmali,287678,AM-L,titulaire,espn
+2026-11-30T17:25:19+00:00,401888237,tur.1,T1,2026-11-30T18:00:00+00:00,Besiktas,Galatasaray,Galatasaray,4-2-3-1,Yunus Akgün,266575,AM-R,titulaire,espn
+2026-11-30T17:25:19+00:00,401888237,tur.1,T1,2026-11-30T18:00:00+00:00,Besiktas,Galatasaray,Galatasaray,4-2-3-1,Ilkay Gündogan,131424,M,remplacant,espn
+2026-11-30T17:25:19+00:00,401888237,tur.1,T1,2026-11-30T18:00:00+00:00,Besiktas,Galatasaray,Galatasaray,4-2-3-1,Lesley Ugochukwu,309563,M,remplacant,espn
+2026-11-30T17:25:19+00:00,401888237,tur.1,T1,2026-11-30T18:00:00+00:00,Besiktas,Galatasaray,Galatasaray,4-2-3-1,Leroy Sané,202641,F,remplacant,espn
+2026-11-30T17:25:19+00:00,401888237,tur.1,T1,2026-11-30T18:00:00+00:00,Besiktas,Galatasaray,Galatasaray,4-2-3-1,Renato Nhaga,402986,M,remplacant,espn
+2026-11-30T17:25:19+00:00,401888237,tur.1,T1,2026-11-30T18:00:00+00:00,Besiktas,Galatasaray,Galatasaray,4-2-3-1,Deniz Gül,350513,F,remplacant,espn
+2026-11-30T17:25:19+00:00,401888237,tur.1,T1,2026-11-30T18:00:00+00:00,Besiktas,Galatasaray,Galatasaray,4-2-3-1,El Chadaille Bitshiabu,304740,D,remplacant,espn
+2026-11-30T17:25:19+00:00,401888237,tur.1,T1,2026-11-30T18:00:00+00:00,Besiktas,Galatasaray,Galatasaray,4-2-3-1,Gabriel Sara,268478,M,remplacant,espn
+2026-11-30T17:25:19+00:00,401888237,tur.1,T1,2026-11-30T18:00:00+00:00,Besiktas,Galatasaray,Galatasaray,4-2-3-1,Günay Güvenc,217267,G,remplacant,espn
+2026-11-30T17:25:19+00:00,401888237,tur.1,T1,2026-11-30T18:00:00+00:00,Besiktas,Galatasaray,Galatasaray,4-2-3-1,Kaan Ayhan,159146,D,remplacant,espn
+2026-11-30T17:25:19+00:00,401888237,tur.1,T1,2026-11-30T18:00:00+00:00,Besiktas,Galatasaray,Galatasaray,4-2-3-1,Kazimcan Karatas,301345,D,remplacant,espn
+2026-11-30T17:25:19+00:00,401874578,den.1,DEN,2026-11-30T18:00:00+00:00,Odense Boldklub,FC Nordsjælland,Odense Boldklub,4-3-3,Viljar Myhra,194215,G,titulaire,espn
+2026-11-30T17:25:19+00:00,401874578,den.1,DEN,2026-11-30T18:00:00+00:00,Odense Boldklub,FC Nordsjælland,Odense Boldklub,4-3-3,Julius Berthel Askou,405519,CD-L,titulaire,espn
+2026-11-30T17:25:19+00:00,401874578,den.1,DEN,2026-11-30T18:00:00+00:00,Odense Boldklub,FC Nordsjælland,Odense Boldklub,4-3-3,Mikkel Rakneberg,335096,CD-R,titulaire,espn
+2026-11-30T17:25:19+00:00,401874578,den.1,DEN,2026-11-30T18:00:00+00:00,Odense Boldklub,FC Nordsjælland,Odense Boldklub,4-3-3,Marcus Mccoy,353462,LB,titulaire,espn
+2026-11-30T17:25:19+00:00,401874578,den.1,DEN,2026-11-30T18:00:00+00:00,Odense Boldklub,FC Nordsjælland,Odense Boldklub,4-3-3,Magnus Andersen,159996,RB,titulaire,espn
+2026-11-30T17:25:19+00:00,401874578,den.1,DEN,2026-11-30T18:00:00+00:00,Odense Boldklub,FC Nordsjælland,Odense Boldklub,4-3-3,Ismahila Ouédraogo,312748,CM,titulaire,espn
+2026-11-30T17:25:19+00:00,401874578,den.1,DEN,2026-11-30T18:00:00+00:00,Odense Boldklub,FC Nordsjælland,Odense Boldklub,4-3-3,Fredrik Ulvestad,147257,LM,titulaire,espn
+2026-11-30T17:25:19+00:00,401874578,den.1,DEN,2026-11-30T18:00:00+00:00,Odense Boldklub,FC Nordsjælland,Odense Boldklub,4-3-3,Rasmus Falk Jensen,193621,RM,titulaire,espn
+2026-11-30T17:25:19+00:00,401874578,den.1,DEN,2026-11-30T18:00:00+00:00,Odense Boldklub,FC Nordsjælland,Odense Boldklub,4-3-3,Noah Ganaus,365729,F,titulaire,espn
+2026-11-30T17:25:19+00:00,401874578,den.1,DEN,2026-11-30T18:00:00+00:00,Odense Boldklub,FC Nordsjælland,Odense Boldklub,4-3-3,Topi Keskinen,341438,LF,titulaire,espn
+2026-11-30T17:25:19+00:00,401874578,den.1,DEN,2026-11-30T18:00:00+00:00,Odense Boldklub,FC Nordsjælland,Odense Boldklub,4-3-3,Jann-Fiete Arp,261164,RF,titulaire,espn
+2026-11-30T17:25:19+00:00,401874578,den.1,DEN,2026-11-30T18:00:00+00:00,Odense Boldklub,FC Nordsjælland,Odense Boldklub,4-3-3,Alex Ahl-Holmström,281267,F,remplacant,espn
+2026-11-30T17:25:19+00:00,401874578,den.1,DEN,2026-11-30T18:00:00+00:00,Odense Boldklub,FC Nordsjælland,Odense Boldklub,4-3-3,Martin Hansen,108321,G,remplacant,espn
+2026-11-30T17:25:19+00:00,401874578,den.1,DEN,2026-11-30T18:00:00+00:00,Odense Boldklub,FC Nordsjælland,Odense Boldklub,4-3-3,Julian Pauli,387975,D,remplacant,espn
+2026-11-30T17:25:19+00:00,401874578,den.1,DEN,2026-11-30T18:00:00+00:00,Odense Boldklub,FC Nordsjælland,Odense Boldklub,4-3-3,Nikolaj Juul-Sandberg,403039,M,remplacant,espn
+2026-11-30T17:25:19+00:00,401874578,den.1,DEN,2026-11-30T18:00:00+00:00,Odense Boldklub,FC Nordsjælland,Odense Boldklub,4-3-3,Christian Gammelgaard,329740,F,remplacant,espn
+2026-11-30T17:25:19+00:00,401874578,den.1,DEN,2026-11-30T18:00:00+00:00,Odense Boldklub,FC Nordsjælland,Odense Boldklub,4-3-3,James Gomez,301019,D,remplacant,espn
+2026-11-30T17:25:19+00:00,401874578,den.1,DEN,2026-11-30T18:00:00+00:00,Odense Boldklub,FC Nordsjælland,Odense Boldklub,4-3-3,Adam Sorensen,270885,D,remplacant,espn
+2026-11-30T17:25:19+00:00,401874578,den.1,DEN,2026-11-30T18:00:00+00:00,Odense Boldklub,FC Nordsjælland,Odense Boldklub,4-3-3,Lasse Legolas,417257,F,remplacant,espn
+2026-11-30T17:25:19+00:00,401874578,den.1,DEN,2026-11-30T18:00:00+00:00,Odense Boldklub,FC Nordsjælland,Odense Boldklub,4-3-3,Peter Therkildsen,289435,D,remplacant,espn
+2026-11-30T17:25:19+00:00,401874578,den.1,DEN,2026-11-30T18:00:00+00:00,Odense Boldklub,FC Nordsjælland,FC Nordsjælland,3-4-3,Andreas Hansen,145645,G,titulaire,espn
+2026-11-30T17:25:19+00:00,401874578,den.1,DEN,2026-11-30T18:00:00+00:00,Odense Boldklub,FC Nordsjælland,FC Nordsjælland,3-4-3,Victor Nelsson,241138,CD,titulaire,espn
+2026-11-30T17:25:19+00:00,401874578,den.1,DEN,2026-11-30T18:00:00+00:00,Odense Boldklub,FC Nordsjælland,FC Nordsjælland,3-4-3,Noah Markmann,372633,CD-L,titulaire,espn
+2026-11-30T17:25:19+00:00,401874578,den.1,DEN,2026-11-30T18:00:00+00:00,Odense Boldklub,FC Nordsjælland,FC Nordsjælland,3-4-3,Markus Walker,400779,CD-R,titulaire,espn
+2026-11-30T17:25:19+00:00,401874578,den.1,DEN,2026-11-30T18:00:00+00:00,Odense Boldklub,FC Nordsjælland,FC Nordsjælland,3-4-3,Mark Brink Christensen,238401,CM-L,titulaire,espn
+2026-11-30T17:25:19+00:00,401874578,den.1,DEN,2026-11-30T18:00:00+00:00,Odense Boldklub,FC Nordsjælland,FC Nordsjælland,3-4-3,Justin Janssen,387494,CM-R,titulaire,espn
+2026-11-30T17:25:19+00:00,401874578,den.1,DEN,2026-11-30T18:00:00+00:00,Odense Boldklub,FC Nordsjælland,FC Nordsjælland,3-4-3,Runar Norheim,312960,LM,titulaire,espn
+2026-11-30T17:25:19+00:00,401874578,den.1,DEN,2026-11-30T18:00:00+00:00,Odense Boldklub,FC Nordsjælland,FC Nordsjælland,3-4-3,Peter Ankersen,146803,RM,titulaire,espn
+2026-11-30T17:25:19+00:00,401874578,den.1,DEN,2026-11-30T18:00:00+00:00,Odense Boldklub,FC Nordsjælland,FC Nordsjælland,3-4-3,Alexander Lind,202681,F,titulaire,espn
+2026-11-30T17:25:19+00:00,401874578,den.1,DEN,2026-11-30T18:00:00+00:00,Odense Boldklub,FC Nordsjælland,FC Nordsjælland,3-4-3,Ibrahim Adel,299619,CF-L,titulaire,espn
+2026-11-30T17:25:19+00:00,401874578,den.1,DEN,2026-11-30T18:00:00+00:00,Odense Boldklub,FC Nordsjælland,FC Nordsjælland,3-4-3,Hjalte Boe Rasmussen,402527,CF-R,titulaire,espn
+2026-11-30T17:25:19+00:00,401874578,den.1,DEN,2026-11-30T18:00:00+00:00,Odense Boldklub,FC Nordsjælland,FC Nordsjælland,3-4-3,Nicklas Rojkjaer,249171,M,remplacant,espn
+2026-11-30T17:25:19+00:00,401874578,den.1,DEN,2026-11-30T18:00:00+00:00,Odense Boldklub,FC Nordsjælland,FC Nordsjælland,3-4-3,Juho Lähteenmäki,372632,D,remplacant,espn
+2026-11-30T17:25:19+00:00,401874578,den.1,DEN,2026-11-30T18:00:00+00:00,Odense Boldklub,FC Nordsjælland,FC Nordsjælland,3-4-3,Jakob Busk,170636,G,remplacant,espn
+2026-11-30T17:25:19+00:00,401874578,den.1,DEN,2026-11-30T18:00:00+00:00,Odense Boldklub,FC Nordsjælland,FC Nordsjælland,3-4-3,Mamadou Sadio,335421,M,remplacant,espn
+2026-11-30T17:25:19+00:00,401874578,den.1,DEN,2026-11-30T18:00:00+00:00,Odense Boldklub,FC Nordsjælland,FC Nordsjælland,3-4-3,Malte Heyde,406537,M,remplacant,espn
+2026-11-30T17:25:19+00:00,401874578,den.1,DEN,2026-11-30T18:00:00+00:00,Odense Boldklub,FC Nordsjælland,FC Nordsjælland,3-4-3,Villum Berthelsen,401465,M,remplacant,espn
+2026-11-30T17:25:19+00:00,401874578,den.1,DEN,2026-11-30T18:00:00+00:00,Odense Boldklub,FC Nordsjælland,FC Nordsjælland,3-4-3,Prince Amoako,362789,F,remplacant,espn
+2026-11-30T17:25:19+00:00,401874578,den.1,DEN,2026-11-30T18:00:00+00:00,Odense Boldklub,FC Nordsjælland,FC Nordsjælland,3-4-3,Stephen Acquah,378549,D,remplacant,espn
+2026-11-30T17:25:19+00:00,401874578,den.1,DEN,2026-11-30T18:00:00+00:00,Odense Boldklub,FC Nordsjælland,FC Nordsjælland,3-4-3,Tobias Salquist,238412,D,remplacant,espn
+2026-11-30T17:25:19+00:00,401843496,nor.1,NOR,2026-11-30T18:00:00+00:00,Lillestrom,Hamarkameratene,Lillestrom,4-1-4-1,Pontus Dahlberg,235504,G,titulaire,espn
+2026-11-30T17:25:19+00:00,401843496,nor.1,NOR,2026-11-30T18:00:00+00:00,Lillestrom,Hamarkameratene,Lillestrom,4-1-4-1,Stian Kristiansen,368078,CD-L,titulaire,espn
+2026-11-30T17:25:19+00:00,401843496,nor.1,NOR,2026-11-30T18:00:00+00:00,Lillestrom,Hamarkameratene,Lillestrom,4-1-4-1,Sander Moen Foss,271767,CD-R,titulaire,espn
+2026-11-30T17:25:19+00:00,401843496,nor.1,NOR,2026-11-30T18:00:00+00:00,Lillestrom,Hamarkameratene,Lillestrom,4-1-4-1,Filip Ottosson,357025,DM,titulaire,espn
+2026-11-30T17:25:19+00:00,401843496,nor.1,NOR,2026-11-30T18:00:00+00:00,Lillestrom,Hamarkameratene,Lillestrom,4-1-4-1,Frederik Elkaer,304140,LB,titulaire,espn
+2026-11-30T17:25:19+00:00,401843496,nor.1,NOR,2026-11-30T18:00:00+00:00,Lillestrom,Hamarkameratene,Lillestrom,4-1-4-1,Sturla Ottesen,308547,RB,titulaire,espn
+2026-11-30T17:25:19+00:00,401843496,nor.1,NOR,2026-11-30T18:00:00+00:00,Lillestrom,Hamarkameratene,Lillestrom,4-1-4-1,Gustav Nyheim,363001,CM-L,titulaire,espn
+2026-11-30T17:25:19+00:00,401843496,nor.1,NOR,2026-11-30T18:00:00+00:00,Lillestrom,Hamarkameratene,Lillestrom,4-1-4-1,Henrik Melland,333776,CM-R,titulaire,espn
+2026-11-30T17:25:19+00:00,401843496,nor.1,NOR,2026-11-30T18:00:00+00:00,Lillestrom,Hamarkameratene,Lillestrom,4-1-4-1,Gustav Nordh,312881,LM,titulaire,espn
+2026-11-30T17:25:19+00:00,401843496,nor.1,NOR,2026-11-30T18:00:00+00:00,Lillestrom,Hamarkameratene,Lillestrom,4-1-4-1,Thomas Lehne Olsen,221124,RM,titulaire,espn
+2026-11-30T17:25:19+00:00,401843496,nor.1,NOR,2026-11-30T18:00:00+00:00,Lillestrom,Hamarkameratene,Lillestrom,4-1-4-1,Vá,255219,F,titulaire,espn
+2026-11-30T17:25:19+00:00,401843496,nor.1,NOR,2026-11-30T18:00:00+00:00,Lillestrom,Hamarkameratene,Lillestrom,4-1-4-1,Eric Kitolano,223137,M,remplacant,espn
+2026-11-30T17:25:19+00:00,401843496,nor.1,NOR,2026-11-30T18:00:00+00:00,Lillestrom,Hamarkameratene,Lillestrom,4-1-4-1,Linus Alperud,416559,M,remplacant,espn
+2026-11-30T17:25:19+00:00,401843496,nor.1,NOR,2026-11-30T18:00:00+00:00,Lillestrom,Hamarkameratene,Lillestrom,4-1-4-1,Stefan Hagerup,234973,G,remplacant,espn
+2026-11-30T17:25:19+00:00,401843496,nor.1,NOR,2026-11-30T18:00:00+00:00,Lillestrom,Hamarkameratene,Lillestrom,4-1-4-1,Lars Ranger,267062,D,remplacant,espn
+2026-11-30T17:25:19+00:00,401843496,nor.1,NOR,2026-11-30T18:00:00+00:00,Lillestrom,Hamarkameratene,Lillestrom,4-1-4-1,Camil Jebara,363494,F,remplacant,espn
+2026-11-30T17:25:19+00:00,401843496,nor.1,NOR,2026-11-30T18:00:00+00:00,Lillestrom,Hamarkameratene,Lillestrom,4-1-4-1,Yaw Paintsil,358392,M,remplacant,espn
+2026-11-30T17:25:19+00:00,401843496,nor.1,NOR,2026-11-30T18:00:00+00:00,Lillestrom,Hamarkameratene,Lillestrom,4-1-4-1,Kevin Martin Krygard,236589,M,remplacant,espn
+2026-11-30T17:25:19+00:00,401843496,nor.1,NOR,2026-11-30T18:00:00+00:00,Lillestrom,Hamarkameratene,Lillestrom,4-1-4-1,Ruben Gabrielsen,133099,D,remplacant,espn
+2026-11-30T17:25:19+00:00,401843496,nor.1,NOR,2026-11-30T18:00:00+00:00,Lillestrom,Hamarkameratene,Hamarkameratene,5-3-2,Markus Sandberg,134074,G,titulaire,espn
+2026-11-30T17:25:19+00:00,401843496,nor.1,NOR,2026-11-30T18:00:00+00:00,Lillestrom,Hamarkameratene,Hamarkameratene,5-3-2,Fredrik Sjølstad,285184,CD,titulaire,espn
+2026-11-30T17:25:19+00:00,401843496,nor.1,NOR,2026-11-30T18:00:00+00:00,Lillestrom,Hamarkameratene,Hamarkameratene,5-3-2,João Barros,346716,CD-L,titulaire,espn
+2026-11-30T17:25:19+00:00,401843496,nor.1,NOR,2026-11-30T18:00:00+00:00,Lillestrom,Hamarkameratene,Hamarkameratene,5-3-2,Martin Gjone,340144,CD-R,titulaire,espn
+2026-11-30T17:25:19+00:00,401843496,nor.1,NOR,2026-11-30T18:00:00+00:00,Lillestrom,Hamarkameratene,Hamarkameratene,5-3-2,Aleksander Andresen,325012,LB,titulaire,espn
+2026-11-30T17:25:19+00:00,401843496,nor.1,NOR,2026-11-30T18:00:00+00:00,Lillestrom,Hamarkameratene,Hamarkameratene,5-3-2,Snorre Nilsen,312901,RB,titulaire,espn
+2026-11-30T17:25:19+00:00,401843496,nor.1,NOR,2026-11-30T18:00:00+00:00,Lillestrom,Hamarkameratene,Hamarkameratene,5-3-2,Luc Mares,223775,CM,titulaire,espn
+2026-11-30T17:25:19+00:00,401843496,nor.1,NOR,2026-11-30T18:00:00+00:00,Lillestrom,Hamarkameratene,Hamarkameratene,5-3-2,Aksel Potur,369973,CM-L,titulaire,espn
+2026-11-30T17:25:19+00:00,401843496,nor.1,NOR,2026-11-30T18:00:00+00:00,Lillestrom,Hamarkameratene,Hamarkameratene,5-3-2,Patrick Metcalfe,255624,CM-R,titulaire,espn
+2026-11-30T17:25:19+00:00,401843496,nor.1,NOR,2026-11-30T18:00:00+00:00,Lillestrom,Hamarkameratene,Hamarkameratene,5-3-2,David Benjamin,423030,CF-L,titulaire,espn
+2026-11-30T17:25:19+00:00,401843496,nor.1,NOR,2026-11-30T18:00:00+00:00,Lillestrom,Hamarkameratene,Hamarkameratene,5-3-2,Henrik Udahl,236418,CF-R,titulaire,espn
+2026-11-30T17:25:19+00:00,401843496,nor.1,NOR,2026-11-30T18:00:00+00:00,Lillestrom,Hamarkameratene,Hamarkameratene,5-3-2,Loris Mettler,354454,M,remplacant,espn
+2026-11-30T17:25:19+00:00,401843496,nor.1,NOR,2026-11-30T18:00:00+00:00,Lillestrom,Hamarkameratene,Hamarkameratene,5-3-2,Halvor Opsahl,333786,D,remplacant,espn
+2026-11-30T17:25:19+00:00,401843496,nor.1,NOR,2026-11-30T18:00:00+00:00,Lillestrom,Hamarkameratene,Hamarkameratene,5-3-2,Vidar Ari Jonsson,252810,M,remplacant,espn
+2026-11-30T17:25:19+00:00,401843496,nor.1,NOR,2026-11-30T18:00:00+00:00,Lillestrom,Hamarkameratene,Hamarkameratene,5-3-2,Ethan Amundsen-Day,389326,D,remplacant,espn
+2026-11-30T17:25:19+00:00,401843496,nor.1,NOR,2026-11-30T18:00:00+00:00,Lillestrom,Hamarkameratene,Hamarkameratene,5-3-2,Anders Trondsen,179771,M,remplacant,espn
+2026-11-30T17:25:19+00:00,401843496,nor.1,NOR,2026-11-30T18:00:00+00:00,Lillestrom,Hamarkameratene,Hamarkameratene,5-3-2,Blerton Isufi,397303,M,remplacant,espn
+2026-11-30T17:25:19+00:00,401843496,nor.1,NOR,2026-11-30T18:00:00+00:00,Lillestrom,Hamarkameratene,Hamarkameratene,5-3-2,Duarte Moreira,400022,F,remplacant,espn
+2026-11-30T17:25:19+00:00,401843496,nor.1,NOR,2026-11-30T18:00:00+00:00,Lillestrom,Hamarkameratene,Hamarkameratene,5-3-2,William Osnes-Ringen,380622,M,remplacant,espn
+2026-11-30T17:25:19+00:00,401843496,nor.1,NOR,2026-11-30T18:00:00+00:00,Lillestrom,Hamarkameratene,Hamarkameratene,5-3-2,Sander Østraat,343349,G,remplacant,espn
