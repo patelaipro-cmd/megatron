@@ -1,0 +1,3 @@
+collecte_le,source,bookmaker,type_ligne,division,coup_envoi,domicile,exterieur,evenement_id,cote_H,cote_D,cote_A,minutes_avant,horizon,url,sha256_brut,marche
+2026-11-30T21:07:00+00:00,espn,DraftKings,courante,E0,2026-12-01T20:00+00:00,Coventry City,Ipswich Town,401879221,2.35,3.5,3.0,1373.0,hors_fenetre,https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261201,6fe84f4a2371fb2660510e4494aaf64bda6dfca495dacf8fc9f69216d023f389,1X2
+2026-11-30T21:07:00+00:00,espn,DraftKings,ouverture,E0,2026-12-01T20:00+00:00,Coventry City,Ipswich Town,401879221,2.25,3.55,2.95,1373.0,ouverture,https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261201,6fe84f4a2371fb2660510e4494aaf64bda6dfca495dacf8fc9f69216d023f389,1X2
