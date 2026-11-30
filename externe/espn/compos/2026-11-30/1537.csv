@@ -1,0 +1,43 @@
+collecte_le,event_id,ligue,division,coup_envoi,domicile,exterieur,equipe,formation,joueur,joueur_id,poste,statut,source
+2026-11-30T15:37:03+00:00,401888239,tur.1,T1,2026-11-30T16:00:00+00:00,Goztepe,Trabzonspor,Goztepe,3-4-1-2,Arda Ozcimen,284251,G,titulaire,espn
+2026-11-30T15:37:03+00:00,401888239,tur.1,T1,2026-11-30T16:00:00+00:00,Goztepe,Trabzonspor,Goztepe,3-4-1-2,Noah Sonko Sundberg,195086,CD,titulaire,espn
+2026-11-30T15:37:03+00:00,401888239,tur.1,T1,2026-11-30T16:00:00+00:00,Goztepe,Trabzonspor,Goztepe,3-4-1-2,Malcom Bokele,319440,CD-L,titulaire,espn
+2026-11-30T15:37:03+00:00,401888239,tur.1,T1,2026-11-30T16:00:00+00:00,Goztepe,Trabzonspor,Goztepe,3-4-1-2,Taha Altikardes,330711,CD-R,titulaire,espn
+2026-11-30T15:37:03+00:00,401888239,tur.1,T1,2026-11-30T16:00:00+00:00,Goztepe,Trabzonspor,Goztepe,3-4-1-2,Novatus Miroshi,320217,CM-L,titulaire,espn
+2026-11-30T15:37:03+00:00,401888239,tur.1,T1,2026-11-30T16:00:00+00:00,Goztepe,Trabzonspor,Goztepe,3-4-1-2,Rhaldney,303072,CM-R,titulaire,espn
+2026-11-30T15:37:03+00:00,401888239,tur.1,T1,2026-11-30T16:00:00+00:00,Goztepe,Trabzonspor,Goztepe,3-4-1-2,Faustino Anjorin,282642,AM,titulaire,espn
+2026-11-30T15:37:03+00:00,401888239,tur.1,T1,2026-11-30T16:00:00+00:00,Goztepe,Trabzonspor,Goztepe,3-4-1-2,Richard Akonnor,355150,LM,titulaire,espn
+2026-11-30T15:37:03+00:00,401888239,tur.1,T1,2026-11-30T16:00:00+00:00,Goztepe,Trabzonspor,Goztepe,3-4-1-2,Arda Okan Kurtulan,325022,RM,titulaire,espn
+2026-11-30T15:37:03+00:00,401888239,tur.1,T1,2026-11-30T16:00:00+00:00,Goztepe,Trabzonspor,Goztepe,3-4-1-2,Juan,297074,CF-L,titulaire,espn
+2026-11-30T15:37:03+00:00,401888239,tur.1,T1,2026-11-30T16:00:00+00:00,Goztepe,Trabzonspor,Goztepe,3-4-1-2,Janderson,358165,CF-R,titulaire,espn
+2026-11-30T15:37:03+00:00,401888239,tur.1,T1,2026-11-30T16:00:00+00:00,Goztepe,Trabzonspor,Goztepe,3-4-1-2,Ogün Bayrak,387304,D,remplacant,espn
+2026-11-30T15:37:03+00:00,401888239,tur.1,T1,2026-11-30T16:00:00+00:00,Goztepe,Trabzonspor,Goztepe,3-4-1-2,Gökdeniz Bayrakdar,290465,F,remplacant,espn
+2026-11-30T15:37:03+00:00,401888239,tur.1,T1,2026-11-30T16:00:00+00:00,Goztepe,Trabzonspor,Goztepe,3-4-1-2,Sinclair Armstrong,330006,F,remplacant,espn
+2026-11-30T15:37:03+00:00,401888239,tur.1,T1,2026-11-30T16:00:00+00:00,Goztepe,Trabzonspor,Goztepe,3-4-1-2,Santos,285141,D,remplacant,espn
+2026-11-30T15:37:03+00:00,401888239,tur.1,T1,2026-11-30T16:00:00+00:00,Goztepe,Trabzonspor,Goztepe,3-4-1-2,André Henrique,361901,F,remplacant,espn
+2026-11-30T15:37:03+00:00,401888239,tur.1,T1,2026-11-30T16:00:00+00:00,Goztepe,Trabzonspor,Goztepe,3-4-1-2,Alexis Antunes,290184,M,remplacant,espn
+2026-11-30T15:37:03+00:00,401888239,tur.1,T1,2026-11-30T16:00:00+00:00,Goztepe,Trabzonspor,Goztepe,3-4-1-2,Mehmet Ozturk,266196,G,remplacant,espn
+2026-11-30T15:37:03+00:00,401888239,tur.1,T1,2026-11-30T16:00:00+00:00,Goztepe,Trabzonspor,Goztepe,3-4-1-2,Ege Yildirim,387319,D,remplacant,espn
+2026-11-30T15:37:03+00:00,401888239,tur.1,T1,2026-11-30T16:00:00+00:00,Goztepe,Trabzonspor,Goztepe,3-4-1-2,Alex Matos,335913,M,remplacant,espn
+2026-11-30T15:37:03+00:00,401888239,tur.1,T1,2026-11-30T16:00:00+00:00,Goztepe,Trabzonspor,Goztepe,3-4-1-2,Turaç Böke,387299,F,remplacant,espn
+2026-11-30T15:37:03+00:00,401888239,tur.1,T1,2026-11-30T16:00:00+00:00,Goztepe,Trabzonspor,Trabzonspor,4-3-3,André Onana,215340,G,titulaire,espn
+2026-11-30T15:37:03+00:00,401888239,tur.1,T1,2026-11-30T16:00:00+00:00,Goztepe,Trabzonspor,Trabzonspor,4-3-3,Stefan Savic,150541,CD-L,titulaire,espn
+2026-11-30T15:37:03+00:00,401888239,tur.1,T1,2026-11-30T16:00:00+00:00,Goztepe,Trabzonspor,Trabzonspor,4-3-3,Chibuike Nwaiwu,391744,CD-R,titulaire,espn
+2026-11-30T15:37:03+00:00,401888239,tur.1,T1,2026-11-30T16:00:00+00:00,Goztepe,Trabzonspor,Trabzonspor,4-3-3,Sidny Lopes Cabral,332394,LB,titulaire,espn
+2026-11-30T15:37:03+00:00,401888239,tur.1,T1,2026-11-30T16:00:00+00:00,Goztepe,Trabzonspor,Trabzonspor,4-3-3,Wagner Pina,365810,RB,titulaire,espn
+2026-11-30T15:37:03+00:00,401888239,tur.1,T1,2026-11-30T16:00:00+00:00,Goztepe,Trabzonspor,Trabzonspor,4-3-3,Fabinho,176287,CM,titulaire,espn
+2026-11-30T15:37:03+00:00,401888239,tur.1,T1,2026-11-30T16:00:00+00:00,Goztepe,Trabzonspor,Trabzonspor,4-3-3,Ernest Muçi,305542,LM,titulaire,espn
+2026-11-30T15:37:03+00:00,401888239,tur.1,T1,2026-11-30T16:00:00+00:00,Goztepe,Trabzonspor,Trabzonspor,4-3-3,Ozan Tufan,177084,RM,titulaire,espn
+2026-11-30T15:37:03+00:00,401888239,tur.1,T1,2026-11-30T16:00:00+00:00,Goztepe,Trabzonspor,Trabzonspor,4-3-3,Paul Onuachu,221738,F,titulaire,espn
+2026-11-30T15:37:03+00:00,401888239,tur.1,T1,2026-11-30T16:00:00+00:00,Goztepe,Trabzonspor,Trabzonspor,4-3-3,Noah Saviolo,410817,LF,titulaire,espn
+2026-11-30T15:37:03+00:00,401888239,tur.1,T1,2026-11-30T16:00:00+00:00,Goztepe,Trabzonspor,Trabzonspor,4-3-3,Mohamed Salah,173896,RF,titulaire,espn
+2026-11-30T15:37:03+00:00,401888239,tur.1,T1,2026-11-30T16:00:00+00:00,Goztepe,Trabzonspor,Trabzonspor,4-3-3,Ruslan Malinovskyi,208789,M,remplacant,espn
+2026-11-30T15:37:03+00:00,401888239,tur.1,T1,2026-11-30T16:00:00+00:00,Goztepe,Trabzonspor,Trabzonspor,4-3-3,Metehan Mimaroglu,323056,F,remplacant,espn
+2026-11-30T15:37:03+00:00,401888239,tur.1,T1,2026-11-30T16:00:00+00:00,Goztepe,Trabzonspor,Trabzonspor,4-3-3,Melih Kabasakal,305565,M,remplacant,espn
+2026-11-30T15:37:03+00:00,401888239,tur.1,T1,2026-11-30T16:00:00+00:00,Goztepe,Trabzonspor,Trabzonspor,4-3-3,Ali Habesoglu,410523,F,remplacant,espn
+2026-11-30T15:37:03+00:00,401888239,tur.1,T1,2026-11-30T16:00:00+00:00,Goztepe,Trabzonspor,Trabzonspor,4-3-3,Samet Akaydin,322807,D,remplacant,espn
+2026-11-30T15:37:03+00:00,401888239,tur.1,T1,2026-11-30T16:00:00+00:00,Goztepe,Trabzonspor,Trabzonspor,4-3-3,Cihan Canak,321113,F,remplacant,espn
+2026-11-30T15:37:03+00:00,401888239,tur.1,T1,2026-11-30T16:00:00+00:00,Goztepe,Trabzonspor,Trabzonspor,4-3-3,Mustafa Eskihellac,270325,D,remplacant,espn
+2026-11-30T15:37:03+00:00,401888239,tur.1,T1,2026-11-30T16:00:00+00:00,Goztepe,Trabzonspor,Trabzonspor,4-3-3,Ahmet Yildirim,31006,G,remplacant,espn
+2026-11-30T15:37:03+00:00,401888239,tur.1,T1,2026-11-30T16:00:00+00:00,Goztepe,Trabzonspor,Trabzonspor,4-3-3,Mehmet Umut Nayir,224357,F,remplacant,espn
+2026-11-30T15:37:03+00:00,401888239,tur.1,T1,2026-11-30T16:00:00+00:00,Goztepe,Trabzonspor,Trabzonspor,4-3-3,Cenk Özkacar,301348,D,remplacant,espn
