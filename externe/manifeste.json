@@ -1,22 +1,10 @@
 {
- "execution_le": "2026-12-02T00:21:14+00:00",
+ "execution_le": "2026-12-02T04:35:43+00:00",
  "sources": {
-  "sofascore": {
-   "statut": "erreur",
-   "erreur": "RuntimeError: HTTP 403 sur https://api.sofascore.com/api/v1/sport/football/scheduled-events/2026-12-02"
-  },
   "fpl": {
    "lignes": 199,
-   "fichier": "fpl/2026-12-02/0021.csv",
+   "fichier": "inchange",
    "statut": "ok"
-  },
-  "clubelo": {
-   "statut": "erreur",
-   "erreur": "URLError: <urlopen error timed out>"
-  },
-  "understat": {
-   "statut": "erreur",
-   "erreur": "OSError: Failed to download the required TLS library."
   },
   "apifootball": {
    "statut": "erreur",
