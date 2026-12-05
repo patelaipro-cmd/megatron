@@ -1,0 +1,953 @@
+collecte_le,event_id,ligue,division,coup_envoi,domicile,exterieur,equipe,formation,joueur,joueur_id,poste,statut,source
+2026-12-05T14:26:55+00:00,401879216,eng.1,E0,2026-12-05T15:00:00+00:00,AFC Bournemouth,Hull City,AFC Bournemouth,4-2-3-1,Djordje Petrovic,289824,G,titulaire,espn
+2026-12-05T14:26:55+00:00,401879216,eng.1,E0,2026-12-05T15:00:00+00:00,AFC Bournemouth,Hull City,AFC Bournemouth,4-2-3-1,Adrien Truffert,305684,D,titulaire,espn
+2026-12-05T14:26:55+00:00,401879216,eng.1,E0,2026-12-05T15:00:00+00:00,AFC Bournemouth,Hull City,AFC Bournemouth,4-2-3-1,Adam Smith,122268,D,titulaire,espn
+2026-12-05T14:26:55+00:00,401879216,eng.1,E0,2026-12-05T15:00:00+00:00,AFC Bournemouth,Hull City,AFC Bournemouth,4-2-3-1,James Hill,279155,D,titulaire,espn
+2026-12-05T14:26:55+00:00,401879216,eng.1,E0,2026-12-05T15:00:00+00:00,AFC Bournemouth,Hull City,AFC Bournemouth,4-2-3-1,António Silva,346588,D,titulaire,espn
+2026-12-05T14:26:55+00:00,401879216,eng.1,E0,2026-12-05T15:00:00+00:00,AFC Bournemouth,Hull City,AFC Bournemouth,4-2-3-1,Rayan,357719,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401879216,eng.1,E0,2026-12-05T15:00:00+00:00,AFC Bournemouth,Hull City,AFC Bournemouth,4-2-3-1,Marcus Tavernier,243364,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401879216,eng.1,E0,2026-12-05T15:00:00+00:00,AFC Bournemouth,Hull City,AFC Bournemouth,4-2-3-1,Justin Kluivert,245916,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401879216,eng.1,E0,2026-12-05T15:00:00+00:00,AFC Bournemouth,Hull City,AFC Bournemouth,4-2-3-1,Alex Scott,314790,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401879216,eng.1,E0,2026-12-05T15:00:00+00:00,AFC Bournemouth,Hull City,AFC Bournemouth,4-2-3-1,Tyler Adams,222776,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401879216,eng.1,E0,2026-12-05T15:00:00+00:00,AFC Bournemouth,Hull City,AFC Bournemouth,4-2-3-1,Evanilson,102368,F,titulaire,espn
+2026-12-05T14:26:55+00:00,401879216,eng.1,E0,2026-12-05T15:00:00+00:00,AFC Bournemouth,Hull City,AFC Bournemouth,4-2-3-1,Álvaro Rodríguez,353151,F,remplacant,espn
+2026-12-05T14:26:55+00:00,401879216,eng.1,E0,2026-12-05T15:00:00+00:00,AFC Bournemouth,Hull City,AFC Bournemouth,4-2-3-1,Julio Soler,339797,D,remplacant,espn
+2026-12-05T14:26:55+00:00,401879216,eng.1,E0,2026-12-05T15:00:00+00:00,AFC Bournemouth,Hull City,AFC Bournemouth,4-2-3-1,Michele Di Gregorio,240055,G,remplacant,espn
+2026-12-05T14:26:55+00:00,401879216,eng.1,E0,2026-12-05T15:00:00+00:00,AFC Bournemouth,Hull City,AFC Bournemouth,4-2-3-1,Junior Kroupi,361809,F,remplacant,espn
+2026-12-05T14:26:55+00:00,401879216,eng.1,E0,2026-12-05T15:00:00+00:00,AFC Bournemouth,Hull City,AFC Bournemouth,4-2-3-1,Lewis Cook,223452,M,remplacant,espn
+2026-12-05T14:26:55+00:00,401879216,eng.1,E0,2026-12-05T15:00:00+00:00,AFC Bournemouth,Hull City,AFC Bournemouth,4-2-3-1,Ryan Christie,93435,M,remplacant,espn
+2026-12-05T14:26:55+00:00,401879216,eng.1,E0,2026-12-05T15:00:00+00:00,AFC Bournemouth,Hull City,AFC Bournemouth,4-2-3-1,Amine Adli,291613,F,remplacant,espn
+2026-12-05T14:26:55+00:00,401879216,eng.1,E0,2026-12-05T15:00:00+00:00,AFC Bournemouth,Hull City,AFC Bournemouth,4-2-3-1,David Brooks,72487,M,remplacant,espn
+2026-12-05T14:26:55+00:00,401879216,eng.1,E0,2026-12-05T15:00:00+00:00,AFC Bournemouth,Hull City,AFC Bournemouth,4-2-3-1,Bafodé Diakité,282675,D,remplacant,espn
+2026-12-05T14:26:55+00:00,401879216,eng.1,E0,2026-12-05T15:00:00+00:00,AFC Bournemouth,Hull City,Hull City,5-4-1,Konstantinos Tzolakis,284199,G,titulaire,espn
+2026-12-05T14:26:55+00:00,401879216,eng.1,E0,2026-12-05T15:00:00+00:00,AFC Bournemouth,Hull City,Hull City,5-4-1,John Egan,168424,D,titulaire,espn
+2026-12-05T14:26:55+00:00,401879216,eng.1,E0,2026-12-05T15:00:00+00:00,AFC Bournemouth,Hull City,Hull City,5-4-1,Brooke Norton-Cuffy,311173,D,titulaire,espn
+2026-12-05T14:26:55+00:00,401879216,eng.1,E0,2026-12-05T15:00:00+00:00,AFC Bournemouth,Hull City,Hull City,5-4-1,Ryan Giles,243576,D,titulaire,espn
+2026-12-05T14:26:55+00:00,401879216,eng.1,E0,2026-12-05T15:00:00+00:00,AFC Bournemouth,Hull City,Hull City,5-4-1,Semi Ajayi,178051,D,titulaire,espn
+2026-12-05T14:26:55+00:00,401879216,eng.1,E0,2026-12-05T15:00:00+00:00,AFC Bournemouth,Hull City,Hull City,5-4-1,Nobel Mendy,356212,D,titulaire,espn
+2026-12-05T14:26:55+00:00,401879216,eng.1,E0,2026-12-05T15:00:00+00:00,AFC Bournemouth,Hull City,Hull City,5-4-1,Sorba Thomas,250478,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401879216,eng.1,E0,2026-12-05T15:00:00+00:00,AFC Bournemouth,Hull City,Hull City,5-4-1,Lucas Gourna-Douath,303338,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401879216,eng.1,E0,2026-12-05T15:00:00+00:00,AFC Bournemouth,Hull City,Hull City,5-4-1,Regan Slater,249851,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401879216,eng.1,E0,2026-12-05T15:00:00+00:00,AFC Bournemouth,Hull City,Hull City,5-4-1,Matt Crooks,153613,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401879216,eng.1,E0,2026-12-05T15:00:00+00:00,AFC Bournemouth,Hull City,Hull City,5-4-1,Mohamed-Ali Cho,306557,F,titulaire,espn
+2026-12-05T14:26:55+00:00,401879216,eng.1,E0,2026-12-05T15:00:00+00:00,AFC Bournemouth,Hull City,Hull City,5-4-1,Jens Hjerto Dahl,354149,M,remplacant,espn
+2026-12-05T14:26:55+00:00,401879216,eng.1,E0,2026-12-05T15:00:00+00:00,AFC Bournemouth,Hull City,Hull City,5-4-1,Ilyas Ansah,366363,F,remplacant,espn
+2026-12-05T14:26:55+00:00,401879216,eng.1,E0,2026-12-05T15:00:00+00:00,AFC Bournemouth,Hull City,Hull City,5-4-1,Mohamed Belloumi,320417,F,remplacant,espn
+2026-12-05T14:26:55+00:00,401879216,eng.1,E0,2026-12-05T15:00:00+00:00,AFC Bournemouth,Hull City,Hull City,5-4-1,Paddy McNair,210139,D,remplacant,espn
+2026-12-05T14:26:55+00:00,401879216,eng.1,E0,2026-12-05T15:00:00+00:00,AFC Bournemouth,Hull City,Hull City,5-4-1,Lewie Coyle,231826,D,remplacant,espn
+2026-12-05T14:26:55+00:00,401879216,eng.1,E0,2026-12-05T15:00:00+00:00,AFC Bournemouth,Hull City,Hull City,5-4-1,Jack Butland,157933,G,remplacant,espn
+2026-12-05T14:26:55+00:00,401879216,eng.1,E0,2026-12-05T15:00:00+00:00,AFC Bournemouth,Hull City,Hull City,5-4-1,Christos Mouzakitis,387657,M,remplacant,espn
+2026-12-05T14:26:55+00:00,401879216,eng.1,E0,2026-12-05T15:00:00+00:00,AFC Bournemouth,Hull City,Hull City,5-4-1,Lucas Herrington,392320,D,remplacant,espn
+2026-12-05T14:26:55+00:00,401879216,eng.1,E0,2026-12-05T15:00:00+00:00,AFC Bournemouth,Hull City,Hull City,5-4-1,Charlie Hughes,326187,D,remplacant,espn
+2026-12-05T14:26:55+00:00,401879215,eng.1,E0,2026-12-05T15:00:00+00:00,Aston Villa,Crystal Palace,Aston Villa,4-2-3-1,Zion Suzuki,265958,G,titulaire,espn
+2026-12-05T14:26:55+00:00,401879215,eng.1,E0,2026-12-05T15:00:00+00:00,Aston Villa,Crystal Palace,Aston Villa,4-2-3-1,Pau Torres,251100,CD-L,titulaire,espn
+2026-12-05T14:26:55+00:00,401879215,eng.1,E0,2026-12-05T15:00:00+00:00,Aston Villa,Crystal Palace,Aston Villa,4-2-3-1,Victor Lindelöf,204679,CD-R,titulaire,espn
+2026-12-05T14:26:55+00:00,401879215,eng.1,E0,2026-12-05T15:00:00+00:00,Aston Villa,Crystal Palace,Aston Villa,4-2-3-1,Ian Maatsen,281125,LB,titulaire,espn
+2026-12-05T14:26:55+00:00,401879215,eng.1,E0,2026-12-05T15:00:00+00:00,Aston Villa,Crystal Palace,Aston Villa,4-2-3-1,Matty Cash,234698,RB,titulaire,espn
+2026-12-05T14:26:55+00:00,401879215,eng.1,E0,2026-12-05T15:00:00+00:00,Aston Villa,Crystal Palace,Aston Villa,4-2-3-1,Emiliano Buendía,214375,AM,titulaire,espn
+2026-12-05T14:26:55+00:00,401879215,eng.1,E0,2026-12-05T15:00:00+00:00,Aston Villa,Crystal Palace,Aston Villa,4-2-3-1,João Gomes,301524,LM,titulaire,espn
+2026-12-05T14:26:55+00:00,401879215,eng.1,E0,2026-12-05T15:00:00+00:00,Aston Villa,Crystal Palace,Aston Villa,4-2-3-1,Taylor Harwood-Bellis,281121,RM,titulaire,espn
+2026-12-05T14:26:55+00:00,401879215,eng.1,E0,2026-12-05T15:00:00+00:00,Aston Villa,Crystal Palace,Aston Villa,4-2-3-1,Nicolas Jackson,308524,F,titulaire,espn
+2026-12-05T14:26:55+00:00,401879215,eng.1,E0,2026-12-05T15:00:00+00:00,Aston Villa,Crystal Palace,Aston Villa,4-2-3-1,Johan Manzambi,386992,AM-L,titulaire,espn
+2026-12-05T14:26:55+00:00,401879215,eng.1,E0,2026-12-05T15:00:00+00:00,Aston Villa,Crystal Palace,Aston Villa,4-2-3-1,John McGinn,162843,AM-R,titulaire,espn
+2026-12-05T14:26:55+00:00,401879215,eng.1,E0,2026-12-05T15:00:00+00:00,Aston Villa,Crystal Palace,Aston Villa,4-2-3-1,Marco Bizot,132233,G,remplacant,espn
+2026-12-05T14:26:55+00:00,401879215,eng.1,E0,2026-12-05T15:00:00+00:00,Aston Villa,Crystal Palace,Aston Villa,4-2-3-1,Modou Cissé,392682,D,remplacant,espn
+2026-12-05T14:26:55+00:00,401879215,eng.1,E0,2026-12-05T15:00:00+00:00,Aston Villa,Crystal Palace,Aston Villa,4-2-3-1,Aaron Wan-Bissaka,250945,D,remplacant,espn
+2026-12-05T14:26:55+00:00,401879215,eng.1,E0,2026-12-05T15:00:00+00:00,Aston Villa,Crystal Palace,Aston Villa,4-2-3-1,Leon Goretzka,174550,M,remplacant,espn
+2026-12-05T14:26:55+00:00,401879215,eng.1,E0,2026-12-05T15:00:00+00:00,Aston Villa,Crystal Palace,Aston Villa,4-2-3-1,Alysson,382839,F,remplacant,espn
+2026-12-05T14:26:55+00:00,401879215,eng.1,E0,2026-12-05T15:00:00+00:00,Aston Villa,Crystal Palace,Aston Villa,4-2-3-1,Boubacar Kamara,250936,M,remplacant,espn
+2026-12-05T14:26:55+00:00,401879215,eng.1,E0,2026-12-05T15:00:00+00:00,Aston Villa,Crystal Palace,Aston Villa,4-2-3-1,Ross Barkley,152469,M,remplacant,espn
+2026-12-05T14:26:55+00:00,401879215,eng.1,E0,2026-12-05T15:00:00+00:00,Aston Villa,Crystal Palace,Aston Villa,4-2-3-1,Brian Madjo,401451,F,remplacant,espn
+2026-12-05T14:26:55+00:00,401879215,eng.1,E0,2026-12-05T15:00:00+00:00,Aston Villa,Crystal Palace,Aston Villa,4-2-3-1,Ibrahim Mbaye,388522,F,remplacant,espn
+2026-12-05T14:26:55+00:00,401879215,eng.1,E0,2026-12-05T15:00:00+00:00,Aston Villa,Crystal Palace,Crystal Palace,3-4-2-1,Dean Henderson,234172,G,titulaire,espn
+2026-12-05T14:26:55+00:00,401879215,eng.1,E0,2026-12-05T15:00:00+00:00,Aston Villa,Crystal Palace,Crystal Palace,3-4-2-1,Axel Disasi,231718,CD,titulaire,espn
+2026-12-05T14:26:55+00:00,401879215,eng.1,E0,2026-12-05T15:00:00+00:00,Aston Villa,Crystal Palace,Crystal Palace,3-4-2-1,Jaydee Canvot,386252,CD-L,titulaire,espn
+2026-12-05T14:26:55+00:00,401879215,eng.1,E0,2026-12-05T15:00:00+00:00,Aston Villa,Crystal Palace,Crystal Palace,3-4-2-1,Chris Richards,272585,CD-R,titulaire,espn
+2026-12-05T14:26:55+00:00,401879215,eng.1,E0,2026-12-05T15:00:00+00:00,Aston Villa,Crystal Palace,Crystal Palace,3-4-2-1,Daichi Kamada,219362,CM-L,titulaire,espn
+2026-12-05T14:26:55+00:00,401879215,eng.1,E0,2026-12-05T15:00:00+00:00,Aston Villa,Crystal Palace,Crystal Palace,3-4-2-1,Adam Wharton,333419,CM-R,titulaire,espn
+2026-12-05T14:26:55+00:00,401879215,eng.1,E0,2026-12-05T15:00:00+00:00,Aston Villa,Crystal Palace,Crystal Palace,3-4-2-1,Ben Chilwell,225426,LM,titulaire,espn
+2026-12-05T14:26:55+00:00,401879215,eng.1,E0,2026-12-05T15:00:00+00:00,Aston Villa,Crystal Palace,Crystal Palace,3-4-2-1,Óscar Mingueza,276546,RM,titulaire,espn
+2026-12-05T14:26:55+00:00,401879215,eng.1,E0,2026-12-05T15:00:00+00:00,Aston Villa,Crystal Palace,Crystal Palace,3-4-2-1,Jean-Philippe Mateta,241187,F,titulaire,espn
+2026-12-05T14:26:55+00:00,401879215,eng.1,E0,2026-12-05T15:00:00+00:00,Aston Villa,Crystal Palace,Crystal Palace,3-4-2-1,Yéremy Pino,297370,CF-L,titulaire,espn
+2026-12-05T14:26:55+00:00,401879215,eng.1,E0,2026-12-05T15:00:00+00:00,Aston Villa,Crystal Palace,Crystal Palace,3-4-2-1,Darío Osorio,315668,CF-R,titulaire,espn
+2026-12-05T14:26:55+00:00,401879215,eng.1,E0,2026-12-05T15:00:00+00:00,Aston Villa,Crystal Palace,Crystal Palace,3-4-2-1,Will Hughes,168421,M,remplacant,espn
+2026-12-05T14:26:55+00:00,401879215,eng.1,E0,2026-12-05T15:00:00+00:00,Aston Villa,Crystal Palace,Crystal Palace,3-4-2-1,Anan Khalaili,332648,D,remplacant,espn
+2026-12-05T14:26:55+00:00,401879215,eng.1,E0,2026-12-05T15:00:00+00:00,Aston Villa,Crystal Palace,Crystal Palace,3-4-2-1,Jefferson Lerma,197399,M,remplacant,espn
+2026-12-05T14:26:55+00:00,401879215,eng.1,E0,2026-12-05T15:00:00+00:00,Aston Villa,Crystal Palace,Crystal Palace,3-4-2-1,Zavier Gozo,374519,F,remplacant,espn
+2026-12-05T14:26:55+00:00,401879215,eng.1,E0,2026-12-05T15:00:00+00:00,Aston Villa,Crystal Palace,Crystal Palace,3-4-2-1,Quinten Timber,282230,M,remplacant,espn
+2026-12-05T14:26:55+00:00,401879215,eng.1,E0,2026-12-05T15:00:00+00:00,Aston Villa,Crystal Palace,Crystal Palace,3-4-2-1,Dwight McNeil,273495,F,remplacant,espn
+2026-12-05T14:26:55+00:00,401879215,eng.1,E0,2026-12-05T15:00:00+00:00,Aston Villa,Crystal Palace,Crystal Palace,3-4-2-1,Jørgen Strand Larsen,252747,F,remplacant,espn
+2026-12-05T14:26:55+00:00,401879215,eng.1,E0,2026-12-05T15:00:00+00:00,Aston Villa,Crystal Palace,Crystal Palace,3-4-2-1,Eddie Nketiah,259486,F,remplacant,espn
+2026-12-05T14:26:55+00:00,401879215,eng.1,E0,2026-12-05T15:00:00+00:00,Aston Villa,Crystal Palace,Crystal Palace,3-4-2-1,Walter Benítez,195738,G,remplacant,espn
+2026-12-05T14:26:55+00:00,401879211,eng.1,E0,2026-12-05T15:00:00+00:00,Leeds United,Ipswich Town,Leeds United,3-4-2-1,James Trafford,307118,G,titulaire,espn
+2026-12-05T14:26:55+00:00,401879211,eng.1,E0,2026-12-05T15:00:00+00:00,Leeds United,Ipswich Town,Leeds United,3-4-2-1,James Justin,231863,D,titulaire,espn
+2026-12-05T14:26:55+00:00,401879211,eng.1,E0,2026-12-05T15:00:00+00:00,Leeds United,Ipswich Town,Leeds United,3-4-2-1,Nico Elvedi,212237,D,titulaire,espn
+2026-12-05T14:26:55+00:00,401879211,eng.1,E0,2026-12-05T15:00:00+00:00,Leeds United,Ipswich Town,Leeds United,3-4-2-1,Tarik Muharemovic,318390,D,titulaire,espn
+2026-12-05T14:26:55+00:00,401879211,eng.1,E0,2026-12-05T15:00:00+00:00,Leeds United,Ipswich Town,Leeds United,3-4-2-1,Gabriel Gudmundsson,250166,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401879211,eng.1,E0,2026-12-05T15:00:00+00:00,Leeds United,Ipswich Town,Leeds United,3-4-2-1,Ethan Ampadu,241317,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401879211,eng.1,E0,2026-12-05T15:00:00+00:00,Leeds United,Ipswich Town,Leeds United,3-4-2-1,Noah Okafor,270641,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401879211,eng.1,E0,2026-12-05T15:00:00+00:00,Leeds United,Ipswich Town,Leeds United,3-4-2-1,Sean Longstaff,251658,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401879211,eng.1,E0,2026-12-05T15:00:00+00:00,Leeds United,Ipswich Town,Leeds United,3-4-2-1,Jayden Bogle,243408,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401879211,eng.1,E0,2026-12-05T15:00:00+00:00,Leeds United,Ipswich Town,Leeds United,3-4-2-1,Ao Tanaka,253173,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401879211,eng.1,E0,2026-12-05T15:00:00+00:00,Leeds United,Ipswich Town,Leeds United,3-4-2-1,Dominic Calvert-Lewin,197717,F,titulaire,espn
+2026-12-05T14:26:55+00:00,401879211,eng.1,E0,2026-12-05T15:00:00+00:00,Leeds United,Ipswich Town,Leeds United,3-4-2-1,Harry Wilson,194801,F,remplacant,espn
+2026-12-05T14:26:55+00:00,401879211,eng.1,E0,2026-12-05T15:00:00+00:00,Leeds United,Ipswich Town,Leeds United,3-4-2-1,Anton Stach,304802,M,remplacant,espn
+2026-12-05T14:26:55+00:00,401879211,eng.1,E0,2026-12-05T15:00:00+00:00,Leeds United,Ipswich Town,Leeds United,3-4-2-1,Ilia Gruev,30116,M,remplacant,espn
+2026-12-05T14:26:55+00:00,401879211,eng.1,E0,2026-12-05T15:00:00+00:00,Leeds United,Ipswich Town,Leeds United,3-4-2-1,Michael Zetterer,184550,G,remplacant,espn
+2026-12-05T14:26:55+00:00,401879211,eng.1,E0,2026-12-05T15:00:00+00:00,Leeds United,Ipswich Town,Leeds United,3-4-2-1,Jaka Bijol,274649,D,remplacant,espn
+2026-12-05T14:26:55+00:00,401879211,eng.1,E0,2026-12-05T15:00:00+00:00,Leeds United,Ipswich Town,Leeds United,3-4-2-1,Joe Rodon,232325,D,remplacant,espn
+2026-12-05T14:26:55+00:00,401879211,eng.1,E0,2026-12-05T15:00:00+00:00,Leeds United,Ipswich Town,Leeds United,3-4-2-1,Melvin Bard,265923,D,remplacant,espn
+2026-12-05T14:26:55+00:00,401879211,eng.1,E0,2026-12-05T15:00:00+00:00,Leeds United,Ipswich Town,Leeds United,3-4-2-1,Brenden Aaronson,259653,M,remplacant,espn
+2026-12-05T14:26:55+00:00,401879211,eng.1,E0,2026-12-05T15:00:00+00:00,Leeds United,Ipswich Town,Leeds United,3-4-2-1,Lukas Nmecha,258956,F,remplacant,espn
+2026-12-05T14:26:55+00:00,401879211,eng.1,E0,2026-12-05T15:00:00+00:00,Leeds United,Ipswich Town,Ipswich Town,3-4-2-1,Christian Walton,168746,G,titulaire,espn
+2026-12-05T14:26:55+00:00,401879211,eng.1,E0,2026-12-05T15:00:00+00:00,Leeds United,Ipswich Town,Ipswich Town,3-4-2-1,Dara O'Shea,243440,D,titulaire,espn
+2026-12-05T14:26:55+00:00,401879211,eng.1,E0,2026-12-05T15:00:00+00:00,Leeds United,Ipswich Town,Ipswich Town,3-4-2-1,Issa Diop,230963,D,titulaire,espn
+2026-12-05T14:26:55+00:00,401879211,eng.1,E0,2026-12-05T15:00:00+00:00,Leeds United,Ipswich Town,Ipswich Town,3-4-2-1,Jacob Greaves,291174,D,titulaire,espn
+2026-12-05T14:26:55+00:00,401879211,eng.1,E0,2026-12-05T15:00:00+00:00,Leeds United,Ipswich Town,Ipswich Town,3-4-2-1,Florentino,256607,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401879211,eng.1,E0,2026-12-05T15:00:00+00:00,Leeds United,Ipswich Town,Ipswich Town,3-4-2-1,Fatawu Issahaku,318680,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401879211,eng.1,E0,2026-12-05T15:00:00+00:00,Leeds United,Ipswich Town,Ipswich Town,3-4-2-1,Julio Enciso,20975,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401879211,eng.1,E0,2026-12-05T15:00:00+00:00,Leeds United,Ipswich Town,Ipswich Town,3-4-2-1,Sasa Lukic,222300,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401879211,eng.1,E0,2026-12-05T15:00:00+00:00,Leeds United,Ipswich Town,Ipswich Town,3-4-2-1,Leif Davis,283086,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401879211,eng.1,E0,2026-12-05T15:00:00+00:00,Leeds United,Ipswich Town,Ipswich Town,3-4-2-1,Abdoul Ouattara,336794,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401879211,eng.1,E0,2026-12-05T15:00:00+00:00,Leeds United,Ipswich Town,Ipswich Town,3-4-2-1,Emersonn,322654,F,titulaire,espn
+2026-12-05T14:26:55+00:00,401879211,eng.1,E0,2026-12-05T15:00:00+00:00,Leeds United,Ipswich Town,Ipswich Town,3-4-2-1,Cedric Kipre,243648,D,remplacant,espn
+2026-12-05T14:26:55+00:00,401879211,eng.1,E0,2026-12-05T15:00:00+00:00,Leeds United,Ipswich Town,Ipswich Town,3-4-2-1,Kjell Scherpen,246244,G,remplacant,espn
+2026-12-05T14:26:55+00:00,401879211,eng.1,E0,2026-12-05T15:00:00+00:00,Leeds United,Ipswich Town,Ipswich Town,3-4-2-1,Daizen Maeda,286347,F,remplacant,espn
+2026-12-05T14:26:55+00:00,401879211,eng.1,E0,2026-12-05T15:00:00+00:00,Leeds United,Ipswich Town,Ipswich Town,3-4-2-1,Chuba Akpom,181092,F,remplacant,espn
+2026-12-05T14:26:55+00:00,401879211,eng.1,E0,2026-12-05T15:00:00+00:00,Leeds United,Ipswich Town,Ipswich Town,3-4-2-1,Jack Clarke,269343,M,remplacant,espn
+2026-12-05T14:26:55+00:00,401879211,eng.1,E0,2026-12-05T15:00:00+00:00,Leeds United,Ipswich Town,Ipswich Town,3-4-2-1,Marcelino Núñez,301554,M,remplacant,espn
+2026-12-05T14:26:55+00:00,401879211,eng.1,E0,2026-12-05T15:00:00+00:00,Leeds United,Ipswich Town,Ipswich Town,3-4-2-1,Jaden Philogene,295370,F,remplacant,espn
+2026-12-05T14:26:55+00:00,401879211,eng.1,E0,2026-12-05T15:00:00+00:00,Leeds United,Ipswich Town,Ipswich Town,3-4-2-1,Zian Flemming,261598,F,remplacant,espn
+2026-12-05T14:26:55+00:00,401879211,eng.1,E0,2026-12-05T15:00:00+00:00,Leeds United,Ipswich Town,Ipswich Town,3-4-2-1,Azor Matusiwa,246825,M,remplacant,espn
+2026-12-05T14:26:55+00:00,401879210,eng.1,E0,2026-12-05T15:00:00+00:00,Manchester United,Coventry City,Manchester United,4-2-3-1,Senne Lammens,301425,G,titulaire,espn
+2026-12-05T14:26:55+00:00,401879210,eng.1,E0,2026-12-05T15:00:00+00:00,Manchester United,Coventry City,Manchester United,4-2-3-1,Luke Shaw,167127,D,titulaire,espn
+2026-12-05T14:26:55+00:00,401879210,eng.1,E0,2026-12-05T15:00:00+00:00,Manchester United,Coventry City,Manchester United,4-2-3-1,Harry Maguire,157073,D,titulaire,espn
+2026-12-05T14:26:55+00:00,401879210,eng.1,E0,2026-12-05T15:00:00+00:00,Manchester United,Coventry City,Manchester United,4-2-3-1,Diogo Dalot,238902,D,titulaire,espn
+2026-12-05T14:26:55+00:00,401879210,eng.1,E0,2026-12-05T15:00:00+00:00,Manchester United,Coventry City,Manchester United,4-2-3-1,Leny Yoro,340206,D,titulaire,espn
+2026-12-05T14:26:55+00:00,401879210,eng.1,E0,2026-12-05T15:00:00+00:00,Manchester United,Coventry City,Manchester United,4-2-3-1,Andrey Santos,314858,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401879210,eng.1,E0,2026-12-05T15:00:00+00:00,Manchester United,Coventry City,Manchester United,4-2-3-1,Bruno Fernandes,124091,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401879210,eng.1,E0,2026-12-05T15:00:00+00:00,Manchester United,Coventry City,Manchester United,4-2-3-1,Bryan Mbeumo,271170,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401879210,eng.1,E0,2026-12-05T15:00:00+00:00,Manchester United,Coventry City,Manchester United,4-2-3-1,Mason Mount,231167,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401879210,eng.1,E0,2026-12-05T15:00:00+00:00,Manchester United,Coventry City,Manchester United,4-2-3-1,Youri Tielemans,193297,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401879210,eng.1,E0,2026-12-05T15:00:00+00:00,Manchester United,Coventry City,Manchester United,4-2-3-1,Matheus Cunha,259902,F,titulaire,espn
+2026-12-05T14:26:55+00:00,401879210,eng.1,E0,2026-12-05T15:00:00+00:00,Manchester United,Coventry City,Manchester United,4-2-3-1,Shea Lacey,358180,F,remplacant,espn
+2026-12-05T14:26:55+00:00,401879210,eng.1,E0,2026-12-05T15:00:00+00:00,Manchester United,Coventry City,Manchester United,4-2-3-1,Ayden Heaven,356044,D,remplacant,espn
+2026-12-05T14:26:55+00:00,401879210,eng.1,E0,2026-12-05T15:00:00+00:00,Manchester United,Coventry City,Manchester United,4-2-3-1,Tyler Fletcher,393138,M,remplacant,espn
+2026-12-05T14:26:55+00:00,401879210,eng.1,E0,2026-12-05T15:00:00+00:00,Manchester United,Coventry City,Manchester United,4-2-3-1,Karl Darlow,130877,G,remplacant,espn
+2026-12-05T14:26:55+00:00,401879210,eng.1,E0,2026-12-05T15:00:00+00:00,Manchester United,Coventry City,Manchester United,4-2-3-1,Matthijs de Ligt,239349,D,remplacant,espn
+2026-12-05T14:26:55+00:00,401879210,eng.1,E0,2026-12-05T15:00:00+00:00,Manchester United,Coventry City,Manchester United,4-2-3-1,Amad Diallo,291630,F,remplacant,espn
+2026-12-05T14:26:55+00:00,401879210,eng.1,E0,2026-12-05T15:00:00+00:00,Manchester United,Coventry City,Manchester United,4-2-3-1,Joshua Zirkzee,276327,F,remplacant,espn
+2026-12-05T14:26:55+00:00,401879210,eng.1,E0,2026-12-05T15:00:00+00:00,Manchester United,Coventry City,Manchester United,4-2-3-1,Noussair Mazraoui,239350,D,remplacant,espn
+2026-12-05T14:26:55+00:00,401879210,eng.1,E0,2026-12-05T15:00:00+00:00,Manchester United,Coventry City,Manchester United,4-2-3-1,Patrick Dorgu,366781,D,remplacant,espn
+2026-12-05T14:26:55+00:00,401879210,eng.1,E0,2026-12-05T15:00:00+00:00,Manchester United,Coventry City,Coventry City,4-2-3-1,Carl Rushworth,307069,G,titulaire,espn
+2026-12-05T14:26:55+00:00,401879210,eng.1,E0,2026-12-05T15:00:00+00:00,Manchester United,Coventry City,Coventry City,4-2-3-1,Bobby Thomas,303931,D,titulaire,espn
+2026-12-05T14:26:55+00:00,401879210,eng.1,E0,2026-12-05T15:00:00+00:00,Manchester United,Coventry City,Coventry City,4-2-3-1,Ethan Pinnock,241093,D,titulaire,espn
+2026-12-05T14:26:55+00:00,401879210,eng.1,E0,2026-12-05T15:00:00+00:00,Manchester United,Coventry City,Coventry City,4-2-3-1,Stephen Mfuni,374220,D,titulaire,espn
+2026-12-05T14:26:55+00:00,401879210,eng.1,E0,2026-12-05T15:00:00+00:00,Manchester United,Coventry City,Coventry City,4-2-3-1,Milan van Ewijk,281139,D,titulaire,espn
+2026-12-05T14:26:55+00:00,401879210,eng.1,E0,2026-12-05T15:00:00+00:00,Manchester United,Coventry City,Coventry City,4-2-3-1,Tatsuhiro Sakamoto,302002,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401879210,eng.1,E0,2026-12-05T15:00:00+00:00,Manchester United,Coventry City,Coventry City,4-2-3-1,Matt Grimes,191337,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401879210,eng.1,E0,2026-12-05T15:00:00+00:00,Manchester United,Coventry City,Coventry City,4-2-3-1,Jack Rudoni,286967,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401879210,eng.1,E0,2026-12-05T15:00:00+00:00,Manchester United,Coventry City,Coventry City,4-2-3-1,Victor Torp,256015,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401879210,eng.1,E0,2026-12-05T15:00:00+00:00,Manchester United,Coventry City,Coventry City,4-2-3-1,Yann Gboho,277383,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401879210,eng.1,E0,2026-12-05T15:00:00+00:00,Manchester United,Coventry City,Coventry City,4-2-3-1,Brandon Thomas-Asante,240495,F,titulaire,espn
+2026-12-05T14:26:55+00:00,401879210,eng.1,E0,2026-12-05T15:00:00+00:00,Manchester United,Coventry City,Coventry City,4-2-3-1,Frank Onyeka,258491,M,remplacant,espn
+2026-12-05T14:26:55+00:00,401879210,eng.1,E0,2026-12-05T15:00:00+00:00,Manchester United,Coventry City,Coventry City,4-2-3-1,Loum Tchaouna,324541,F,remplacant,espn
+2026-12-05T14:26:55+00:00,401879210,eng.1,E0,2026-12-05T15:00:00+00:00,Manchester United,Coventry City,Coventry City,4-2-3-1,Daniel Bentley,143007,G,remplacant,espn
+2026-12-05T14:26:55+00:00,401879210,eng.1,E0,2026-12-05T15:00:00+00:00,Manchester United,Coventry City,Coventry City,4-2-3-1,Sidiki Cherif,366817,F,remplacant,espn
+2026-12-05T14:26:55+00:00,401879210,eng.1,E0,2026-12-05T15:00:00+00:00,Manchester United,Coventry City,Coventry City,4-2-3-1,Jay Da Silva,206172,D,remplacant,espn
+2026-12-05T14:26:55+00:00,401879210,eng.1,E0,2026-12-05T15:00:00+00:00,Manchester United,Coventry City,Coventry City,4-2-3-1,Joel Latibeaudiere,260168,D,remplacant,espn
+2026-12-05T14:26:55+00:00,401879210,eng.1,E0,2026-12-05T15:00:00+00:00,Manchester United,Coventry City,Coventry City,4-2-3-1,Gustavo Hamer,236912,M,remplacant,espn
+2026-12-05T14:26:55+00:00,401879210,eng.1,E0,2026-12-05T15:00:00+00:00,Manchester United,Coventry City,Coventry City,4-2-3-1,Ellis Simms,282647,F,remplacant,espn
+2026-12-05T14:26:55+00:00,401879210,eng.1,E0,2026-12-05T15:00:00+00:00,Manchester United,Coventry City,Coventry City,4-2-3-1,Ephron Mason-Clark,246954,M,remplacant,espn
+2026-12-05T14:26:55+00:00,401880121,eng.2,E1,2026-12-05T15:00:00+00:00,Cardiff City,Lincoln City,Cardiff City,4-1-4-1,Jack Moylan,378638,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401880121,eng.2,E1,2026-12-05T15:00:00+00:00,Cardiff City,Lincoln City,Cardiff City,4-1-4-1,Calum Scanlon,359218,D,remplacant,espn
+2026-12-05T14:26:55+00:00,401880121,eng.2,E1,2026-12-05T15:00:00+00:00,Cardiff City,Lincoln City,Cardiff City,4-1-4-1,Yousef Salech,320915,F,titulaire,espn
+2026-12-05T14:26:55+00:00,401880121,eng.2,E1,2026-12-05T15:00:00+00:00,Cardiff City,Lincoln City,Cardiff City,4-1-4-1,Joel Bagan,302640,D,titulaire,espn
+2026-12-05T14:26:55+00:00,401880121,eng.2,E1,2026-12-05T15:00:00+00:00,Cardiff City,Lincoln City,Cardiff City,4-1-4-1,David Turnbull,223360,M,remplacant,espn
+2026-12-05T14:26:55+00:00,401880121,eng.2,E1,2026-12-05T15:00:00+00:00,Cardiff City,Lincoln City,Cardiff City,4-1-4-1,Charlie Holt,3145313,M,remplacant,espn
+2026-12-05T14:26:55+00:00,401880121,eng.2,E1,2026-12-05T15:00:00+00:00,Cardiff City,Lincoln City,Cardiff City,4-1-4-1,Rubin Colwill,313225,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401880121,eng.2,E1,2026-12-05T15:00:00+00:00,Cardiff City,Lincoln City,Cardiff City,4-1-4-1,William Fish,296621,D,titulaire,espn
+2026-12-05T14:26:55+00:00,401880121,eng.2,E1,2026-12-05T15:00:00+00:00,Cardiff City,Lincoln City,Cardiff City,4-1-4-1,Nathan Trott,243429,G,titulaire,espn
+2026-12-05T14:26:55+00:00,401880121,eng.2,E1,2026-12-05T15:00:00+00:00,Cardiff City,Lincoln City,Cardiff City,4-1-4-1,Chris Willock,222154,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401880121,eng.2,E1,2026-12-05T15:00:00+00:00,Cardiff City,Lincoln City,Cardiff City,4-1-4-1,Alex Robertson,311181,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401880121,eng.2,E1,2026-12-05T15:00:00+00:00,Cardiff City,Lincoln City,Cardiff City,4-1-4-1,Troy Perrett,398014,M,remplacant,espn
+2026-12-05T14:26:55+00:00,401880121,eng.2,E1,2026-12-05T15:00:00+00:00,Cardiff City,Lincoln City,Cardiff City,4-1-4-1,Ronan Kpakio,388826,D,remplacant,espn
+2026-12-05T14:26:55+00:00,401880121,eng.2,E1,2026-12-05T15:00:00+00:00,Cardiff City,Lincoln City,Cardiff City,4-1-4-1,Joel Colwill,347306,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401880121,eng.2,E1,2026-12-05T15:00:00+00:00,Cardiff City,Lincoln City,Cardiff City,4-1-4-1,Harry Tyrer,293346,G,remplacant,espn
+2026-12-05T14:26:55+00:00,401880121,eng.2,E1,2026-12-05T15:00:00+00:00,Cardiff City,Lincoln City,Cardiff City,4-1-4-1,Ollie Tanner,293212,F,remplacant,espn
+2026-12-05T14:26:55+00:00,401880121,eng.2,E1,2026-12-05T15:00:00+00:00,Cardiff City,Lincoln City,Cardiff City,4-1-4-1,Jake Davies,414609,M,remplacant,espn
+2026-12-05T14:26:55+00:00,401880121,eng.2,E1,2026-12-05T15:00:00+00:00,Cardiff City,Lincoln City,Cardiff City,4-1-4-1,Cian Ashford,367502,F,titulaire,espn
+2026-12-05T14:26:55+00:00,401880121,eng.2,E1,2026-12-05T15:00:00+00:00,Cardiff City,Lincoln City,Cardiff City,4-1-4-1,Krystian Bielik,212257,D,titulaire,espn
+2026-12-05T14:26:55+00:00,401880121,eng.2,E1,2026-12-05T15:00:00+00:00,Cardiff City,Lincoln City,Cardiff City,4-1-4-1,Rob Tankiewicz,411878,M,remplacant,espn
+2026-12-05T14:26:55+00:00,401880121,eng.2,E1,2026-12-05T15:00:00+00:00,Cardiff City,Lincoln City,Lincoln City,3-4-2-1,George Wickens,279794,G,titulaire,espn
+2026-12-05T14:26:55+00:00,401880121,eng.2,E1,2026-12-05T15:00:00+00:00,Cardiff City,Lincoln City,Lincoln City,3-4-2-1,Sonny Bradley,154794,D,titulaire,espn
+2026-12-05T14:26:55+00:00,401880121,eng.2,E1,2026-12-05T15:00:00+00:00,Cardiff City,Lincoln City,Lincoln City,3-4-2-1,Andrei Coubis,342108,D,titulaire,espn
+2026-12-05T14:26:55+00:00,401880121,eng.2,E1,2026-12-05T15:00:00+00:00,Cardiff City,Lincoln City,Lincoln City,3-4-2-1,Ayodeji Elerewe,324580,D,titulaire,espn
+2026-12-05T14:26:55+00:00,401880121,eng.2,E1,2026-12-05T15:00:00+00:00,Cardiff City,Lincoln City,Lincoln City,3-4-2-1,Recco Hackett-Fairchild,245522,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401880121,eng.2,E1,2026-12-05T15:00:00+00:00,Cardiff City,Lincoln City,Lincoln City,3-4-2-1,Adam Reach,157747,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401880121,eng.2,E1,2026-12-05T15:00:00+00:00,Cardiff City,Lincoln City,Lincoln City,3-4-2-1,Ivan Varfolomeev,376823,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401880121,eng.2,E1,2026-12-05T15:00:00+00:00,Cardiff City,Lincoln City,Lincoln City,3-4-2-1,Ben House,263120,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401880121,eng.2,E1,2026-12-05T15:00:00+00:00,Cardiff City,Lincoln City,Lincoln City,3-4-2-1,Chiedozie Ogbene,238192,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401880121,eng.2,E1,2026-12-05T15:00:00+00:00,Cardiff City,Lincoln City,Lincoln City,3-4-2-1,Yunus Konak,366990,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401880121,eng.2,E1,2026-12-05T15:00:00+00:00,Cardiff City,Lincoln City,Lincoln City,3-4-2-1,Mikkel Ladefoged,386347,F,titulaire,espn
+2026-12-05T14:26:55+00:00,401880121,eng.2,E1,2026-12-05T15:00:00+00:00,Cardiff City,Lincoln City,Lincoln City,3-4-2-1,Joe Gauci,241429,G,remplacant,espn
+2026-12-05T14:26:55+00:00,401880121,eng.2,E1,2026-12-05T15:00:00+00:00,Cardiff City,Lincoln City,Lincoln City,3-4-2-1,Freddie Draper,312600,F,remplacant,espn
+2026-12-05T14:26:55+00:00,401880121,eng.2,E1,2026-12-05T15:00:00+00:00,Cardiff City,Lincoln City,Lincoln City,3-4-2-1,Mason Melia,364001,F,remplacant,espn
+2026-12-05T14:26:55+00:00,401880121,eng.2,E1,2026-12-05T15:00:00+00:00,Cardiff City,Lincoln City,Lincoln City,3-4-2-1,Ryley Towler,306847,D,remplacant,espn
+2026-12-05T14:26:55+00:00,401880121,eng.2,E1,2026-12-05T15:00:00+00:00,Cardiff City,Lincoln City,Lincoln City,3-4-2-1,Callum Elder,191425,D,remplacant,espn
+2026-12-05T14:26:55+00:00,401880121,eng.2,E1,2026-12-05T15:00:00+00:00,Cardiff City,Lincoln City,Lincoln City,3-4-2-1,Tom Bayliss,260816,M,remplacant,espn
+2026-12-05T14:26:55+00:00,401880121,eng.2,E1,2026-12-05T15:00:00+00:00,Cardiff City,Lincoln City,Lincoln City,3-4-2-1,Robert Street,312940,F,remplacant,espn
+2026-12-05T14:26:55+00:00,401880121,eng.2,E1,2026-12-05T15:00:00+00:00,Cardiff City,Lincoln City,Lincoln City,3-4-2-1,Dom Jefferies,294382,M,remplacant,espn
+2026-12-05T14:26:55+00:00,401880121,eng.2,E1,2026-12-05T15:00:00+00:00,Cardiff City,Lincoln City,Lincoln City,3-4-2-1,Daniel Oyegoke,296613,D,remplacant,espn
+2026-12-05T14:26:55+00:00,401880120,eng.2,E1,2026-12-05T15:00:00+00:00,Charlton Athletic,Birmingham City,Charlton Athletic,4-1-4-1,Arthur Okonkwo,280554,G,titulaire,espn
+2026-12-05T14:26:55+00:00,401880120,eng.2,E1,2026-12-05T15:00:00+00:00,Charlton Athletic,Birmingham City,Charlton Athletic,4-1-4-1,Ivan Mesik,289548,D,titulaire,espn
+2026-12-05T14:26:55+00:00,401880120,eng.2,E1,2026-12-05T15:00:00+00:00,Charlton Athletic,Birmingham City,Charlton Athletic,4-1-4-1,Dan McNamara,260748,D,titulaire,espn
+2026-12-05T14:26:55+00:00,401880120,eng.2,E1,2026-12-05T15:00:00+00:00,Charlton Athletic,Birmingham City,Charlton Athletic,4-1-4-1,Billy Koumetio,296469,D,titulaire,espn
+2026-12-05T14:26:55+00:00,401880120,eng.2,E1,2026-12-05T15:00:00+00:00,Charlton Athletic,Birmingham City,Charlton Athletic,4-1-4-1,Tyler Bindon,367427,D,titulaire,espn
+2026-12-05T14:26:55+00:00,401880120,eng.2,E1,2026-12-05T15:00:00+00:00,Charlton Athletic,Birmingham City,Charlton Athletic,4-1-4-1,Sonny Carey,243713,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401880120,eng.2,E1,2026-12-05T15:00:00+00:00,Charlton Athletic,Birmingham City,Charlton Athletic,4-1-4-1,Karlan Grant,212520,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401880120,eng.2,E1,2026-12-05T15:00:00+00:00,Charlton Athletic,Birmingham City,Charlton Athletic,4-1-4-1,Oliver Skipp,261448,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401880120,eng.2,E1,2026-12-05T15:00:00+00:00,Charlton Athletic,Birmingham City,Charlton Athletic,4-1-4-1,Joe Rankin-Costello,243354,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401880120,eng.2,E1,2026-12-05T15:00:00+00:00,Charlton Athletic,Birmingham City,Charlton Athletic,4-1-4-1,Tyreece Campbell,336361,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401880120,eng.2,E1,2026-12-05T15:00:00+00:00,Charlton Athletic,Birmingham City,Charlton Athletic,4-1-4-1,Matthew Godden,237985,F,titulaire,espn
+2026-12-05T14:26:55+00:00,401880120,eng.2,E1,2026-12-05T15:00:00+00:00,Charlton Athletic,Birmingham City,Charlton Athletic,4-1-4-1,Charlie Kelman,283196,F,remplacant,espn
+2026-12-05T14:26:55+00:00,401880120,eng.2,E1,2026-12-05T15:00:00+00:00,Charlton Athletic,Birmingham City,Charlton Athletic,4-1-4-1,Millenic Alli,324205,F,remplacant,espn
+2026-12-05T14:26:55+00:00,401880120,eng.2,E1,2026-12-05T15:00:00+00:00,Charlton Athletic,Birmingham City,Charlton Athletic,4-1-4-1,Kayne Ramsay,274062,D,remplacant,espn
+2026-12-05T14:26:55+00:00,401880120,eng.2,E1,2026-12-05T15:00:00+00:00,Charlton Athletic,Birmingham City,Charlton Athletic,4-1-4-1,Lloyd Jones,186298,D,remplacant,espn
+2026-12-05T14:26:55+00:00,401880120,eng.2,E1,2026-12-05T15:00:00+00:00,Charlton Athletic,Birmingham City,Charlton Athletic,4-1-4-1,Joshua Edwards,262796,D,remplacant,espn
+2026-12-05T14:26:55+00:00,401880120,eng.2,E1,2026-12-05T15:00:00+00:00,Charlton Athletic,Birmingham City,Charlton Athletic,4-1-4-1,Robert Junior Nkeng,376394,F,remplacant,espn
+2026-12-05T14:26:55+00:00,401880120,eng.2,E1,2026-12-05T15:00:00+00:00,Charlton Athletic,Birmingham City,Charlton Athletic,4-1-4-1,Miles Leaburn,346449,F,remplacant,espn
+2026-12-05T14:26:55+00:00,401880120,eng.2,E1,2026-12-05T15:00:00+00:00,Charlton Athletic,Birmingham City,Charlton Athletic,4-1-4-1,Alan Nwamba,392313,D,remplacant,espn
+2026-12-05T14:26:55+00:00,401880120,eng.2,E1,2026-12-05T15:00:00+00:00,Charlton Athletic,Birmingham City,Charlton Athletic,4-1-4-1,Tiernan Brooks,308417,G,remplacant,espn
+2026-12-05T14:26:55+00:00,401880120,eng.2,E1,2026-12-05T15:00:00+00:00,Charlton Athletic,Birmingham City,Birmingham City,4-2-3-1,Ryan Allsop,134929,G,titulaire,espn
+2026-12-05T14:26:55+00:00,401880120,eng.2,E1,2026-12-05T15:00:00+00:00,Charlton Athletic,Birmingham City,Birmingham City,4-2-3-1,Phil Neumann,238884,D,titulaire,espn
+2026-12-05T14:26:55+00:00,401880120,eng.2,E1,2026-12-05T15:00:00+00:00,Charlton Athletic,Birmingham City,Birmingham City,4-2-3-1,Alex Cochrane,251627,D,titulaire,espn
+2026-12-05T14:26:55+00:00,401880120,eng.2,E1,2026-12-05T15:00:00+00:00,Charlton Athletic,Birmingham City,Birmingham City,4-2-3-1,Christoph Klarer,263133,D,titulaire,espn
+2026-12-05T14:26:55+00:00,401880120,eng.2,E1,2026-12-05T15:00:00+00:00,Charlton Athletic,Birmingham City,Birmingham City,4-2-3-1,Ethan Laird,291434,D,titulaire,espn
+2026-12-05T14:26:55+00:00,401880120,eng.2,E1,2026-12-05T15:00:00+00:00,Charlton Athletic,Birmingham City,Birmingham City,4-2-3-1,Liam Millar,271879,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401880120,eng.2,E1,2026-12-05T15:00:00+00:00,Charlton Athletic,Birmingham City,Birmingham City,4-2-3-1,Jhon Solis,285048,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401880120,eng.2,E1,2026-12-05T15:00:00+00:00,Charlton Athletic,Birmingham City,Birmingham City,4-2-3-1,Carlos Vicente,172019,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401880120,eng.2,E1,2026-12-05T15:00:00+00:00,Charlton Athletic,Birmingham City,Birmingham City,4-2-3-1,Jay Stansfield,301248,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401880120,eng.2,E1,2026-12-05T15:00:00+00:00,Charlton Athletic,Birmingham City,Birmingham City,4-2-3-1,Tomoki Iwata,286056,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401880120,eng.2,E1,2026-12-05T15:00:00+00:00,Charlton Athletic,Birmingham City,Birmingham City,4-2-3-1,August Priske,330460,F,titulaire,espn
+2026-12-05T14:26:55+00:00,401880120,eng.2,E1,2026-12-05T15:00:00+00:00,Charlton Athletic,Birmingham City,Birmingham City,4-2-3-1,Patrick Roberts,194118,M,remplacant,espn
+2026-12-05T14:26:55+00:00,401880120,eng.2,E1,2026-12-05T15:00:00+00:00,Charlton Athletic,Birmingham City,Birmingham City,4-2-3-1,Marvin Ducksch,159150,F,remplacant,espn
+2026-12-05T14:26:55+00:00,401880120,eng.2,E1,2026-12-05T15:00:00+00:00,Charlton Athletic,Birmingham City,Birmingham City,4-2-3-1,Demarai Gray,194403,F,remplacant,espn
+2026-12-05T14:26:55+00:00,401880120,eng.2,E1,2026-12-05T15:00:00+00:00,Charlton Athletic,Birmingham City,Birmingham City,4-2-3-1,Bradley Mayo,369486,G,remplacant,espn
+2026-12-05T14:26:55+00:00,401880120,eng.2,E1,2026-12-05T15:00:00+00:00,Charlton Athletic,Birmingham City,Birmingham City,4-2-3-1,Paik Seung-Ho,256598,M,remplacant,espn
+2026-12-05T14:26:55+00:00,401880120,eng.2,E1,2026-12-05T15:00:00+00:00,Charlton Athletic,Birmingham City,Birmingham City,4-2-3-1,Dael Fry,223792,D,remplacant,espn
+2026-12-05T14:26:55+00:00,401880120,eng.2,E1,2026-12-05T15:00:00+00:00,Charlton Athletic,Birmingham City,Birmingham City,4-2-3-1,Kristoffer Lund,310466,D,remplacant,espn
+2026-12-05T14:26:55+00:00,401880120,eng.2,E1,2026-12-05T15:00:00+00:00,Charlton Athletic,Birmingham City,Birmingham City,4-2-3-1,Bright Osayi-Samuel,217071,D,remplacant,espn
+2026-12-05T14:26:55+00:00,401880120,eng.2,E1,2026-12-05T15:00:00+00:00,Charlton Athletic,Birmingham City,Birmingham City,4-2-3-1,Max Bird,251853,M,remplacant,espn
+2026-12-05T14:26:55+00:00,401880118,eng.2,E1,2026-12-05T15:00:00+00:00,Norwich City,Wrexham,Norwich City,4-2-3-1,Daniel Grimshaw,259837,G,titulaire,espn
+2026-12-05T14:26:55+00:00,401880118,eng.2,E1,2026-12-05T15:00:00+00:00,Norwich City,Wrexham,Norwich City,4-2-3-1,Ruairi McConville,328008,D,titulaire,espn
+2026-12-05T14:26:55+00:00,401880118,eng.2,E1,2026-12-05T15:00:00+00:00,Norwich City,Wrexham,Norwich City,4-2-3-1,Ante Crnac,369980,F,titulaire,espn
+2026-12-05T14:26:55+00:00,401880118,eng.2,E1,2026-12-05T15:00:00+00:00,Norwich City,Wrexham,Norwich City,4-2-3-1,Jacob Wright,365340,M,remplacant,espn
+2026-12-05T14:26:55+00:00,401880118,eng.2,E1,2026-12-05T15:00:00+00:00,Norwich City,Wrexham,Norwich City,4-2-3-1,Darlin Yongwa,296511,D,titulaire,espn
+2026-12-05T14:26:55+00:00,401880118,eng.2,E1,2026-12-05T15:00:00+00:00,Norwich City,Wrexham,Norwich City,4-2-3-1,Anthony Musaba,286947,F,titulaire,espn
+2026-12-05T14:26:55+00:00,401880118,eng.2,E1,2026-12-05T15:00:00+00:00,Norwich City,Wrexham,Norwich City,4-2-3-1,Harry Darling,246922,D,titulaire,espn
+2026-12-05T14:26:55+00:00,401880118,eng.2,E1,2026-12-05T15:00:00+00:00,Norwich City,Wrexham,Norwich City,4-2-3-1,Benjamin Chrisene,292004,D,remplacant,espn
+2026-12-05T14:26:55+00:00,401880118,eng.2,E1,2026-12-05T15:00:00+00:00,Norwich City,Wrexham,Norwich City,4-2-3-1,Lucien Mahovo,361007,D,remplacant,espn
+2026-12-05T14:26:55+00:00,401880118,eng.2,E1,2026-12-05T15:00:00+00:00,Norwich City,Wrexham,Norwich City,4-2-3-1,Jovon Makama,324586,F,remplacant,espn
+2026-12-05T14:26:55+00:00,401880118,eng.2,E1,2026-12-05T15:00:00+00:00,Norwich City,Wrexham,Norwich City,4-2-3-1,José Córdoba,286667,F,remplacant,espn
+2026-12-05T14:26:55+00:00,401880118,eng.2,E1,2026-12-05T15:00:00+00:00,Norwich City,Wrexham,Norwich City,4-2-3-1,Kenny McLean,141870,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401880118,eng.2,E1,2026-12-05T15:00:00+00:00,Norwich City,Wrexham,Norwich City,4-2-3-1,Mathias Kvistgaarden,304073,F,titulaire,espn
+2026-12-05T14:26:55+00:00,401880118,eng.2,E1,2026-12-05T15:00:00+00:00,Norwich City,Wrexham,Norwich City,4-2-3-1,Sam Field,236119,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401880118,eng.2,E1,2026-12-05T15:00:00+00:00,Norwich City,Wrexham,Norwich City,4-2-3-1,Andre Brooks,350353,M,remplacant,espn
+2026-12-05T14:26:55+00:00,401880118,eng.2,E1,2026-12-05T15:00:00+00:00,Norwich City,Wrexham,Norwich City,4-2-3-1,Kellen Fisher,346906,D,titulaire,espn
+2026-12-05T14:26:55+00:00,401880118,eng.2,E1,2026-12-05T15:00:00+00:00,Norwich City,Wrexham,Norwich City,4-2-3-1,Anis Slimane,302944,M,remplacant,espn
+2026-12-05T14:26:55+00:00,401880118,eng.2,E1,2026-12-05T15:00:00+00:00,Norwich City,Wrexham,Norwich City,4-2-3-1,Paris Maghoma,267458,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401880118,eng.2,E1,2026-12-05T15:00:00+00:00,Norwich City,Wrexham,Norwich City,4-2-3-1,Vladan Kovacevic,257938,G,remplacant,espn
+2026-12-05T14:26:55+00:00,401880118,eng.2,E1,2026-12-05T15:00:00+00:00,Norwich City,Wrexham,Norwich City,4-2-3-1,Pelle Mattsson,290037,M,remplacant,espn
+2026-12-05T14:26:55+00:00,401880118,eng.2,E1,2026-12-05T15:00:00+00:00,Norwich City,Wrexham,Wrexham,3-4-2-1,Anthony Patterson,281705,G,titulaire,espn
+2026-12-05T14:26:55+00:00,401880118,eng.2,E1,2026-12-05T15:00:00+00:00,Norwich City,Wrexham,Wrexham,3-4-2-1,Joe Worrall,232291,D,titulaire,espn
+2026-12-05T14:26:55+00:00,401880118,eng.2,E1,2026-12-05T15:00:00+00:00,Norwich City,Wrexham,Wrexham,3-4-2-1,Max Cleworth,295012,D,titulaire,espn
+2026-12-05T14:26:55+00:00,401880118,eng.2,E1,2026-12-05T15:00:00+00:00,Norwich City,Wrexham,Wrexham,3-4-2-1,Callum Doyle,310598,D,titulaire,espn
+2026-12-05T14:26:55+00:00,401880118,eng.2,E1,2026-12-05T15:00:00+00:00,Norwich City,Wrexham,Wrexham,3-4-2-1,Jacques Ekomie,333218,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401880118,eng.2,E1,2026-12-05T15:00:00+00:00,Norwich City,Wrexham,Wrexham,3-4-2-1,Danny Imray,326250,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401880118,eng.2,E1,2026-12-05T15:00:00+00:00,Norwich City,Wrexham,Wrexham,3-4-2-1,Lewis O'Brien,269288,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401880118,eng.2,E1,2026-12-05T15:00:00+00:00,Norwich City,Wrexham,Wrexham,3-4-2-1,Benjamin Whiteman,223590,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401880118,eng.2,E1,2026-12-05T15:00:00+00:00,Norwich City,Wrexham,Wrexham,3-4-2-1,George Thomason,301285,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401880118,eng.2,E1,2026-12-05T15:00:00+00:00,Norwich City,Wrexham,Wrexham,3-4-2-1,George Dobson,234449,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401880118,eng.2,E1,2026-12-05T15:00:00+00:00,Norwich City,Wrexham,Wrexham,3-4-2-1,Kieffer Moore,189605,F,titulaire,espn
+2026-12-05T14:26:55+00:00,401880118,eng.2,E1,2026-12-05T15:00:00+00:00,Norwich City,Wrexham,Wrexham,3-4-2-1,Danny Ward,17861,G,remplacant,espn
+2026-12-05T14:26:55+00:00,401880118,eng.2,E1,2026-12-05T15:00:00+00:00,Norwich City,Wrexham,Wrexham,3-4-2-1,Samuel Chesworth,3145314,F,remplacant,espn
+2026-12-05T14:26:55+00:00,401880118,eng.2,E1,2026-12-05T15:00:00+00:00,Norwich City,Wrexham,Wrexham,3-4-2-1,Oliver Rathbone,238486,M,remplacant,espn
+2026-12-05T14:26:55+00:00,401880118,eng.2,E1,2026-12-05T15:00:00+00:00,Norwich City,Wrexham,Wrexham,3-4-2-1,Ryan Longman,266411,M,remplacant,espn
+2026-12-05T14:26:55+00:00,401880118,eng.2,E1,2026-12-05T15:00:00+00:00,Norwich City,Wrexham,Wrexham,3-4-2-1,Nathan Broadhead,243334,F,remplacant,espn
+2026-12-05T14:26:55+00:00,401880118,eng.2,E1,2026-12-05T15:00:00+00:00,Norwich City,Wrexham,Wrexham,3-4-2-1,Matty James,135430,M,remplacant,espn
+2026-12-05T14:26:55+00:00,401880118,eng.2,E1,2026-12-05T15:00:00+00:00,Norwich City,Wrexham,Wrexham,3-4-2-1,Dominic Hyam,231572,D,remplacant,espn
+2026-12-05T14:26:55+00:00,401880118,eng.2,E1,2026-12-05T15:00:00+00:00,Norwich City,Wrexham,Wrexham,3-4-2-1,Bailey Cadamarteri,352804,F,remplacant,espn
+2026-12-05T14:26:55+00:00,401880118,eng.2,E1,2026-12-05T15:00:00+00:00,Norwich City,Wrexham,Wrexham,3-4-2-1,Aaron James,194458,D,remplacant,espn
+2026-12-05T14:26:55+00:00,401880117,eng.2,E1,2026-12-05T15:00:00+00:00,Portsmouth,West Bromwich Albion,Portsmouth,4-2-3-1,Nicolas Schmid,258885,G,titulaire,espn
+2026-12-05T14:26:55+00:00,401880117,eng.2,E1,2026-12-05T15:00:00+00:00,Portsmouth,West Bromwich Albion,Portsmouth,4-2-3-1,Madiodio Dia,369506,CD-L,titulaire,espn
+2026-12-05T14:26:55+00:00,401880117,eng.2,E1,2026-12-05T15:00:00+00:00,Portsmouth,West Bromwich Albion,Portsmouth,4-2-3-1,Regan Poole,212275,CD-R,titulaire,espn
+2026-12-05T14:26:55+00:00,401880117,eng.2,E1,2026-12-05T15:00:00+00:00,Portsmouth,West Bromwich Albion,Portsmouth,4-2-3-1,Zak Swanson,293335,LB,titulaire,espn
+2026-12-05T14:26:55+00:00,401880117,eng.2,E1,2026-12-05T15:00:00+00:00,Portsmouth,West Bromwich Albion,Portsmouth,4-2-3-1,Terry Devlin,338292,RB,titulaire,espn
+2026-12-05T14:26:55+00:00,401880117,eng.2,E1,2026-12-05T15:00:00+00:00,Portsmouth,West Bromwich Albion,Portsmouth,4-2-3-1,Ebrima Adams,199193,AM,titulaire,espn
+2026-12-05T14:26:55+00:00,401880117,eng.2,E1,2026-12-05T15:00:00+00:00,Portsmouth,West Bromwich Albion,Portsmouth,4-2-3-1,Iyad Mohamed,324002,LM,titulaire,espn
+2026-12-05T14:26:55+00:00,401880117,eng.2,E1,2026-12-05T15:00:00+00:00,Portsmouth,West Bromwich Albion,Portsmouth,4-2-3-1,Odin Bailey,272343,RM,titulaire,espn
+2026-12-05T14:26:55+00:00,401880117,eng.2,E1,2026-12-05T15:00:00+00:00,Portsmouth,West Bromwich Albion,Portsmouth,4-2-3-1,Josh Murphy,172838,F,titulaire,espn
+2026-12-05T14:26:55+00:00,401880117,eng.2,E1,2026-12-05T15:00:00+00:00,Portsmouth,West Bromwich Albion,Portsmouth,4-2-3-1,Ryan Kavuma-Mcqueen,399895,AM-L,titulaire,espn
+2026-12-05T14:26:55+00:00,401880117,eng.2,E1,2026-12-05T15:00:00+00:00,Portsmouth,West Bromwich Albion,Portsmouth,4-2-3-1,Tyrese Shade,255481,AM-R,titulaire,espn
+2026-12-05T14:26:55+00:00,401880117,eng.2,E1,2026-12-05T15:00:00+00:00,Portsmouth,West Bromwich Albion,Portsmouth,4-2-3-1,Marlon Pack,126574,M,remplacant,espn
+2026-12-05T14:26:55+00:00,401880117,eng.2,E1,2026-12-05T15:00:00+00:00,Portsmouth,West Bromwich Albion,Portsmouth,4-2-3-1,Eoin Kenny,363973,M,remplacant,espn
+2026-12-05T14:26:55+00:00,401880117,eng.2,E1,2026-12-05T15:00:00+00:00,Portsmouth,West Bromwich Albion,Portsmouth,4-2-3-1,Ben Killip,243379,G,remplacant,espn
+2026-12-05T14:26:55+00:00,401880117,eng.2,E1,2026-12-05T15:00:00+00:00,Portsmouth,West Bromwich Albion,Portsmouth,4-2-3-1,Adrian Segecic,320459,M,remplacant,espn
+2026-12-05T14:26:55+00:00,401880117,eng.2,E1,2026-12-05T15:00:00+00:00,Portsmouth,West Bromwich Albion,Portsmouth,4-2-3-1,Franco Umeh-Chibueze,365355,F,remplacant,espn
+2026-12-05T14:26:55+00:00,401880117,eng.2,E1,2026-12-05T15:00:00+00:00,Portsmouth,West Bromwich Albion,Portsmouth,4-2-3-1,John Swift,4775,M,remplacant,espn
+2026-12-05T14:26:55+00:00,401880117,eng.2,E1,2026-12-05T15:00:00+00:00,Portsmouth,West Bromwich Albion,Portsmouth,4-2-3-1,Rocco Robert Shein,307595,M,remplacant,espn
+2026-12-05T14:26:55+00:00,401880117,eng.2,E1,2026-12-05T15:00:00+00:00,Portsmouth,West Bromwich Albion,Portsmouth,4-2-3-1,Ashton Sizer,414522,D,remplacant,espn
+2026-12-05T14:26:55+00:00,401880117,eng.2,E1,2026-12-05T15:00:00+00:00,Portsmouth,West Bromwich Albion,Portsmouth,4-2-3-1,Abu Kamara,275674,F,remplacant,espn
+2026-12-05T14:26:55+00:00,401880117,eng.2,E1,2026-12-05T15:00:00+00:00,Portsmouth,West Bromwich Albion,West Bromwich Albion,4-4-2,Max O'Leary,195607,G,titulaire,espn
+2026-12-05T14:26:55+00:00,401880117,eng.2,E1,2026-12-05T15:00:00+00:00,Portsmouth,West Bromwich Albion,West Bromwich Albion,4-4-2,George Campbell,231066,D,titulaire,espn
+2026-12-05T14:26:55+00:00,401880117,eng.2,E1,2026-12-05T15:00:00+00:00,Portsmouth,West Bromwich Albion,West Bromwich Albion,4-4-2,Chris Mepham,251509,D,titulaire,espn
+2026-12-05T14:26:55+00:00,401880117,eng.2,E1,2026-12-05T15:00:00+00:00,Portsmouth,West Bromwich Albion,West Bromwich Albion,4-4-2,Callum Styles,236141,D,titulaire,espn
+2026-12-05T14:26:55+00:00,401880117,eng.2,E1,2026-12-05T15:00:00+00:00,Portsmouth,West Bromwich Albion,West Bromwich Albion,4-4-2,Brayann Pereira,332960,D,titulaire,espn
+2026-12-05T14:26:55+00:00,401880117,eng.2,E1,2026-12-05T15:00:00+00:00,Portsmouth,West Bromwich Albion,West Bromwich Albion,4-4-2,Kareem Tunde,415819,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401880117,eng.2,E1,2026-12-05T15:00:00+00:00,Portsmouth,West Bromwich Albion,West Bromwich Albion,4-4-2,Rabby Nzingoula,365932,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401880117,eng.2,E1,2026-12-05T15:00:00+00:00,Portsmouth,West Bromwich Albion,West Bromwich Albion,4-4-2,Jimmy Morgan,347415,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401880117,eng.2,E1,2026-12-05T15:00:00+00:00,Portsmouth,West Bromwich Albion,West Bromwich Albion,4-4-2,Jayson Molumby,243465,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401880117,eng.2,E1,2026-12-05T15:00:00+00:00,Portsmouth,West Bromwich Albion,West Bromwich Albion,4-4-2,Aune Heggebo,272749,F,titulaire,espn
+2026-12-05T14:26:55+00:00,401880117,eng.2,E1,2026-12-05T15:00:00+00:00,Portsmouth,West Bromwich Albion,West Bromwich Albion,4-4-2,Felix Horn Myhre,251618,F,titulaire,espn
+2026-12-05T14:26:55+00:00,401880117,eng.2,E1,2026-12-05T15:00:00+00:00,Portsmouth,West Bromwich Albion,West Bromwich Albion,4-4-2,Matt Ingram,152633,G,remplacant,espn
+2026-12-05T14:26:55+00:00,401880117,eng.2,E1,2026-12-05T15:00:00+00:00,Portsmouth,West Bromwich Albion,West Bromwich Albion,4-4-2,Matthew Crowther,3128726,M,remplacant,espn
+2026-12-05T14:26:55+00:00,401880117,eng.2,E1,2026-12-05T15:00:00+00:00,Portsmouth,West Bromwich Albion,West Bromwich Albion,4-4-2,Barney Stewart,398165,F,remplacant,espn
+2026-12-05T14:26:55+00:00,401880117,eng.2,E1,2026-12-05T15:00:00+00:00,Portsmouth,West Bromwich Albion,West Bromwich Albion,4-4-2,Tammer Bany,380144,F,remplacant,espn
+2026-12-05T14:26:55+00:00,401880117,eng.2,E1,2026-12-05T15:00:00+00:00,Portsmouth,West Bromwich Albion,West Bromwich Albion,4-4-2,Toby Collyer,308778,M,remplacant,espn
+2026-12-05T14:26:55+00:00,401880117,eng.2,E1,2026-12-05T15:00:00+00:00,Portsmouth,West Bromwich Albion,West Bromwich Albion,4-4-2,Harry Whitwell,375954,M,remplacant,espn
+2026-12-05T14:26:55+00:00,401880117,eng.2,E1,2026-12-05T15:00:00+00:00,Portsmouth,West Bromwich Albion,West Bromwich Albion,4-4-2,Michael Johnston,82568,F,remplacant,espn
+2026-12-05T14:26:55+00:00,401880117,eng.2,E1,2026-12-05T15:00:00+00:00,Portsmouth,West Bromwich Albion,West Bromwich Albion,4-4-2,Conor Townsend,168309,D,remplacant,espn
+2026-12-05T14:26:55+00:00,401880117,eng.2,E1,2026-12-05T15:00:00+00:00,Portsmouth,West Bromwich Albion,West Bromwich Albion,4-4-2,Nathaniel Phillips,275109,D,remplacant,espn
+2026-12-05T14:26:55+00:00,401880115,eng.2,E1,2026-12-05T15:00:00+00:00,Stoke City,Queens Park Rangers,Stoke City,3-4-3,Viktor Johansson,258902,G,titulaire,espn
+2026-12-05T14:26:55+00:00,401880115,eng.2,E1,2026-12-05T15:00:00+00:00,Stoke City,Queens Park Rangers,Stoke City,3-4-3,Bosun Lawal,323201,D,titulaire,espn
+2026-12-05T14:26:55+00:00,401880115,eng.2,E1,2026-12-05T15:00:00+00:00,Stoke City,Queens Park Rangers,Stoke City,3-4-3,Ben Wilmot,246945,D,titulaire,espn
+2026-12-05T14:26:55+00:00,401880115,eng.2,E1,2026-12-05T15:00:00+00:00,Stoke City,Queens Park Rangers,Stoke City,3-4-3,Luke Graham,40299,D,titulaire,espn
+2026-12-05T14:26:55+00:00,401880115,eng.2,E1,2026-12-05T15:00:00+00:00,Stoke City,Queens Park Rangers,Stoke City,3-4-3,Jack McGlynn,303512,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401880115,eng.2,E1,2026-12-05T15:00:00+00:00,Stoke City,Queens Park Rangers,Stoke City,3-4-3,Luca Bombino,381072,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401880115,eng.2,E1,2026-12-05T15:00:00+00:00,Stoke City,Queens Park Rangers,Stoke City,3-4-3,Ethan Galbraith,163274,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401880115,eng.2,E1,2026-12-05T15:00:00+00:00,Stoke City,Queens Park Rangers,Stoke City,3-4-3,Ben Johnson,9426,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401880115,eng.2,E1,2026-12-05T15:00:00+00:00,Stoke City,Queens Park Rangers,Stoke City,3-4-3,George Hirst,241325,F,titulaire,espn
+2026-12-05T14:26:55+00:00,401880115,eng.2,E1,2026-12-05T15:00:00+00:00,Stoke City,Queens Park Rangers,Stoke City,3-4-3,Million Manhoef,305628,F,titulaire,espn
+2026-12-05T14:26:55+00:00,401880115,eng.2,E1,2026-12-05T15:00:00+00:00,Stoke City,Queens Park Rangers,Stoke City,3-4-3,Justin Devenny,291468,F,titulaire,espn
+2026-12-05T14:26:55+00:00,401880115,eng.2,E1,2026-12-05T15:00:00+00:00,Stoke City,Queens Park Rangers,Stoke City,3-4-3,Bae Jun-Ho,362208,M,remplacant,espn
+2026-12-05T14:26:55+00:00,401880115,eng.2,E1,2026-12-05T15:00:00+00:00,Stoke City,Queens Park Rangers,Stoke City,3-4-3,Junior Tchamadeu,311116,D,remplacant,espn
+2026-12-05T14:26:55+00:00,401880115,eng.2,E1,2026-12-05T15:00:00+00:00,Stoke City,Queens Park Rangers,Stoke City,3-4-3,Róbert Bozeník,277100,F,remplacant,espn
+2026-12-05T14:26:55+00:00,401880115,eng.2,E1,2026-12-05T15:00:00+00:00,Stoke City,Queens Park Rangers,Stoke City,3-4-3,Svante Ingelsson,224342,M,remplacant,espn
+2026-12-05T14:26:55+00:00,401880115,eng.2,E1,2026-12-05T15:00:00+00:00,Stoke City,Queens Park Rangers,Stoke City,3-4-3,Sam Gallagher,196098,F,remplacant,espn
+2026-12-05T14:26:55+00:00,401880115,eng.2,E1,2026-12-05T15:00:00+00:00,Stoke City,Queens Park Rangers,Stoke City,3-4-3,Aaron Cresswell,121473,D,remplacant,espn
+2026-12-05T14:26:55+00:00,401880115,eng.2,E1,2026-12-05T15:00:00+00:00,Stoke City,Queens Park Rangers,Stoke City,3-4-3,Maksym Taloverov,326672,D,remplacant,espn
+2026-12-05T14:26:55+00:00,401880115,eng.2,E1,2026-12-05T15:00:00+00:00,Stoke City,Queens Park Rangers,Stoke City,3-4-3,Joshua Griffiths,281728,G,remplacant,espn
+2026-12-05T14:26:55+00:00,401880115,eng.2,E1,2026-12-05T15:00:00+00:00,Stoke City,Queens Park Rangers,Stoke City,3-4-3,Tomás Rigo,310030,M,remplacant,espn
+2026-12-05T14:26:55+00:00,401880115,eng.2,E1,2026-12-05T15:00:00+00:00,Stoke City,Queens Park Rangers,Queens Park Rangers,4-4-2,Pierce Charles,352759,G,titulaire,espn
+2026-12-05T14:26:55+00:00,401880115,eng.2,E1,2026-12-05T15:00:00+00:00,Stoke City,Queens Park Rangers,Queens Park Rangers,4-4-2,Tariq Lamptey,276039,D,titulaire,espn
+2026-12-05T14:26:55+00:00,401880115,eng.2,E1,2026-12-05T15:00:00+00:00,Stoke City,Queens Park Rangers,Queens Park Rangers,4-4-2,Dennis Cirkin,301487,D,titulaire,espn
+2026-12-05T14:26:55+00:00,401880115,eng.2,E1,2026-12-05T15:00:00+00:00,Stoke City,Queens Park Rangers,Queens Park Rangers,4-4-2,Ronnie Edwards,300966,D,titulaire,espn
+2026-12-05T14:26:55+00:00,401880115,eng.2,E1,2026-12-05T15:00:00+00:00,Stoke City,Queens Park Rangers,Queens Park Rangers,4-4-2,Jake Clark-Salter,219781,D,titulaire,espn
+2026-12-05T14:26:55+00:00,401880115,eng.2,E1,2026-12-05T15:00:00+00:00,Stoke City,Queens Park Rangers,Queens Park Rangers,4-4-2,Ilias Chair,261089,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401880115,eng.2,E1,2026-12-05T15:00:00+00:00,Stoke City,Queens Park Rangers,Queens Park Rangers,4-4-2,Kwame Poku,292221,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401880115,eng.2,E1,2026-12-05T15:00:00+00:00,Stoke City,Queens Park Rangers,Queens Park Rangers,4-4-2,Nicolas Madsen,272629,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401880115,eng.2,E1,2026-12-05T15:00:00+00:00,Stoke City,Queens Park Rangers,Queens Park Rangers,4-4-2,Glen Kamara,175064,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401880115,eng.2,E1,2026-12-05T15:00:00+00:00,Stoke City,Queens Park Rangers,Queens Park Rangers,4-4-2,Richard Kone,378784,F,titulaire,espn
+2026-12-05T14:26:55+00:00,401880115,eng.2,E1,2026-12-05T15:00:00+00:00,Stoke City,Queens Park Rangers,Queens Park Rangers,4-4-2,Rumarn Burrell,281722,F,titulaire,espn
+2026-12-05T14:26:55+00:00,401880115,eng.2,E1,2026-12-05T15:00:00+00:00,Stoke City,Queens Park Rangers,Queens Park Rangers,4-4-2,Calum Ward,352880,G,remplacant,espn
+2026-12-05T14:26:55+00:00,401880115,eng.2,E1,2026-12-05T15:00:00+00:00,Stoke City,Queens Park Rangers,Queens Park Rangers,4-4-2,Jonathan Varane,318388,M,remplacant,espn
+2026-12-05T14:26:55+00:00,401880115,eng.2,E1,2026-12-05T15:00:00+00:00,Stoke City,Queens Park Rangers,Queens Park Rangers,4-4-2,Koki Saito,265960,F,remplacant,espn
+2026-12-05T14:26:55+00:00,401880115,eng.2,E1,2026-12-05T15:00:00+00:00,Stoke City,Queens Park Rangers,Queens Park Rangers,4-4-2,Liam Morrison,250584,D,remplacant,espn
+2026-12-05T14:26:55+00:00,401880115,eng.2,E1,2026-12-05T15:00:00+00:00,Stoke City,Queens Park Rangers,Queens Park Rangers,4-4-2,Boy Kemper,258967,D,remplacant,espn
+2026-12-05T14:26:55+00:00,401880115,eng.2,E1,2026-12-05T15:00:00+00:00,Stoke City,Queens Park Rangers,Queens Park Rangers,4-4-2,Kealey Adamson,354937,D,remplacant,espn
+2026-12-05T14:26:55+00:00,401880115,eng.2,E1,2026-12-05T15:00:00+00:00,Stoke City,Queens Park Rangers,Queens Park Rangers,4-4-2,Karamoko Dembele,288616,M,remplacant,espn
+2026-12-05T14:26:55+00:00,401880115,eng.2,E1,2026-12-05T15:00:00+00:00,Stoke City,Queens Park Rangers,Queens Park Rangers,4-4-2,Paul Smyth,231890,F,remplacant,espn
+2026-12-05T14:26:55+00:00,401880115,eng.2,E1,2026-12-05T15:00:00+00:00,Stoke City,Queens Park Rangers,Queens Park Rangers,4-4-2,Harvey Vale,306532,M,remplacant,espn
+2026-12-05T14:26:55+00:00,401880113,eng.2,E1,2026-12-05T15:00:00+00:00,Wolverhampton Wanderers,Southampton,Wolverhampton Wanderers,4-2-3-1,José Sá,181278,G,titulaire,espn
+2026-12-05T14:26:55+00:00,401880113,eng.2,E1,2026-12-05T15:00:00+00:00,Wolverhampton Wanderers,Southampton,Wolverhampton Wanderers,4-2-3-1,Ladislav Krejcí,151714,CD-L,titulaire,espn
+2026-12-05T14:26:55+00:00,401880113,eng.2,E1,2026-12-05T15:00:00+00:00,Wolverhampton Wanderers,Southampton,Wolverhampton Wanderers,4-2-3-1,Yerson Mosquera,301462,CD-R,titulaire,espn
+2026-12-05T14:26:55+00:00,401880113,eng.2,E1,2026-12-05T15:00:00+00:00,Wolverhampton Wanderers,Southampton,Wolverhampton Wanderers,4-2-3-1,Hugo Bueno,189777,LB,titulaire,espn
+2026-12-05T14:26:55+00:00,401880113,eng.2,E1,2026-12-05T15:00:00+00:00,Wolverhampton Wanderers,Southampton,Wolverhampton Wanderers,4-2-3-1,Kieran Trippier,143637,RB,titulaire,espn
+2026-12-05T14:26:55+00:00,401880113,eng.2,E1,2026-12-05T15:00:00+00:00,Wolverhampton Wanderers,Southampton,Wolverhampton Wanderers,4-2-3-1,Tommy Doyle,284641,AM,titulaire,espn
+2026-12-05T14:26:55+00:00,401880113,eng.2,E1,2026-12-05T15:00:00+00:00,Wolverhampton Wanderers,Southampton,Wolverhampton Wanderers,4-2-3-1,Jordan James,97867,LM,titulaire,espn
+2026-12-05T14:26:55+00:00,401880113,eng.2,E1,2026-12-05T15:00:00+00:00,Wolverhampton Wanderers,Southampton,Wolverhampton Wanderers,4-2-3-1,André,304216,RM,titulaire,espn
+2026-12-05T14:26:55+00:00,401880113,eng.2,E1,2026-12-05T15:00:00+00:00,Wolverhampton Wanderers,Southampton,Wolverhampton Wanderers,4-2-3-1,Adam Armstrong,194116,F,titulaire,espn
+2026-12-05T14:26:55+00:00,401880113,eng.2,E1,2026-12-05T15:00:00+00:00,Wolverhampton Wanderers,Southampton,Wolverhampton Wanderers,4-2-3-1,Rafiki Said,305692,AM-L,titulaire,espn
+2026-12-05T14:26:55+00:00,401880113,eng.2,E1,2026-12-05T15:00:00+00:00,Wolverhampton Wanderers,Southampton,Wolverhampton Wanderers,4-2-3-1,Mateus Mané,380196,AM-R,titulaire,espn
+2026-12-05T14:26:55+00:00,401880113,eng.2,E1,2026-12-05T15:00:00+00:00,Wolverhampton Wanderers,Southampton,Wolverhampton Wanderers,4-2-3-1,Jackson Tchatchoua,312186,D,remplacant,espn
+2026-12-05T14:26:55+00:00,401880113,eng.2,E1,2026-12-05T15:00:00+00:00,Wolverhampton Wanderers,Southampton,Wolverhampton Wanderers,4-2-3-1,Fernando López,395625,M,remplacant,espn
+2026-12-05T14:26:55+00:00,401880113,eng.2,E1,2026-12-05T15:00:00+00:00,Wolverhampton Wanderers,Southampton,Wolverhampton Wanderers,4-2-3-1,Sean Neave,358245,F,remplacant,espn
+2026-12-05T14:26:55+00:00,401880113,eng.2,E1,2026-12-05T15:00:00+00:00,Wolverhampton Wanderers,Southampton,Wolverhampton Wanderers,4-2-3-1,Toti Gomes,320848,D,remplacant,espn
+2026-12-05T14:26:55+00:00,401880113,eng.2,E1,2026-12-05T15:00:00+00:00,Wolverhampton Wanderers,Southampton,Wolverhampton Wanderers,4-2-3-1,Marshall Munetsi,266096,M,remplacant,espn
+2026-12-05T14:26:55+00:00,401880113,eng.2,E1,2026-12-05T15:00:00+00:00,Wolverhampton Wanderers,Southampton,Wolverhampton Wanderers,4-2-3-1,Rodrigo Gomes,308456,F,remplacant,espn
+2026-12-05T14:26:55+00:00,401880113,eng.2,E1,2026-12-05T15:00:00+00:00,Wolverhampton Wanderers,Southampton,Wolverhampton Wanderers,4-2-3-1,Jean-Ricner Bellegarde,240369,M,remplacant,espn
+2026-12-05T14:26:55+00:00,401880113,eng.2,E1,2026-12-05T15:00:00+00:00,Wolverhampton Wanderers,Southampton,Wolverhampton Wanderers,4-2-3-1,João Virgínia,274284,G,remplacant,espn
+2026-12-05T14:26:55+00:00,401880113,eng.2,E1,2026-12-05T15:00:00+00:00,Wolverhampton Wanderers,Southampton,Wolverhampton Wanderers,4-2-3-1,Bertrand Traoré,169661,F,remplacant,espn
+2026-12-05T14:26:55+00:00,401880113,eng.2,E1,2026-12-05T15:00:00+00:00,Wolverhampton Wanderers,Southampton,Southampton,4-2-3-1,Daniel Peretz,305926,G,titulaire,espn
+2026-12-05T14:26:55+00:00,401880113,eng.2,E1,2026-12-05T15:00:00+00:00,Wolverhampton Wanderers,Southampton,Southampton,4-2-3-1,Keven Schlotterbeck,274893,D,titulaire,espn
+2026-12-05T14:26:55+00:00,401880113,eng.2,E1,2026-12-05T15:00:00+00:00,Wolverhampton Wanderers,Southampton,Southampton,4-2-3-1,James Bree,204286,D,titulaire,espn
+2026-12-05T14:26:55+00:00,401880113,eng.2,E1,2026-12-05T15:00:00+00:00,Wolverhampton Wanderers,Southampton,Southampton,4-2-3-1,Jack Stephens,152475,D,titulaire,espn
+2026-12-05T14:26:55+00:00,401880113,eng.2,E1,2026-12-05T15:00:00+00:00,Wolverhampton Wanderers,Southampton,Southampton,4-2-3-1,Ryan Manning,251399,D,titulaire,espn
+2026-12-05T14:26:55+00:00,401880113,eng.2,E1,2026-12-05T15:00:00+00:00,Wolverhampton Wanderers,Southampton,Southampton,4-2-3-1,James Ward-Prowse,163111,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401880113,eng.2,E1,2026-12-05T15:00:00+00:00,Wolverhampton Wanderers,Southampton,Southampton,4-2-3-1,Tom Fellows,308560,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401880113,eng.2,E1,2026-12-05T15:00:00+00:00,Wolverhampton Wanderers,Southampton,Southampton,4-2-3-1,Samuel Edozie,307119,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401880113,eng.2,E1,2026-12-05T15:00:00+00:00,Wolverhampton Wanderers,Southampton,Southampton,4-2-3-1,Finn Azaz,251631,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401880113,eng.2,E1,2026-12-05T15:00:00+00:00,Wolverhampton Wanderers,Southampton,Southampton,4-2-3-1,Cameron Bragg,328052,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401880113,eng.2,E1,2026-12-05T15:00:00+00:00,Wolverhampton Wanderers,Southampton,Southampton,4-2-3-1,Cyle Larin,205024,F,titulaire,espn
+2026-12-05T14:26:55+00:00,401880113,eng.2,E1,2026-12-05T15:00:00+00:00,Wolverhampton Wanderers,Southampton,Southampton,4-2-3-1,Welington,300103,D,remplacant,espn
+2026-12-05T14:26:55+00:00,401880113,eng.2,E1,2026-12-05T15:00:00+00:00,Wolverhampton Wanderers,Southampton,Southampton,4-2-3-1,Lewis Dobbin,296615,F,remplacant,espn
+2026-12-05T14:26:55+00:00,401880113,eng.2,E1,2026-12-05T15:00:00+00:00,Wolverhampton Wanderers,Southampton,Southampton,4-2-3-1,Barnaby Williams,414523,M,remplacant,espn
+2026-12-05T14:26:55+00:00,401880113,eng.2,E1,2026-12-05T15:00:00+00:00,Wolverhampton Wanderers,Southampton,Southampton,4-2-3-1,Mads Roerslev,249172,D,remplacant,espn
+2026-12-05T14:26:55+00:00,401880113,eng.2,E1,2026-12-05T15:00:00+00:00,Wolverhampton Wanderers,Southampton,Southampton,4-2-3-1,George Long,154693,G,remplacant,espn
+2026-12-05T14:26:55+00:00,401880113,eng.2,E1,2026-12-05T15:00:00+00:00,Wolverhampton Wanderers,Southampton,Southampton,4-2-3-1,Caspar Jander,386434,M,remplacant,espn
+2026-12-05T14:26:55+00:00,401880113,eng.2,E1,2026-12-05T15:00:00+00:00,Wolverhampton Wanderers,Southampton,Southampton,4-2-3-1,Divin Mubama,346910,F,remplacant,espn
+2026-12-05T14:26:55+00:00,401880113,eng.2,E1,2026-12-05T15:00:00+00:00,Wolverhampton Wanderers,Southampton,Southampton,4-2-3-1,Nathan Wood,277005,D,remplacant,espn
+2026-12-05T14:26:55+00:00,401880113,eng.2,E1,2026-12-05T15:00:00+00:00,Wolverhampton Wanderers,Southampton,Southampton,4-2-3-1,Zach Abbott,348303,D,remplacant,espn
+2026-12-05T14:26:55+00:00,401880748,eng.3,E2,2026-12-05T15:00:00+00:00,Peterborough United,Oxford United,Peterborough United,4-2-3-1,Alex Bass,207804,G,titulaire,espn
+2026-12-05T14:26:55+00:00,401880748,eng.3,E2,2026-12-05T15:00:00+00:00,Peterborough United,Oxford United,Peterborough United,4-2-3-1,Sam Hughes,227008,CD-L,titulaire,espn
+2026-12-05T14:26:55+00:00,401880748,eng.3,E2,2026-12-05T15:00:00+00:00,Peterborough United,Oxford United,Peterborough United,4-2-3-1,Lucca Mendonça,395774,CD-R,titulaire,espn
+2026-12-05T14:26:55+00:00,401880748,eng.3,E2,2026-12-05T15:00:00+00:00,Peterborough United,Oxford United,Peterborough United,4-2-3-1,Carl Johnston,296465,LB,titulaire,espn
+2026-12-05T14:26:55+00:00,401880748,eng.3,E2,2026-12-05T15:00:00+00:00,Peterborough United,Oxford United,Peterborough United,4-2-3-1,James Dornelly,369491,RB,titulaire,espn
+2026-12-05T14:26:55+00:00,401880748,eng.3,E2,2026-12-05T15:00:00+00:00,Peterborough United,Oxford United,Peterborough United,4-2-3-1,Brandon Khela,336358,AM,titulaire,espn
+2026-12-05T14:26:55+00:00,401880748,eng.3,E2,2026-12-05T15:00:00+00:00,Peterborough United,Oxford United,Peterborough United,4-2-3-1,Harry Ashfield,374147,LM,titulaire,espn
+2026-12-05T14:26:55+00:00,401880748,eng.3,E2,2026-12-05T15:00:00+00:00,Peterborough United,Oxford United,Peterborough United,4-2-3-1,Harrison Jones,381475,RM,titulaire,espn
+2026-12-05T14:26:55+00:00,401880748,eng.3,E2,2026-12-05T15:00:00+00:00,Peterborough United,Oxford United,Peterborough United,4-2-3-1,Harry Leonard,345631,F,titulaire,espn
+2026-12-05T14:26:55+00:00,401880748,eng.3,E2,2026-12-05T15:00:00+00:00,Peterborough United,Oxford United,Peterborough United,4-2-3-1,Ethan Williams,360077,AM-L,titulaire,espn
+2026-12-05T14:26:55+00:00,401880748,eng.3,E2,2026-12-05T15:00:00+00:00,Peterborough United,Oxford United,Peterborough United,4-2-3-1,Bolu Shofowoke,403191,AM-R,titulaire,espn
+2026-12-05T14:26:55+00:00,401880748,eng.3,E2,2026-12-05T15:00:00+00:00,Peterborough United,Oxford United,Peterborough United,4-2-3-1,Chris Conn-Clarke,309689,M,remplacant,espn
+2026-12-05T14:26:55+00:00,401880748,eng.3,E2,2026-12-05T15:00:00+00:00,Peterborough United,Oxford United,Peterborough United,4-2-3-1,Harley Mills,369499,D,remplacant,espn
+2026-12-05T14:26:55+00:00,401880748,eng.3,E2,2026-12-05T15:00:00+00:00,Peterborough United,Oxford United,Peterborough United,4-2-3-1,Declan Frith,325538,F,remplacant,espn
+2026-12-05T14:26:55+00:00,401880748,eng.3,E2,2026-12-05T15:00:00+00:00,Peterborough United,Oxford United,Peterborough United,4-2-3-1,David Okagbue,347286,D,remplacant,espn
+2026-12-05T14:26:55+00:00,401880748,eng.3,E2,2026-12-05T15:00:00+00:00,Peterborough United,Oxford United,Peterborough United,4-2-3-1,Collin Andeng-Ndi,327991,G,remplacant,espn
+2026-12-05T14:26:55+00:00,401880748,eng.3,E2,2026-12-05T15:00:00+00:00,Peterborough United,Oxford United,Peterborough United,4-2-3-1,Vernon Masara,390067,F,remplacant,espn
+2026-12-05T14:26:55+00:00,401880748,eng.3,E2,2026-12-05T15:00:00+00:00,Peterborough United,Oxford United,Peterborough United,4-2-3-1,Patryk Sykut,418092,M,remplacant,espn
+2026-12-05T14:26:55+00:00,401880748,eng.3,E2,2026-12-05T15:00:00+00:00,Peterborough United,Oxford United,Oxford United,4-2-3-1,Jamie Cumming,246933,G,titulaire,espn
+2026-12-05T14:26:55+00:00,401880748,eng.3,E2,2026-12-05T15:00:00+00:00,Peterborough United,Oxford United,Oxford United,4-2-3-1,Jack Currie,179557,D,titulaire,espn
+2026-12-05T14:26:55+00:00,401880748,eng.3,E2,2026-12-05T15:00:00+00:00,Peterborough United,Oxford United,Oxford United,4-2-3-1,Ciaron Brown,269461,D,titulaire,espn
+2026-12-05T14:26:55+00:00,401880748,eng.3,E2,2026-12-05T15:00:00+00:00,Peterborough United,Oxford United,Oxford United,4-2-3-1,Brodie Spencer,341407,D,titulaire,espn
+2026-12-05T14:26:55+00:00,401880748,eng.3,E2,2026-12-05T15:00:00+00:00,Peterborough United,Oxford United,Oxford United,4-2-3-1,Sam Long,18973,D,titulaire,espn
+2026-12-05T14:26:55+00:00,401880748,eng.3,E2,2026-12-05T15:00:00+00:00,Peterborough United,Oxford United,Oxford United,4-2-3-1,Mo Missanga,418444,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401880748,eng.3,E2,2026-12-05T15:00:00+00:00,Peterborough United,Oxford United,Oxford United,4-2-3-1,Luka Lynch,380307,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401880748,eng.3,E2,2026-12-05T15:00:00+00:00,Peterborough United,Oxford United,Oxford United,4-2-3-1,Cameron Brannagan,196686,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401880748,eng.3,E2,2026-12-05T15:00:00+00:00,Peterborough United,Oxford United,Oxford United,4-2-3-1,Kai Andrews,367694,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401880748,eng.3,E2,2026-12-05T15:00:00+00:00,Peterborough United,Oxford United,Oxford United,4-2-3-1,Louie Sibley,276899,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401880748,eng.3,E2,2026-12-05T15:00:00+00:00,Peterborough United,Oxford United,Oxford United,4-2-3-1,Mark Harris,68601,F,titulaire,espn
+2026-12-05T14:26:55+00:00,401880748,eng.3,E2,2026-12-05T15:00:00+00:00,Peterborough United,Oxford United,Oxford United,4-2-3-1,Peter Kioso,277039,D,remplacant,espn
+2026-12-05T14:26:55+00:00,401880748,eng.3,E2,2026-12-05T15:00:00+00:00,Peterborough United,Oxford United,Oxford United,4-2-3-1,Tyler Goodrham,293339,F,remplacant,espn
+2026-12-05T14:26:55+00:00,401880748,eng.3,E2,2026-12-05T15:00:00+00:00,Peterborough United,Oxford United,Oxford United,4-2-3-1,Aidomo Emakhu,320328,F,remplacant,espn
+2026-12-05T14:26:55+00:00,401880748,eng.3,E2,2026-12-05T15:00:00+00:00,Peterborough United,Oxford United,Oxford United,4-2-3-1,Se-Jin Jeon,270477,M,remplacant,espn
+2026-12-05T14:26:55+00:00,401880748,eng.3,E2,2026-12-05T15:00:00+00:00,Peterborough United,Oxford United,Oxford United,4-2-3-1,Simon Eastwood,75836,G,remplacant,espn
+2026-12-05T14:26:55+00:00,401880748,eng.3,E2,2026-12-05T15:00:00+00:00,Peterborough United,Oxford United,Oxford United,4-2-3-1,Gatlin O'Donkor,311183,F,remplacant,espn
+2026-12-05T14:26:55+00:00,401880748,eng.3,E2,2026-12-05T15:00:00+00:00,Peterborough United,Oxford United,Oxford United,4-2-3-1,James Golding,330222,D,remplacant,espn
+2026-12-05T14:26:55+00:00,401881230,eng.4,E3,2026-12-05T15:00:00+00:00,Tranmere Rovers,Salford City,Tranmere Rovers,4-2-3-1,Luke McGee,206228,G,titulaire,espn
+2026-12-05T14:26:55+00:00,401881230,eng.4,E3,2026-12-05T15:00:00+00:00,Tranmere Rovers,Salford City,Tranmere Rovers,4-2-3-1,George Nevett,362389,CD-L,titulaire,espn
+2026-12-05T14:26:55+00:00,401881230,eng.4,E3,2026-12-05T15:00:00+00:00,Tranmere Rovers,Salford City,Tranmere Rovers,4-2-3-1,Bobby Faulkner,331061,CD-R,titulaire,espn
+2026-12-05T14:26:55+00:00,401881230,eng.4,E3,2026-12-05T15:00:00+00:00,Tranmere Rovers,Salford City,Tranmere Rovers,4-2-3-1,Jacob Slater,347265,LB,titulaire,espn
+2026-12-05T14:26:55+00:00,401881230,eng.4,E3,2026-12-05T15:00:00+00:00,Tranmere Rovers,Salford City,Tranmere Rovers,4-2-3-1,Joel Senior,178537,RB,titulaire,espn
+2026-12-05T14:26:55+00:00,401881230,eng.4,E3,2026-12-05T15:00:00+00:00,Tranmere Rovers,Salford City,Tranmere Rovers,4-2-3-1,Tom Ince,150012,AM,titulaire,espn
+2026-12-05T14:26:55+00:00,401881230,eng.4,E3,2026-12-05T15:00:00+00:00,Tranmere Rovers,Salford City,Tranmere Rovers,4-2-3-1,Tom Conlon,194356,LM,titulaire,espn
+2026-12-05T14:26:55+00:00,401881230,eng.4,E3,2026-12-05T15:00:00+00:00,Tranmere Rovers,Salford City,Tranmere Rovers,4-2-3-1,Will Vaulks,171575,RM,titulaire,espn
+2026-12-05T14:26:55+00:00,401881230,eng.4,E3,2026-12-05T15:00:00+00:00,Tranmere Rovers,Salford City,Tranmere Rovers,4-2-3-1,David Kamara,393126,F,titulaire,espn
+2026-12-05T14:26:55+00:00,401881230,eng.4,E3,2026-12-05T15:00:00+00:00,Tranmere Rovers,Salford City,Tranmere Rovers,4-2-3-1,Charlie Whitaker,324115,AM-L,titulaire,espn
+2026-12-05T14:26:55+00:00,401881230,eng.4,E3,2026-12-05T15:00:00+00:00,Tranmere Rovers,Salford City,Tranmere Rovers,4-2-3-1,Dylan Jones,179945,AM-R,titulaire,espn
+2026-12-05T14:26:55+00:00,401881230,eng.4,E3,2026-12-05T15:00:00+00:00,Tranmere Rovers,Salford City,Tranmere Rovers,4-2-3-1,Lee O'Connor,283378,D,remplacant,espn
+2026-12-05T14:26:55+00:00,401881230,eng.4,E3,2026-12-05T15:00:00+00:00,Tranmere Rovers,Salford City,Tranmere Rovers,4-2-3-1,Charlie Veevers,398711,M,remplacant,espn
+2026-12-05T14:26:55+00:00,401881230,eng.4,E3,2026-12-05T15:00:00+00:00,Tranmere Rovers,Salford City,Tranmere Rovers,4-2-3-1,Harrison Male,364917,G,remplacant,espn
+2026-12-05T14:26:55+00:00,401881230,eng.4,E3,2026-12-05T15:00:00+00:00,Tranmere Rovers,Salford City,Tranmere Rovers,4-2-3-1,Zane Okoro,381068,F,remplacant,espn
+2026-12-05T14:26:55+00:00,401881230,eng.4,E3,2026-12-05T15:00:00+00:00,Tranmere Rovers,Salford City,Tranmere Rovers,4-2-3-1,Sam Finley,172001,M,remplacant,espn
+2026-12-05T14:26:55+00:00,401881230,eng.4,E3,2026-12-05T15:00:00+00:00,Tranmere Rovers,Salford City,Tranmere Rovers,4-2-3-1,Jordan Davies,134390,M,remplacant,espn
+2026-12-05T14:26:55+00:00,401881230,eng.4,E3,2026-12-05T15:00:00+00:00,Tranmere Rovers,Salford City,Tranmere Rovers,4-2-3-1,Nathan Smith,229545,D,remplacant,espn
+2026-12-05T14:26:55+00:00,401881230,eng.4,E3,2026-12-05T15:00:00+00:00,Tranmere Rovers,Salford City,Salford City,3-4-2-1,Will Norris,175239,G,titulaire,espn
+2026-12-05T14:26:55+00:00,401881230,eng.4,E3,2026-12-05T15:00:00+00:00,Tranmere Rovers,Salford City,Salford City,3-4-2-1,Dan Scarr,229801,CD,titulaire,espn
+2026-12-05T14:26:55+00:00,401881230,eng.4,E3,2026-12-05T15:00:00+00:00,Tranmere Rovers,Salford City,Salford City,3-4-2-1,Taylor Allen,290859,CD-L,titulaire,espn
+2026-12-05T14:26:55+00:00,401881230,eng.4,E3,2026-12-05T15:00:00+00:00,Tranmere Rovers,Salford City,Salford City,3-4-2-1,Will Aimson,201151,CD-R,titulaire,espn
+2026-12-05T14:26:55+00:00,401881230,eng.4,E3,2026-12-05T15:00:00+00:00,Tranmere Rovers,Salford City,Salford City,3-4-2-1,Joe Powell,243430,CM-L,titulaire,espn
+2026-12-05T14:26:55+00:00,401881230,eng.4,E3,2026-12-05T15:00:00+00:00,Tranmere Rovers,Salford City,Salford City,3-4-2-1,Brendan Sarpong-Wiredu,285956,CM-R,titulaire,espn
+2026-12-05T14:26:55+00:00,401881230,eng.4,E3,2026-12-05T15:00:00+00:00,Tranmere Rovers,Salford City,Salford City,3-4-2-1,Abraham Odoh,301271,LM,titulaire,espn
+2026-12-05T14:26:55+00:00,401881230,eng.4,E3,2026-12-05T15:00:00+00:00,Tranmere Rovers,Salford City,Salford City,3-4-2-1,Nathan Asilmwe,362488,RM,titulaire,espn
+2026-12-05T14:26:55+00:00,401881230,eng.4,E3,2026-12-05T15:00:00+00:00,Tranmere Rovers,Salford City,Salford City,3-4-2-1,Macaulay Langstaff,252773,F,titulaire,espn
+2026-12-05T14:26:55+00:00,401881230,eng.4,E3,2026-12-05T15:00:00+00:00,Tranmere Rovers,Salford City,Salford City,3-4-2-1,Jorge Grant,190876,CF-L,titulaire,espn
+2026-12-05T14:26:55+00:00,401881230,eng.4,E3,2026-12-05T15:00:00+00:00,Tranmere Rovers,Salford City,Salford City,3-4-2-1,Kallum Cesay,323083,CF-R,titulaire,espn
+2026-12-05T14:26:55+00:00,401881230,eng.4,E3,2026-12-05T15:00:00+00:00,Tranmere Rovers,Salford City,Salford City,3-4-2-1,Daniel Udoh,235287,F,remplacant,espn
+2026-12-05T14:26:55+00:00,401881230,eng.4,E3,2026-12-05T15:00:00+00:00,Tranmere Rovers,Salford City,Salford City,3-4-2-1,Oliver Turton,147221,D,remplacant,espn
+2026-12-05T14:26:55+00:00,401881230,eng.4,E3,2026-12-05T15:00:00+00:00,Tranmere Rovers,Salford City,Salford City,3-4-2-1,Adebola Oluwo,352899,D,remplacant,espn
+2026-12-05T14:26:55+00:00,401881230,eng.4,E3,2026-12-05T15:00:00+00:00,Tranmere Rovers,Salford City,Salford City,3-4-2-1,Luke Garbutt,143535,D,remplacant,espn
+2026-12-05T14:26:55+00:00,401881230,eng.4,E3,2026-12-05T15:00:00+00:00,Tranmere Rovers,Salford City,Salford City,3-4-2-1,Matt Butcher,225422,M,remplacant,espn
+2026-12-05T14:26:55+00:00,401881230,eng.4,E3,2026-12-05T15:00:00+00:00,Tranmere Rovers,Salford City,Salford City,3-4-2-1,Lee Burge,156887,G,remplacant,espn
+2026-12-05T14:26:55+00:00,401881230,eng.4,E3,2026-12-05T15:00:00+00:00,Tranmere Rovers,Salford City,Salford City,3-4-2-1,Kelly N'Mai,324670,M,remplacant,espn
+2026-12-05T14:26:55+00:00,401881337,eng.4,E3,2026-12-05T15:00:00+00:00,Walsall,Crawley Town,Walsall,4-2-3-1,Jed Ward,316549,G,titulaire,espn
+2026-12-05T14:26:55+00:00,401881337,eng.4,E3,2026-12-05T15:00:00+00:00,Walsall,Crawley Town,Walsall,4-2-3-1,Ryan Leak,239014,D,titulaire,espn
+2026-12-05T14:26:55+00:00,401881337,eng.4,E3,2026-12-05T15:00:00+00:00,Walsall,Crawley Town,Walsall,4-2-3-1,Elicha Ahui,346546,D,titulaire,espn
+2026-12-05T14:26:55+00:00,401881337,eng.4,E3,2026-12-05T15:00:00+00:00,Walsall,Crawley Town,Walsall,4-2-3-1,Harrison Burke,374679,D,titulaire,espn
+2026-12-05T14:26:55+00:00,401881337,eng.4,E3,2026-12-05T15:00:00+00:00,Walsall,Crawley Town,Walsall,4-2-3-1,Mason Hancock,323780,D,titulaire,espn
+2026-12-05T14:26:55+00:00,401881337,eng.4,E3,2026-12-05T15:00:00+00:00,Walsall,Crawley Town,Walsall,4-2-3-1,Tai Sodje,325544,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401881337,eng.4,E3,2026-12-05T15:00:00+00:00,Walsall,Crawley Town,Walsall,4-2-3-1,Reece Smith,302506,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401881337,eng.4,E3,2026-12-05T15:00:00+00:00,Walsall,Crawley Town,Walsall,4-2-3-1,Andrew Dallas,239318,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401881337,eng.4,E3,2026-12-05T15:00:00+00:00,Walsall,Crawley Town,Walsall,4-2-3-1,Isaac Moore,403014,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401881337,eng.4,E3,2026-12-05T15:00:00+00:00,Walsall,Crawley Town,Walsall,4-2-3-1,Antony Evans,243637,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401881337,eng.4,E3,2026-12-05T15:00:00+00:00,Walsall,Crawley Town,Walsall,4-2-3-1,Aaron Pressley,294316,F,titulaire,espn
+2026-12-05T14:26:55+00:00,401881337,eng.4,E3,2026-12-05T15:00:00+00:00,Walsall,Crawley Town,Walsall,4-2-3-1,Roman Quintyne,328016,D,remplacant,espn
+2026-12-05T14:26:55+00:00,401881337,eng.4,E3,2026-12-05T15:00:00+00:00,Walsall,Crawley Town,Walsall,4-2-3-1,Albert Adomah,115233,F,remplacant,espn
+2026-12-05T14:26:55+00:00,401881337,eng.4,E3,2026-12-05T15:00:00+00:00,Walsall,Crawley Town,Walsall,4-2-3-1,Ryan Sjoerdsma,3133271,M,remplacant,espn
+2026-12-05T14:26:55+00:00,401881337,eng.4,E3,2026-12-05T15:00:00+00:00,Walsall,Crawley Town,Walsall,4-2-3-1,Charlie Crew,354206,M,remplacant,espn
+2026-12-05T14:26:55+00:00,401881337,eng.4,E3,2026-12-05T15:00:00+00:00,Walsall,Crawley Town,Walsall,4-2-3-1,Sven Sprangler,223023,M,remplacant,espn
+2026-12-05T14:26:55+00:00,401881337,eng.4,E3,2026-12-05T15:00:00+00:00,Walsall,Crawley Town,Walsall,4-2-3-1,Tom Wooster,347416,G,remplacant,espn
+2026-12-05T14:26:55+00:00,401881337,eng.4,E3,2026-12-05T15:00:00+00:00,Walsall,Crawley Town,Walsall,4-2-3-1,Lewis Simper,296874,M,remplacant,espn
+2026-12-05T14:26:55+00:00,401881337,eng.4,E3,2026-12-05T15:00:00+00:00,Walsall,Crawley Town,Crawley Town,4-2-3-1,Vito Mannone,85400,G,titulaire,espn
+2026-12-05T14:26:55+00:00,401881337,eng.4,E3,2026-12-05T15:00:00+00:00,Walsall,Crawley Town,Crawley Town,4-2-3-1,Josh Flint,283795,D,titulaire,espn
+2026-12-05T14:26:55+00:00,401881337,eng.4,E3,2026-12-05T15:00:00+00:00,Walsall,Crawley Town,Crawley Town,4-2-3-1,Ben Heneghan,208351,D,titulaire,espn
+2026-12-05T14:26:55+00:00,401881337,eng.4,E3,2026-12-05T15:00:00+00:00,Walsall,Crawley Town,Crawley Town,4-2-3-1,Jonathan Russell,291432,D,titulaire,espn
+2026-12-05T14:26:55+00:00,401881337,eng.4,E3,2026-12-05T15:00:00+00:00,Walsall,Crawley Town,Crawley Town,4-2-3-1,Ade Adeyemo,310078,D,titulaire,espn
+2026-12-05T14:26:55+00:00,401881337,eng.4,E3,2026-12-05T15:00:00+00:00,Walsall,Crawley Town,Crawley Town,4-2-3-1,Kai Jennings,369507,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401881337,eng.4,E3,2026-12-05T15:00:00+00:00,Walsall,Crawley Town,Crawley Town,4-2-3-1,Dylan Morgan,352878,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401881337,eng.4,E3,2026-12-05T15:00:00+00:00,Walsall,Crawley Town,Crawley Town,4-2-3-1,Jude Arthurs,308409,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401881337,eng.4,E3,2026-12-05T15:00:00+00:00,Walsall,Crawley Town,Crawley Town,4-2-3-1,Charlie Barker,306678,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401881337,eng.4,E3,2026-12-05T15:00:00+00:00,Walsall,Crawley Town,Crawley Town,4-2-3-1,Dion Pereira,255628,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401881337,eng.4,E3,2026-12-05T15:00:00+00:00,Walsall,Crawley Town,Crawley Town,4-2-3-1,Danilo Orsi-Dadomo,308403,F,titulaire,espn
+2026-12-05T14:26:55+00:00,401881337,eng.4,E3,2026-12-05T15:00:00+00:00,Walsall,Crawley Town,Crawley Town,4-2-3-1,Oluwalopemiwa Aderoju,380315,F,remplacant,espn
+2026-12-05T14:26:55+00:00,401881337,eng.4,E3,2026-12-05T15:00:00+00:00,Walsall,Crawley Town,Crawley Town,4-2-3-1,Osman Kamara,248020,F,remplacant,espn
+2026-12-05T14:26:55+00:00,401881337,eng.4,E3,2026-12-05T15:00:00+00:00,Walsall,Crawley Town,Crawley Town,4-2-3-1,Stephen Duke-McKenna,268783,M,remplacant,espn
+2026-12-05T14:26:55+00:00,401881337,eng.4,E3,2026-12-05T15:00:00+00:00,Walsall,Crawley Town,Crawley Town,4-2-3-1,Ayman Benarous,330361,M,remplacant,espn
+2026-12-05T14:26:55+00:00,401881337,eng.4,E3,2026-12-05T15:00:00+00:00,Walsall,Crawley Town,Crawley Town,4-2-3-1,Connor Neil Ralph Wickham,5332476,F,remplacant,espn
+2026-12-05T14:26:55+00:00,401881337,eng.4,E3,2026-12-05T15:00:00+00:00,Walsall,Crawley Town,Crawley Town,4-2-3-1,Nathan Tinsdale,379270,M,remplacant,espn
+2026-12-05T14:26:55+00:00,401881337,eng.4,E3,2026-12-05T15:00:00+00:00,Walsall,Crawley Town,Crawley Town,4-2-3-1,Nicholas Michalski,372021,G,remplacant,espn
+2026-12-05T14:26:55+00:00,401878320,sco.1,SC0,2026-12-05T15:00:00+00:00,Aberdeen,Dundee United,Aberdeen,4-1-3-2,Daniel Happe,253749,D,remplacant,espn
+2026-12-05T14:26:55+00:00,401878320,sco.1,SC0,2026-12-05T15:00:00+00:00,Aberdeen,Dundee United,Aberdeen,4-1-3-2,Daniel Klein,321060,G,remplacant,espn
+2026-12-05T14:26:55+00:00,401878320,sco.1,SC0,2026-12-05T15:00:00+00:00,Aberdeen,Dundee United,Aberdeen,4-1-3-2,Aremu Afeez,266493,M,remplacant,espn
+2026-12-05T14:26:55+00:00,401878320,sco.1,SC0,2026-12-05T15:00:00+00:00,Aberdeen,Dundee United,Aberdeen,4-1-3-2,Kevin Nisbet,223369,F,remplacant,espn
+2026-12-05T14:26:55+00:00,401878320,sco.1,SC0,2026-12-05T15:00:00+00:00,Aberdeen,Dundee United,Aberdeen,4-1-3-2,Stuart Armstrong,153572,M,remplacant,espn
+2026-12-05T14:26:55+00:00,401878320,sco.1,SC0,2026-12-05T15:00:00+00:00,Aberdeen,Dundee United,Aberdeen,4-1-3-2,Tony Yogane,387787,F,remplacant,espn
+2026-12-05T14:26:55+00:00,401878320,sco.1,SC0,2026-12-05T15:00:00+00:00,Aberdeen,Dundee United,Aberdeen,4-1-3-2,Mitchel Frame,354877,D,remplacant,espn
+2026-12-05T14:26:55+00:00,401878320,sco.1,SC0,2026-12-05T15:00:00+00:00,Aberdeen,Dundee United,Aberdeen,4-1-3-2,Nicky Devlin,147108,D,remplacant,espn
+2026-12-05T14:26:55+00:00,401878320,sco.1,SC0,2026-12-05T15:00:00+00:00,Aberdeen,Dundee United,Aberdeen,4-1-3-2,Lewis Smith,192094,F,remplacant,espn
+2026-12-05T14:26:55+00:00,401878320,sco.1,SC0,2026-12-05T15:00:00+00:00,Aberdeen,Dundee United,Aberdeen,4-1-3-2,Marius Müller,172005,G,titulaire,espn
+2026-12-05T14:26:55+00:00,401878320,sco.1,SC0,2026-12-05T15:00:00+00:00,Aberdeen,Dundee United,Aberdeen,4-1-3-2,Gavin Molloy,385545,CD-L,titulaire,espn
+2026-12-05T14:26:55+00:00,401878320,sco.1,SC0,2026-12-05T15:00:00+00:00,Aberdeen,Dundee United,Aberdeen,4-1-3-2,Jack Milne,322761,CD-R,titulaire,espn
+2026-12-05T14:26:55+00:00,401878320,sco.1,SC0,2026-12-05T15:00:00+00:00,Aberdeen,Dundee United,Aberdeen,4-1-3-2,Ante Palaversa,276581,SW,titulaire,espn
+2026-12-05T14:26:55+00:00,401878320,sco.1,SC0,2026-12-05T15:00:00+00:00,Aberdeen,Dundee United,Aberdeen,4-1-3-2,Nesta Guinness-Walker,282970,LB,titulaire,espn
+2026-12-05T14:26:55+00:00,401878320,sco.1,SC0,2026-12-05T15:00:00+00:00,Aberdeen,Dundee United,Aberdeen,4-1-3-2,Christopher Cadden,191442,RB,titulaire,espn
+2026-12-05T14:26:55+00:00,401878320,sco.1,SC0,2026-12-05T15:00:00+00:00,Aberdeen,Dundee United,Aberdeen,4-1-3-2,Andrew Fasanya,3110061,CM,titulaire,espn
+2026-12-05T14:26:55+00:00,401878320,sco.1,SC0,2026-12-05T15:00:00+00:00,Aberdeen,Dundee United,Aberdeen,4-1-3-2,Alexander Briedl,364525,LM,titulaire,espn
+2026-12-05T14:26:55+00:00,401878320,sco.1,SC0,2026-12-05T15:00:00+00:00,Aberdeen,Dundee United,Aberdeen,4-1-3-2,Findlay Marshall,324755,RM,titulaire,espn
+2026-12-05T14:26:55+00:00,401878320,sco.1,SC0,2026-12-05T15:00:00+00:00,Aberdeen,Dundee United,Aberdeen,4-1-3-2,Ayoub Mouloua,408153,CF-L,titulaire,espn
+2026-12-05T14:26:55+00:00,401878320,sco.1,SC0,2026-12-05T15:00:00+00:00,Aberdeen,Dundee United,Aberdeen,4-1-3-2,Hicham Mahou,250856,CF-R,titulaire,espn
+2026-12-05T14:26:55+00:00,401878320,sco.1,SC0,2026-12-05T15:00:00+00:00,Aberdeen,Dundee United,Dundee United,4-3-3,Jack Walton,218225,G,titulaire,espn
+2026-12-05T14:26:55+00:00,401878320,sco.1,SC0,2026-12-05T15:00:00+00:00,Aberdeen,Dundee United,Dundee United,4-3-3,Bert Esselink,342893,D,titulaire,espn
+2026-12-05T14:26:55+00:00,401878320,sco.1,SC0,2026-12-05T15:00:00+00:00,Aberdeen,Dundee United,Dundee United,4-3-3,Michael Forbes,310321,D,titulaire,espn
+2026-12-05T14:26:55+00:00,401878320,sco.1,SC0,2026-12-05T15:00:00+00:00,Aberdeen,Dundee United,Dundee United,4-3-3,Joshua Rawlins,289966,D,titulaire,espn
+2026-12-05T14:26:55+00:00,401878320,sco.1,SC0,2026-12-05T15:00:00+00:00,Aberdeen,Dundee United,Dundee United,4-3-3,Kevin Ciubotaru,354403,D,titulaire,espn
+2026-12-05T14:26:55+00:00,401878320,sco.1,SC0,2026-12-05T15:00:00+00:00,Aberdeen,Dundee United,Dundee United,4-3-3,Zidane Iqbal,325549,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401878320,sco.1,SC0,2026-12-05T15:00:00+00:00,Aberdeen,Dundee United,Dundee United,4-3-3,Lyall Cameron,288579,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401878320,sco.1,SC0,2026-12-05T15:00:00+00:00,Aberdeen,Dundee United,Dundee United,4-3-3,Dylan Tait,285386,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401878320,sco.1,SC0,2026-12-05T15:00:00+00:00,Aberdeen,Dundee United,Dundee United,4-3-3,Zachary Sapsford,297060,F,titulaire,espn
+2026-12-05T14:26:55+00:00,401878320,sco.1,SC0,2026-12-05T15:00:00+00:00,Aberdeen,Dundee United,Dundee United,4-3-3,Mehdi Merghem,241303,F,titulaire,espn
+2026-12-05T14:26:55+00:00,401878320,sco.1,SC0,2026-12-05T15:00:00+00:00,Aberdeen,Dundee United,Dundee United,4-3-3,Jesse Randall,297794,F,titulaire,espn
+2026-12-05T14:26:55+00:00,401878320,sco.1,SC0,2026-12-05T15:00:00+00:00,Aberdeen,Dundee United,Dundee United,4-3-3,Scott Hamilton,352982,F,remplacant,espn
+2026-12-05T14:26:55+00:00,401878320,sco.1,SC0,2026-12-05T15:00:00+00:00,Aberdeen,Dundee United,Dundee United,4-3-3,Jordan Amissah,346553,G,remplacant,espn
+2026-12-05T14:26:55+00:00,401878320,sco.1,SC0,2026-12-05T15:00:00+00:00,Aberdeen,Dundee United,Dundee United,4-3-3,Dario Naamo,363867,D,remplacant,espn
+2026-12-05T14:26:55+00:00,401878320,sco.1,SC0,2026-12-05T15:00:00+00:00,Aberdeen,Dundee United,Dundee United,4-3-3,Idjessi Metoko,346829,F,remplacant,espn
+2026-12-05T14:26:55+00:00,401878320,sco.1,SC0,2026-12-05T15:00:00+00:00,Aberdeen,Dundee United,Dundee United,4-3-3,Daniel Bennie,358656,F,remplacant,espn
+2026-12-05T14:26:55+00:00,401878320,sco.1,SC0,2026-12-05T15:00:00+00:00,Aberdeen,Dundee United,Dundee United,4-3-3,Ross Graham,7331,D,remplacant,espn
+2026-12-05T14:26:55+00:00,401878320,sco.1,SC0,2026-12-05T15:00:00+00:00,Aberdeen,Dundee United,Dundee United,4-3-3,Abdoulaye Yoro,399694,M,remplacant,espn
+2026-12-05T14:26:55+00:00,401878320,sco.1,SC0,2026-12-05T15:00:00+00:00,Aberdeen,Dundee United,Dundee United,4-3-3,Iurie Iovu,326717,D,remplacant,espn
+2026-12-05T14:26:55+00:00,401878320,sco.1,SC0,2026-12-05T15:00:00+00:00,Aberdeen,Dundee United,Dundee United,4-3-3,Panutche Camara,257735,M,remplacant,espn
+2026-12-05T14:26:55+00:00,401878319,sco.1,SC0,2026-12-05T15:00:00+00:00,Celtic,St Johnstone,Celtic,4-2-3-1,Sam Johnstone,162338,G,titulaire,espn
+2026-12-05T14:26:55+00:00,401878319,sco.1,SC0,2026-12-05T15:00:00+00:00,Celtic,St Johnstone,Celtic,4-2-3-1,Liam Scales,288959,CD-L,titulaire,espn
+2026-12-05T14:26:55+00:00,401878319,sco.1,SC0,2026-12-05T15:00:00+00:00,Celtic,St Johnstone,Celtic,4-2-3-1,Dane Murray,291504,CD-R,titulaire,espn
+2026-12-05T14:26:55+00:00,401878319,sco.1,SC0,2026-12-05T15:00:00+00:00,Celtic,St Johnstone,Celtic,4-2-3-1,Kieran Tierney,214794,LB,titulaire,espn
+2026-12-05T14:26:55+00:00,401878319,sco.1,SC0,2026-12-05T15:00:00+00:00,Celtic,St Johnstone,Celtic,4-2-3-1,Anthony Ralston,224305,RB,titulaire,espn
+2026-12-05T14:26:55+00:00,401878319,sco.1,SC0,2026-12-05T15:00:00+00:00,Celtic,St Johnstone,Celtic,4-2-3-1,Luke McCowan,259208,AM,titulaire,espn
+2026-12-05T14:26:55+00:00,401878319,sco.1,SC0,2026-12-05T15:00:00+00:00,Celtic,St Johnstone,Celtic,4-2-3-1,Joel Van Den Berg,384374,LM,titulaire,espn
+2026-12-05T14:26:55+00:00,401878319,sco.1,SC0,2026-12-05T15:00:00+00:00,Celtic,St Johnstone,Celtic,4-2-3-1,Callum McGregor,84049,RM,titulaire,espn
+2026-12-05T14:26:55+00:00,401878319,sco.1,SC0,2026-12-05T15:00:00+00:00,Celtic,St Johnstone,Celtic,4-2-3-1,Camilo Durán,367591,F,titulaire,espn
+2026-12-05T14:26:55+00:00,401878319,sco.1,SC0,2026-12-05T15:00:00+00:00,Celtic,St Johnstone,Celtic,4-2-3-1,Sebastian Tounekti,303702,AM-L,titulaire,espn
+2026-12-05T14:26:55+00:00,401878319,sco.1,SC0,2026-12-05T15:00:00+00:00,Celtic,St Johnstone,Celtic,4-2-3-1,Yang Hyun-Jun,350711,AM-R,titulaire,espn
+2026-12-05T14:26:55+00:00,401878319,sco.1,SC0,2026-12-05T15:00:00+00:00,Celtic,St Johnstone,Celtic,4-2-3-1,Auston Trusty,228619,D,remplacant,espn
+2026-12-05T14:26:55+00:00,401878319,sco.1,SC0,2026-12-05T15:00:00+00:00,Celtic,St Johnstone,Celtic,4-2-3-1,Colby Donovan,387200,D,remplacant,espn
+2026-12-05T14:26:55+00:00,401878319,sco.1,SC0,2026-12-05T15:00:00+00:00,Celtic,St Johnstone,Celtic,4-2-3-1,Shim Mheuka,372013,F,remplacant,espn
+2026-12-05T14:26:55+00:00,401878319,sco.1,SC0,2026-12-05T15:00:00+00:00,Celtic,St Johnstone,Celtic,4-2-3-1,Jota,258915,F,remplacant,espn
+2026-12-05T14:26:55+00:00,401878319,sco.1,SC0,2026-12-05T15:00:00+00:00,Celtic,St Johnstone,Celtic,4-2-3-1,James Forrest,141303,M,remplacant,espn
+2026-12-05T14:26:55+00:00,401878319,sco.1,SC0,2026-12-05T15:00:00+00:00,Celtic,St Johnstone,Celtic,4-2-3-1,Alex Oxlade-Chamberlain,145392,M,remplacant,espn
+2026-12-05T14:26:55+00:00,401878319,sco.1,SC0,2026-12-05T15:00:00+00:00,Celtic,St Johnstone,Celtic,4-2-3-1,Landon Emenalo,379702,D,remplacant,espn
+2026-12-05T14:26:55+00:00,401878319,sco.1,SC0,2026-12-05T15:00:00+00:00,Celtic,St Johnstone,Celtic,4-2-3-1,Viljami Sinisalo,307098,G,remplacant,espn
+2026-12-05T14:26:55+00:00,401878319,sco.1,SC0,2026-12-05T15:00:00+00:00,Celtic,St Johnstone,Celtic,4-2-3-1,Benjamin Nygren,274522,F,remplacant,espn
+2026-12-05T14:26:55+00:00,401878319,sco.1,SC0,2026-12-05T15:00:00+00:00,Celtic,St Johnstone,St Johnstone,3-4-2-1,Toby Steward,327188,G,titulaire,espn
+2026-12-05T14:26:55+00:00,401878319,sco.1,SC0,2026-12-05T15:00:00+00:00,Celtic,St Johnstone,St Johnstone,3-4-2-1,Liam Smith,41258,D,titulaire,espn
+2026-12-05T14:26:55+00:00,401878319,sco.1,SC0,2026-12-05T15:00:00+00:00,Celtic,St Johnstone,St Johnstone,3-4-2-1,Daniel Finlayson,261513,D,titulaire,espn
+2026-12-05T14:26:55+00:00,401878319,sco.1,SC0,2026-12-05T15:00:00+00:00,Celtic,St Johnstone,St Johnstone,3-4-2-1,Matty Foulds,224271,D,titulaire,espn
+2026-12-05T14:26:55+00:00,401878319,sco.1,SC0,2026-12-05T15:00:00+00:00,Celtic,St Johnstone,St Johnstone,3-4-2-1,Samuel Stanton,169557,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401878319,sco.1,SC0,2026-12-05T15:00:00+00:00,Celtic,St Johnstone,St Johnstone,3-4-2-1,Enes Alic,321973,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401878319,sco.1,SC0,2026-12-05T15:00:00+00:00,Celtic,St Johnstone,St Johnstone,3-4-2-1,Matthew Todd,230018,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401878319,sco.1,SC0,2026-12-05T15:00:00+00:00,Celtic,St Johnstone,St Johnstone,3-4-2-1,Jason Holt,158139,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401878319,sco.1,SC0,2026-12-05T15:00:00+00:00,Celtic,St Johnstone,St Johnstone,3-4-2-1,Josh Campbell,259074,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401878319,sco.1,SC0,2026-12-05T15:00:00+00:00,Celtic,St Johnstone,St Johnstone,3-4-2-1,Joel Cotterill,340467,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401878319,sco.1,SC0,2026-12-05T15:00:00+00:00,Celtic,St Johnstone,St Johnstone,3-4-2-1,Kai Fotheringham,308606,F,titulaire,espn
+2026-12-05T14:26:55+00:00,401878319,sco.1,SC0,2026-12-05T15:00:00+00:00,Celtic,St Johnstone,St Johnstone,3-4-2-1,Cheick Diabaté,74694,D,remplacant,espn
+2026-12-05T14:26:55+00:00,401878319,sco.1,SC0,2026-12-05T15:00:00+00:00,Celtic,St Johnstone,St Johnstone,3-4-2-1,Bozo Mikulic,263340,D,remplacant,espn
+2026-12-05T14:26:55+00:00,401878319,sco.1,SC0,2026-12-05T15:00:00+00:00,Celtic,St Johnstone,St Johnstone,3-4-2-1,Ruari Paton,252063,F,remplacant,espn
+2026-12-05T14:26:55+00:00,401878319,sco.1,SC0,2026-12-05T15:00:00+00:00,Celtic,St Johnstone,St Johnstone,3-4-2-1,Danny Schmidt,345591,F,remplacant,espn
+2026-12-05T14:26:55+00:00,401878319,sco.1,SC0,2026-12-05T15:00:00+00:00,Celtic,St Johnstone,St Johnstone,3-4-2-1,Logan Chalmers,259952,M,remplacant,espn
+2026-12-05T14:26:55+00:00,401878319,sco.1,SC0,2026-12-05T15:00:00+00:00,Celtic,St Johnstone,St Johnstone,3-4-2-1,Taylor Steven,225203,F,remplacant,espn
+2026-12-05T14:26:55+00:00,401878319,sco.1,SC0,2026-12-05T15:00:00+00:00,Celtic,St Johnstone,St Johnstone,3-4-2-1,Macauley Tait,326253,M,remplacant,espn
+2026-12-05T14:26:55+00:00,401878319,sco.1,SC0,2026-12-05T15:00:00+00:00,Celtic,St Johnstone,St Johnstone,3-4-2-1,Reece McAlear,294322,M,remplacant,espn
+2026-12-05T14:26:55+00:00,401878319,sco.1,SC0,2026-12-05T15:00:00+00:00,Celtic,St Johnstone,St Johnstone,3-4-2-1,Ross Sinclair,240727,G,remplacant,espn
+2026-12-05T14:26:55+00:00,401878318,sco.1,SC0,2026-12-05T15:00:00+00:00,Dundee,Falkirk,Dundee,3-5-2,Owen Goodman,330618,G,titulaire,espn
+2026-12-05T14:26:55+00:00,401878318,sco.1,SC0,2026-12-05T15:00:00+00:00,Dundee,Falkirk,Dundee,3-5-2,Idris Odutayo,307167,D,titulaire,espn
+2026-12-05T14:26:55+00:00,401878318,sco.1,SC0,2026-12-05T15:00:00+00:00,Dundee,Falkirk,Dundee,3-5-2,Joe Wright,190342,D,titulaire,espn
+2026-12-05T14:26:55+00:00,401878318,sco.1,SC0,2026-12-05T15:00:00+00:00,Dundee,Falkirk,Dundee,3-5-2,Ryan Astley,281115,D,titulaire,espn
+2026-12-05T14:26:55+00:00,401878318,sco.1,SC0,2026-12-05T15:00:00+00:00,Dundee,Falkirk,Dundee,3-5-2,Charlie Reilly,280216,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401878318,sco.1,SC0,2026-12-05T15:00:00+00:00,Dundee,Falkirk,Dundee,3-5-2,Ethan Hamilton,271166,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401878318,sco.1,SC0,2026-12-05T15:00:00+00:00,Dundee,Falkirk,Dundee,3-5-2,Imari Samuels,306493,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401878318,sco.1,SC0,2026-12-05T15:00:00+00:00,Dundee,Falkirk,Dundee,3-5-2,Drey Wright,175005,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401878318,sco.1,SC0,2026-12-05T15:00:00+00:00,Dundee,Falkirk,Dundee,3-5-2,Ryan Finnigan,310358,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401878318,sco.1,SC0,2026-12-05T15:00:00+00:00,Dundee,Falkirk,Dundee,3-5-2,Ashley Hay,398284,F,titulaire,espn
+2026-12-05T14:26:55+00:00,401878318,sco.1,SC0,2026-12-05T15:00:00+00:00,Dundee,Falkirk,Dundee,3-5-2,Bradley Fink,340465,F,titulaire,espn
+2026-12-05T14:26:55+00:00,401878318,sco.1,SC0,2026-12-05T15:00:00+00:00,Dundee,Falkirk,Dundee,3-5-2,Kieran O'Hara,226137,G,remplacant,espn
+2026-12-05T14:26:55+00:00,401878318,sco.1,SC0,2026-12-05T15:00:00+00:00,Dundee,Falkirk,Dundee,3-5-2,Joe Bevan,352390,M,remplacant,espn
+2026-12-05T14:26:55+00:00,401878318,sco.1,SC0,2026-12-05T15:00:00+00:00,Dundee,Falkirk,Dundee,3-5-2,Zan Besir,342852,M,remplacant,espn
+2026-12-05T14:26:55+00:00,401878318,sco.1,SC0,2026-12-05T15:00:00+00:00,Dundee,Falkirk,Dundee,3-5-2,Alfie Harrison,365335,M,remplacant,espn
+2026-12-05T14:26:55+00:00,401878318,sco.1,SC0,2026-12-05T15:00:00+00:00,Dundee,Falkirk,Dundee,3-5-2,Alan Forrest,190289,F,remplacant,espn
+2026-12-05T14:26:55+00:00,401878318,sco.1,SC0,2026-12-05T15:00:00+00:00,Dundee,Falkirk,Dundee,3-5-2,Joe Westley,379622,F,remplacant,espn
+2026-12-05T14:26:55+00:00,401878318,sco.1,SC0,2026-12-05T15:00:00+00:00,Dundee,Falkirk,Dundee,3-5-2,Charley Oosenbrugh,408829,D,remplacant,espn
+2026-12-05T14:26:55+00:00,401878318,sco.1,SC0,2026-12-05T15:00:00+00:00,Dundee,Falkirk,Dundee,3-5-2,Matai Akinmboni,337023,D,remplacant,espn
+2026-12-05T14:26:55+00:00,401878318,sco.1,SC0,2026-12-05T15:00:00+00:00,Dundee,Falkirk,Dundee,3-5-2,Callum Jones,192641,M,remplacant,espn
+2026-12-05T14:26:55+00:00,401878318,sco.1,SC0,2026-12-05T15:00:00+00:00,Dundee,Falkirk,Falkirk,4-2-3-1,Scott Bain,141859,G,titulaire,espn
+2026-12-05T14:26:55+00:00,401878318,sco.1,SC0,2026-12-05T15:00:00+00:00,Dundee,Falkirk,Falkirk,4-2-3-1,Lewis Neilson,302077,D,titulaire,espn
+2026-12-05T14:26:55+00:00,401878318,sco.1,SC0,2026-12-05T15:00:00+00:00,Dundee,Falkirk,Falkirk,4-2-3-1,Jack Mcmillan,215154,D,titulaire,espn
+2026-12-05T14:26:55+00:00,401878318,sco.1,SC0,2026-12-05T15:00:00+00:00,Dundee,Falkirk,Falkirk,4-2-3-1,Connor Allan,322991,D,titulaire,espn
+2026-12-05T14:26:55+00:00,401878318,sco.1,SC0,2026-12-05T15:00:00+00:00,Dundee,Falkirk,Falkirk,4-2-3-1,Scott Tanser,186054,D,titulaire,espn
+2026-12-05T14:26:55+00:00,401878318,sco.1,SC0,2026-12-05T15:00:00+00:00,Dundee,Falkirk,Falkirk,4-2-3-1,Ben Parkinson,350651,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401878318,sco.1,SC0,2026-12-05T15:00:00+00:00,Dundee,Falkirk,Falkirk,4-2-3-1,Finn Yeats,324745,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401878318,sco.1,SC0,2026-12-05T15:00:00+00:00,Dundee,Falkirk,Falkirk,4-2-3-1,Ethan Ross,229761,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401878318,sco.1,SC0,2026-12-05T15:00:00+00:00,Dundee,Falkirk,Falkirk,4-2-3-1,Owen Eames,401293,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401878318,sco.1,SC0,2026-12-05T15:00:00+00:00,Dundee,Falkirk,Falkirk,4-2-3-1,Deniss Melniks,326507,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401878318,sco.1,SC0,2026-12-05T15:00:00+00:00,Dundee,Falkirk,Falkirk,4-2-3-1,Ross Maciver,239331,F,titulaire,espn
+2026-12-05T14:26:55+00:00,401878318,sco.1,SC0,2026-12-05T15:00:00+00:00,Dundee,Falkirk,Falkirk,4-2-3-1,Aodhan Doherty,356911,F,remplacant,espn
+2026-12-05T14:26:55+00:00,401878318,sco.1,SC0,2026-12-05T15:00:00+00:00,Dundee,Falkirk,Falkirk,4-2-3-1,Nicky Hogarth,271187,G,remplacant,espn
+2026-12-05T14:26:55+00:00,401878318,sco.1,SC0,2026-12-05T15:00:00+00:00,Dundee,Falkirk,Falkirk,4-2-3-1,Ethan Laidlaw,317785,F,remplacant,espn
+2026-12-05T14:26:55+00:00,401878318,sco.1,SC0,2026-12-05T15:00:00+00:00,Dundee,Falkirk,Falkirk,4-2-3-1,Joe Gardner,168811,F,remplacant,espn
+2026-12-05T14:26:55+00:00,401878318,sco.1,SC0,2026-12-05T15:00:00+00:00,Dundee,Falkirk,Falkirk,4-2-3-1,Ben Krauhaus,346908,M,remplacant,espn
+2026-12-05T14:26:55+00:00,401878318,sco.1,SC0,2026-12-05T15:00:00+00:00,Dundee,Falkirk,Falkirk,4-2-3-1,CJ Fodrey,318486,M,remplacant,espn
+2026-12-05T14:26:55+00:00,401878318,sco.1,SC0,2026-12-05T15:00:00+00:00,Dundee,Falkirk,Falkirk,4-2-3-1,Aidan Nesbitt,215384,M,remplacant,espn
+2026-12-05T14:26:55+00:00,401878318,sco.1,SC0,2026-12-05T15:00:00+00:00,Dundee,Falkirk,Falkirk,4-2-3-1,Coll Donaldson,168217,D,remplacant,espn
+2026-12-05T14:26:55+00:00,401878318,sco.1,SC0,2026-12-05T15:00:00+00:00,Dundee,Falkirk,Falkirk,4-2-3-1,Connor Mcleod,355418,M,remplacant,espn
+2026-12-05T14:26:55+00:00,401878316,sco.1,SC0,2026-12-05T15:00:00+00:00,Motherwell,Kilmarnock,Motherwell,4-2-3-1,Alex Paulsen,297800,G,titulaire,espn
+2026-12-05T14:26:55+00:00,401878316,sco.1,SC0,2026-12-05T15:00:00+00:00,Motherwell,Kilmarnock,Motherwell,4-2-3-1,Joseph Hodge,290102,CD-L,titulaire,espn
+2026-12-05T14:26:55+00:00,401878316,sco.1,SC0,2026-12-05T15:00:00+00:00,Motherwell,Kilmarnock,Motherwell,4-2-3-1,Jake Girdwood-Reich,336926,CD-R,titulaire,espn
+2026-12-05T14:26:55+00:00,401878316,sco.1,SC0,2026-12-05T15:00:00+00:00,Motherwell,Kilmarnock,Motherwell,4-2-3-1,Emmanuel Longelo,243554,LB,titulaire,espn
+2026-12-05T14:26:55+00:00,401878316,sco.1,SC0,2026-12-05T15:00:00+00:00,Motherwell,Kilmarnock,Motherwell,4-2-3-1,Tom Sparrow,319094,RB,titulaire,espn
+2026-12-05T14:26:55+00:00,401878316,sco.1,SC0,2026-12-05T15:00:00+00:00,Motherwell,Kilmarnock,Motherwell,4-2-3-1,Lukas Fadinger,274022,AM,titulaire,espn
+2026-12-05T14:26:55+00:00,401878316,sco.1,SC0,2026-12-05T15:00:00+00:00,Motherwell,Kilmarnock,Motherwell,4-2-3-1,Paul McGinn,126345,LM,titulaire,espn
+2026-12-05T14:26:55+00:00,401878316,sco.1,SC0,2026-12-05T15:00:00+00:00,Motherwell,Kilmarnock,Motherwell,4-2-3-1,Oscar Priestman,336927,RM,titulaire,espn
+2026-12-05T14:26:55+00:00,401878316,sco.1,SC0,2026-12-05T15:00:00+00:00,Motherwell,Kilmarnock,Motherwell,4-2-3-1,Seb Palmer-Houlden,352909,F,titulaire,espn
+2026-12-05T14:26:55+00:00,401878316,sco.1,SC0,2026-12-05T15:00:00+00:00,Motherwell,Kilmarnock,Motherwell,4-2-3-1,Tawanda Maswanhise,307108,AM-L,titulaire,espn
+2026-12-05T14:26:55+00:00,401878316,sco.1,SC0,2026-12-05T15:00:00+00:00,Motherwell,Kilmarnock,Motherwell,4-2-3-1,Jardell Kanga,380027,AM-R,titulaire,espn
+2026-12-05T14:26:55+00:00,401878316,sco.1,SC0,2026-12-05T15:00:00+00:00,Motherwell,Kilmarnock,Motherwell,4-2-3-1,Jordan McGhee,186166,D,remplacant,espn
+2026-12-05T14:26:55+00:00,401878316,sco.1,SC0,2026-12-05T15:00:00+00:00,Motherwell,Kilmarnock,Motherwell,4-2-3-1,Eythor Bjørgolfsson,362500,F,remplacant,espn
+2026-12-05T14:26:55+00:00,401878316,sco.1,SC0,2026-12-05T15:00:00+00:00,Motherwell,Kilmarnock,Motherwell,4-2-3-1,Willy Gabriel Vogt Veigantes,3103163,F,remplacant,espn
+2026-12-05T14:26:55+00:00,401878316,sco.1,SC0,2026-12-05T15:00:00+00:00,Motherwell,Kilmarnock,Motherwell,4-2-3-1,Mikey Booth,366702,M,remplacant,espn
+2026-12-05T14:26:55+00:00,401878316,sco.1,SC0,2026-12-05T15:00:00+00:00,Motherwell,Kilmarnock,Motherwell,4-2-3-1,Martin Moormann,330297,D,remplacant,espn
+2026-12-05T14:26:55+00:00,401878316,sco.1,SC0,2026-12-05T15:00:00+00:00,Motherwell,Kilmarnock,Motherwell,4-2-3-1,Matty Connolly,291429,G,remplacant,espn
+2026-12-05T14:26:55+00:00,401878316,sco.1,SC0,2026-12-05T15:00:00+00:00,Motherwell,Kilmarnock,Motherwell,4-2-3-1,Dylan Levitt,288838,M,remplacant,espn
+2026-12-05T14:26:55+00:00,401878316,sco.1,SC0,2026-12-05T15:00:00+00:00,Motherwell,Kilmarnock,Motherwell,4-2-3-1,Regan Charles-Cook,223826,F,remplacant,espn
+2026-12-05T14:26:55+00:00,401878316,sco.1,SC0,2026-12-05T15:00:00+00:00,Motherwell,Kilmarnock,Motherwell,4-2-3-1,Alexander Lowry,291487,M,remplacant,espn
+2026-12-05T14:26:55+00:00,401878316,sco.1,SC0,2026-12-05T15:00:00+00:00,Motherwell,Kilmarnock,Kilmarnock,4-4-2,Nico Mantl,261222,G,titulaire,espn
+2026-12-05T14:26:55+00:00,401878316,sco.1,SC0,2026-12-05T15:00:00+00:00,Motherwell,Kilmarnock,Kilmarnock,4-4-2,George Stanger,267784,CD-L,titulaire,espn
+2026-12-05T14:26:55+00:00,401878316,sco.1,SC0,2026-12-05T15:00:00+00:00,Motherwell,Kilmarnock,Kilmarnock,4-4-2,Cathal McCarthy,406350,CD-R,titulaire,espn
+2026-12-05T14:26:55+00:00,401878316,sco.1,SC0,2026-12-05T15:00:00+00:00,Motherwell,Kilmarnock,Kilmarnock,4-4-2,Robbie Deas,261438,LB,titulaire,espn
+2026-12-05T14:26:55+00:00,401878316,sco.1,SC0,2026-12-05T15:00:00+00:00,Motherwell,Kilmarnock,Kilmarnock,4-4-2,Jamie Brandon,239256,RB,titulaire,espn
+2026-12-05T14:26:55+00:00,401878316,sco.1,SC0,2026-12-05T15:00:00+00:00,Motherwell,Kilmarnock,Kilmarnock,4-4-2,Aaron Tshibola,175104,CM-L,titulaire,espn
+2026-12-05T14:26:55+00:00,401878316,sco.1,SC0,2026-12-05T15:00:00+00:00,Motherwell,Kilmarnock,Kilmarnock,4-4-2,Ieuan Owen,390043,CM-R,titulaire,espn
+2026-12-05T14:26:55+00:00,401878316,sco.1,SC0,2026-12-05T15:00:00+00:00,Motherwell,Kilmarnock,Kilmarnock,4-4-2,Tom Lowery,246775,LM,titulaire,espn
+2026-12-05T14:26:55+00:00,401878316,sco.1,SC0,2026-12-05T15:00:00+00:00,Motherwell,Kilmarnock,Kilmarnock,4-4-2,Greg Kiltie,198162,RM,titulaire,espn
+2026-12-05T14:26:55+00:00,401878316,sco.1,SC0,2026-12-05T15:00:00+00:00,Motherwell,Kilmarnock,Kilmarnock,4-4-2,Joe Hugill,308225,CF-L,titulaire,espn
+2026-12-05T14:26:55+00:00,401878316,sco.1,SC0,2026-12-05T15:00:00+00:00,Motherwell,Kilmarnock,Kilmarnock,4-4-2,Tyreece John-Jules,280553,CF-R,titulaire,espn
+2026-12-05T14:26:55+00:00,401878316,sco.1,SC0,2026-12-05T15:00:00+00:00,Motherwell,Kilmarnock,Kilmarnock,4-4-2,Djenario Daniels,297290,F,remplacant,espn
+2026-12-05T14:26:55+00:00,401878316,sco.1,SC0,2026-12-05T15:00:00+00:00,Motherwell,Kilmarnock,Kilmarnock,4-4-2,Michael Schjonning-Larsen,326607,D,remplacant,espn
+2026-12-05T14:26:55+00:00,401878316,sco.1,SC0,2026-12-05T15:00:00+00:00,Motherwell,Kilmarnock,Kilmarnock,4-4-2,Mj Kamara,390977,D,remplacant,espn
+2026-12-05T14:26:55+00:00,401878316,sco.1,SC0,2026-12-05T15:00:00+00:00,Motherwell,Kilmarnock,Kilmarnock,4-4-2,Nicky Clescenco,319855,F,remplacant,espn
+2026-12-05T14:26:55+00:00,401878316,sco.1,SC0,2026-12-05T15:00:00+00:00,Motherwell,Kilmarnock,Kilmarnock,4-4-2,Calum Ferie,240492,G,remplacant,espn
+2026-12-05T14:26:55+00:00,401878316,sco.1,SC0,2026-12-05T15:00:00+00:00,Motherwell,Kilmarnock,Kilmarnock,4-4-2,Rory McKenzie,156232,M,remplacant,espn
+2026-12-05T14:26:55+00:00,401878316,sco.1,SC0,2026-12-05T15:00:00+00:00,Motherwell,Kilmarnock,Kilmarnock,4-4-2,Cole Coughlin,411249,M,remplacant,espn
+2026-12-05T14:26:55+00:00,401878316,sco.1,SC0,2026-12-05T15:00:00+00:00,Motherwell,Kilmarnock,Kilmarnock,4-4-2,Mitchell Spence,409115,D,remplacant,espn
+2026-12-05T14:26:55+00:00,401878316,sco.1,SC0,2026-12-05T15:00:00+00:00,Motherwell,Kilmarnock,Kilmarnock,4-4-2,Erik Ring,307503,M,remplacant,espn
+2026-12-05T14:26:55+00:00,401884712,ger.1,D1,2026-12-05T14:30:00+00:00,1. FC Union Berlin,Hamburg SV,1. FC Union Berlin,3-4-2-1,Frederik Ronnow,165424,G,titulaire,espn
+2026-12-05T14:26:55+00:00,401884712,ger.1,D1,2026-12-05T14:30:00+00:00,1. FC Union Berlin,Hamburg SV,1. FC Union Berlin,3-4-2-1,Leopold Querfeld,330455,CD,titulaire,espn
+2026-12-05T14:26:55+00:00,401884712,ger.1,D1,2026-12-05T14:30:00+00:00,1. FC Union Berlin,Hamburg SV,1. FC Union Berlin,3-4-2-1,Tom Rothe,324269,CD-L,titulaire,espn
+2026-12-05T14:26:55+00:00,401884712,ger.1,D1,2026-12-05T14:30:00+00:00,1. FC Union Berlin,Hamburg SV,1. FC Union Berlin,3-4-2-1,Zeno Van Den Bosch,314184,CD-R,titulaire,espn
+2026-12-05T14:26:55+00:00,401884712,ger.1,D1,2026-12-05T14:30:00+00:00,1. FC Union Berlin,Hamburg SV,1. FC Union Berlin,3-4-2-1,András Schäfer,284702,CM-L,titulaire,espn
+2026-12-05T14:26:55+00:00,401884712,ger.1,D1,2026-12-05T14:30:00+00:00,1. FC Union Berlin,Hamburg SV,1. FC Union Berlin,3-4-2-1,Michel Aebischer,245623,CM-R,titulaire,espn
+2026-12-05T14:26:55+00:00,401884712,ger.1,D1,2026-12-05T14:30:00+00:00,1. FC Union Berlin,Hamburg SV,1. FC Union Berlin,3-4-2-1,Derrick Köhn,263202,LM,titulaire,espn
+2026-12-05T14:26:55+00:00,401884712,ger.1,D1,2026-12-05T14:30:00+00:00,1. FC Union Berlin,Hamburg SV,1. FC Union Berlin,3-4-2-1,Janik Haberer,170604,RM,titulaire,espn
+2026-12-05T14:26:55+00:00,401884712,ger.1,D1,2026-12-05T14:30:00+00:00,1. FC Union Berlin,Hamburg SV,1. FC Union Berlin,3-4-2-1,Emmanuel Latte Lath,242439,F,titulaire,espn
+2026-12-05T14:26:55+00:00,401884712,ger.1,D1,2026-12-05T14:30:00+00:00,1. FC Union Berlin,Hamburg SV,1. FC Union Berlin,3-4-2-1,Andrej Ilić,341441,CF-L,titulaire,espn
+2026-12-05T14:26:55+00:00,401884712,ger.1,D1,2026-12-05T14:30:00+00:00,1. FC Union Berlin,Hamburg SV,1. FC Union Berlin,3-4-2-1,Jeong Woo-Yeong,276323,CF-R,titulaire,espn
+2026-12-05T14:26:55+00:00,401884712,ger.1,D1,2026-12-05T14:30:00+00:00,1. FC Union Berlin,Hamburg SV,1. FC Union Berlin,3-4-2-1,Marvin Friedrich,202642,D,remplacant,espn
+2026-12-05T14:26:55+00:00,401884712,ger.1,D1,2026-12-05T14:30:00+00:00,1. FC Union Berlin,Hamburg SV,1. FC Union Berlin,3-4-2-1,Kastriot Imeri,289527,M,remplacant,espn
+2026-12-05T14:26:55+00:00,401884712,ger.1,D1,2026-12-05T14:30:00+00:00,1. FC Union Berlin,Hamburg SV,1. FC Union Berlin,3-4-2-1,Matheo Raab,238706,G,remplacant,espn
+2026-12-05T14:26:55+00:00,401884712,ger.1,D1,2026-12-05T14:30:00+00:00,1. FC Union Berlin,Hamburg SV,1. FC Union Berlin,3-4-2-1,Tim Skarke,220796,M,remplacant,espn
+2026-12-05T14:26:55+00:00,401884712,ger.1,D1,2026-12-05T14:30:00+00:00,1. FC Union Berlin,Hamburg SV,1. FC Union Berlin,3-4-2-1,Christopher Trimmel,146485,D,remplacant,espn
+2026-12-05T14:26:55+00:00,401884712,ger.1,D1,2026-12-05T14:30:00+00:00,1. FC Union Berlin,Hamburg SV,1. FC Union Berlin,3-4-2-1,Marin Ljubicic,322098,F,remplacant,espn
+2026-12-05T14:26:55+00:00,401884712,ger.1,D1,2026-12-05T14:30:00+00:00,1. FC Union Berlin,Hamburg SV,1. FC Union Berlin,3-4-2-1,Aljoscha Kemlein,349922,M,remplacant,espn
+2026-12-05T14:26:55+00:00,401884712,ger.1,D1,2026-12-05T14:30:00+00:00,1. FC Union Berlin,Hamburg SV,1. FC Union Berlin,3-4-2-1,Oliver Burke,212478,F,remplacant,espn
+2026-12-05T14:26:55+00:00,401884712,ger.1,D1,2026-12-05T14:30:00+00:00,1. FC Union Berlin,Hamburg SV,1. FC Union Berlin,3-4-2-1,Livan Burcu,366823,F,remplacant,espn
+2026-12-05T14:26:55+00:00,401884712,ger.1,D1,2026-12-05T14:30:00+00:00,1. FC Union Berlin,Hamburg SV,Hamburg SV,3-1-4-2,Daniel Heuer Fernandes,180162,G,titulaire,espn
+2026-12-05T14:26:55+00:00,401884712,ger.1,D1,2026-12-05T14:30:00+00:00,1. FC Union Berlin,Hamburg SV,Hamburg SV,3-1-4-2,Warmed Omari,309840,D,titulaire,espn
+2026-12-05T14:26:55+00:00,401884712,ger.1,D1,2026-12-05T14:30:00+00:00,1. FC Union Berlin,Hamburg SV,Hamburg SV,3-1-4-2,Sebastiaan Bornauw,271130,D,titulaire,espn
+2026-12-05T14:26:55+00:00,401884712,ger.1,D1,2026-12-05T14:30:00+00:00,1. FC Union Berlin,Hamburg SV,Hamburg SV,3-1-4-2,Mario Vuskovic,307725,D,titulaire,espn
+2026-12-05T14:26:55+00:00,401884712,ger.1,D1,2026-12-05T14:30:00+00:00,1. FC Union Berlin,Hamburg SV,Hamburg SV,3-1-4-2,Martin Adeline,332878,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401884712,ger.1,D1,2026-12-05T14:30:00+00:00,1. FC Union Berlin,Hamburg SV,Hamburg SV,3-1-4-2,Fabio Vieira,88865,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401884712,ger.1,D1,2026-12-05T14:30:00+00:00,1. FC Union Berlin,Hamburg SV,Hamburg SV,3-1-4-2,Albert Grønbaek,297750,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401884712,ger.1,D1,2026-12-05T14:30:00+00:00,1. FC Union Berlin,Hamburg SV,Hamburg SV,3-1-4-2,David Møller Wolfe,313361,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401884712,ger.1,D1,2026-12-05T14:30:00+00:00,1. FC Union Berlin,Hamburg SV,Hamburg SV,3-1-4-2,Zakaria El Ouahdi,325024,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401884712,ger.1,D1,2026-12-05T14:30:00+00:00,1. FC Union Berlin,Hamburg SV,Hamburg SV,3-1-4-2,Alexander Røssing-Lelesiit,384471,F,titulaire,espn
+2026-12-05T14:26:55+00:00,401884712,ger.1,D1,2026-12-05T14:30:00+00:00,1. FC Union Berlin,Hamburg SV,Hamburg SV,3-1-4-2,Patson Daka,232662,F,titulaire,espn
+2026-12-05T14:26:55+00:00,401884712,ger.1,D1,2026-12-05T14:30:00+00:00,1. FC Union Berlin,Hamburg SV,Hamburg SV,3-1-4-2,Jordan Torunarigha,251061,D,remplacant,espn
+2026-12-05T14:26:55+00:00,401884712,ger.1,D1,2026-12-05T14:30:00+00:00,1. FC Union Berlin,Hamburg SV,Hamburg SV,3-1-4-2,Nicolás Capaldo,284835,M,remplacant,espn
+2026-12-05T14:26:55+00:00,401884712,ger.1,D1,2026-12-05T14:30:00+00:00,1. FC Union Berlin,Hamburg SV,Hamburg SV,3-1-4-2,Jason-Dean Bissi Mouelle,3115345,D,remplacant,espn
+2026-12-05T14:26:55+00:00,401884712,ger.1,D1,2026-12-05T14:30:00+00:00,1. FC Union Berlin,Hamburg SV,Hamburg SV,3-1-4-2,Otto Stange,376056,F,remplacant,espn
+2026-12-05T14:26:55+00:00,401884712,ger.1,D1,2026-12-05T14:30:00+00:00,1. FC Union Berlin,Hamburg SV,Hamburg SV,3-1-4-2,Sander Tangvik,304258,G,remplacant,espn
+2026-12-05T14:26:55+00:00,401884712,ger.1,D1,2026-12-05T14:30:00+00:00,1. FC Union Berlin,Hamburg SV,Hamburg SV,3-1-4-2,Shafiq Nandja,415376,D,remplacant,espn
+2026-12-05T14:26:55+00:00,401884712,ger.1,D1,2026-12-05T14:30:00+00:00,1. FC Union Berlin,Hamburg SV,Hamburg SV,3-1-4-2,Louis Lemke,410645,D,remplacant,espn
+2026-12-05T14:26:55+00:00,401884712,ger.1,D1,2026-12-05T14:30:00+00:00,1. FC Union Berlin,Hamburg SV,Hamburg SV,3-1-4-2,Bakery Jatta,238542,M,remplacant,espn
+2026-12-05T14:26:55+00:00,401884712,ger.1,D1,2026-12-05T14:30:00+00:00,1. FC Union Berlin,Hamburg SV,Hamburg SV,3-1-4-2,Terem Moffi,289769,F,remplacant,espn
+2026-12-05T14:26:55+00:00,401884716,ger.1,D1,2026-12-05T14:30:00+00:00,Bayer Leverkusen,Borussia Mönchengladbach,Bayer Leverkusen,4-2-3-1,Mark Flekken,177821,G,titulaire,espn
+2026-12-05T14:26:55+00:00,401884716,ger.1,D1,2026-12-05T14:30:00+00:00,Bayer Leverkusen,Borussia Mönchengladbach,Bayer Leverkusen,4-2-3-1,Miguel Gutiérrez,290044,D,titulaire,espn
+2026-12-05T14:26:55+00:00,401884716,ger.1,D1,2026-12-05T14:30:00+00:00,Bayer Leverkusen,Borussia Mönchengladbach,Bayer Leverkusen,4-2-3-1,Jonas Hofmann,174617,M,remplacant,espn
+2026-12-05T14:26:55+00:00,401884716,ger.1,D1,2026-12-05T14:30:00+00:00,Bayer Leverkusen,Borussia Mönchengladbach,Bayer Leverkusen,4-2-3-1,Eliesse Ben Seghir,346947,F,remplacant,espn
+2026-12-05T14:26:55+00:00,401884716,ger.1,D1,2026-12-05T14:30:00+00:00,Bayer Leverkusen,Borussia Mönchengladbach,Bayer Leverkusen,4-2-3-1,Malik Tillman,301416,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401884716,ger.1,D1,2026-12-05T14:30:00+00:00,Bayer Leverkusen,Borussia Mönchengladbach,Bayer Leverkusen,4-2-3-1,Ezequiel Fernández,364080,M,remplacant,espn
+2026-12-05T14:26:55+00:00,401884716,ger.1,D1,2026-12-05T14:30:00+00:00,Bayer Leverkusen,Borussia Mönchengladbach,Bayer Leverkusen,4-2-3-1,Ibrahim Maza,361212,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401884716,ger.1,D1,2026-12-05T14:30:00+00:00,Bayer Leverkusen,Borussia Mönchengladbach,Bayer Leverkusen,4-2-3-1,Guela Doué,346636,D,remplacant,espn
+2026-12-05T14:26:55+00:00,401884716,ger.1,D1,2026-12-05T14:30:00+00:00,Bayer Leverkusen,Borussia Mönchengladbach,Bayer Leverkusen,4-2-3-1,Jarell Quansah,298524,D,titulaire,espn
+2026-12-05T14:26:55+00:00,401884716,ger.1,D1,2026-12-05T14:30:00+00:00,Bayer Leverkusen,Borussia Mönchengladbach,Bayer Leverkusen,4-2-3-1,Edmond Tapsoba,257287,D,titulaire,espn
+2026-12-05T14:26:55+00:00,401884716,ger.1,D1,2026-12-05T14:30:00+00:00,Bayer Leverkusen,Borussia Mönchengladbach,Bayer Leverkusen,4-2-3-1,Patrik Schick,212330,F,remplacant,espn
+2026-12-05T14:26:55+00:00,401884716,ger.1,D1,2026-12-05T14:30:00+00:00,Bayer Leverkusen,Borussia Mönchengladbach,Bayer Leverkusen,4-2-3-1,Aleix García,219294,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401884716,ger.1,D1,2026-12-05T14:30:00+00:00,Bayer Leverkusen,Borussia Mönchengladbach,Bayer Leverkusen,4-2-3-1,Janis Blaswich,161825,G,remplacant,espn
+2026-12-05T14:26:55+00:00,401884716,ger.1,D1,2026-12-05T14:30:00+00:00,Bayer Leverkusen,Borussia Mönchengladbach,Bayer Leverkusen,4-2-3-1,Christian Kofane,398709,F,titulaire,espn
+2026-12-05T14:26:55+00:00,401884716,ger.1,D1,2026-12-05T14:30:00+00:00,Bayer Leverkusen,Borussia Mönchengladbach,Bayer Leverkusen,4-2-3-1,Afonso Moreira,361258,F,titulaire,espn
+2026-12-05T14:26:55+00:00,401884716,ger.1,D1,2026-12-05T14:30:00+00:00,Bayer Leverkusen,Borussia Mönchengladbach,Bayer Leverkusen,4-2-3-1,Tim Oermann,346376,D,remplacant,espn
+2026-12-05T14:26:55+00:00,401884716,ger.1,D1,2026-12-05T14:30:00+00:00,Bayer Leverkusen,Borussia Mönchengladbach,Bayer Leverkusen,4-2-3-1,Loïc Badé,300410,D,titulaire,espn
+2026-12-05T14:26:55+00:00,401884716,ger.1,D1,2026-12-05T14:30:00+00:00,Bayer Leverkusen,Borussia Mönchengladbach,Bayer Leverkusen,4-2-3-1,Moussa Diaby,270670,F,titulaire,espn
+2026-12-05T14:26:55+00:00,401884716,ger.1,D1,2026-12-05T14:30:00+00:00,Bayer Leverkusen,Borussia Mönchengladbach,Bayer Leverkusen,4-2-3-1,Lucas Vázquez,174967,D,remplacant,espn
+2026-12-05T14:26:55+00:00,401884716,ger.1,D1,2026-12-05T14:30:00+00:00,Bayer Leverkusen,Borussia Mönchengladbach,Bayer Leverkusen,4-2-3-1,Nathan Tella,263134,F,remplacant,espn
+2026-12-05T14:26:55+00:00,401884716,ger.1,D1,2026-12-05T14:30:00+00:00,Bayer Leverkusen,Borussia Mönchengladbach,Borussia Mönchengladbach,3-4-2-1,Daniel Batz,149297,G,titulaire,espn
+2026-12-05T14:26:55+00:00,401884716,ger.1,D1,2026-12-05T14:30:00+00:00,Bayer Leverkusen,Borussia Mönchengladbach,Borussia Mönchengladbach,3-4-2-1,Philipp Sander,275805,D,titulaire,espn
+2026-12-05T14:26:55+00:00,401884716,ger.1,D1,2026-12-05T14:30:00+00:00,Bayer Leverkusen,Borussia Mönchengladbach,Borussia Mönchengladbach,3-4-2-1,Kevin Diks,206863,D,titulaire,espn
+2026-12-05T14:26:55+00:00,401884716,ger.1,D1,2026-12-05T14:30:00+00:00,Bayer Leverkusen,Borussia Mönchengladbach,Borussia Mönchengladbach,3-4-2-1,Fabio Chiarodia,323061,D,titulaire,espn
+2026-12-05T14:26:55+00:00,401884716,ger.1,D1,2026-12-05T14:30:00+00:00,Bayer Leverkusen,Borussia Mönchengladbach,Borussia Mönchengladbach,3-4-2-1,Jens Castrop,304793,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401884716,ger.1,D1,2026-12-05T14:30:00+00:00,Bayer Leverkusen,Borussia Mönchengladbach,Borussia Mönchengladbach,3-4-2-1,Florian Neuhaus,238527,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401884716,ger.1,D1,2026-12-05T14:30:00+00:00,Bayer Leverkusen,Borussia Mönchengladbach,Borussia Mönchengladbach,3-4-2-1,Franck Honorat,196029,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401884716,ger.1,D1,2026-12-05T14:30:00+00:00,Bayer Leverkusen,Borussia Mönchengladbach,Borussia Mönchengladbach,3-4-2-1,Wael Mohya,408539,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401884716,ger.1,D1,2026-12-05T14:30:00+00:00,Bayer Leverkusen,Borussia Mönchengladbach,Borussia Mönchengladbach,3-4-2-1,Joe Scally,272135,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401884716,ger.1,D1,2026-12-05T14:30:00+00:00,Bayer Leverkusen,Borussia Mönchengladbach,Borussia Mönchengladbach,3-4-2-1,Zento Uno,341707,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401884716,ger.1,D1,2026-12-05T14:30:00+00:00,Bayer Leverkusen,Borussia Mönchengladbach,Borussia Mönchengladbach,3-4-2-1,Shuto Machino,271352,F,titulaire,espn
+2026-12-05T14:26:55+00:00,401884716,ger.1,D1,2026-12-05T14:30:00+00:00,Bayer Leverkusen,Borussia Mönchengladbach,Borussia Mönchengladbach,3-4-2-1,Mathieu Nguefack,403898,M,remplacant,espn
+2026-12-05T14:26:55+00:00,401884716,ger.1,D1,2026-12-05T14:30:00+00:00,Bayer Leverkusen,Borussia Mönchengladbach,Borussia Mönchengladbach,3-4-2-1,Kevin Stöger,175006,M,remplacant,espn
+2026-12-05T14:26:55+00:00,401884716,ger.1,D1,2026-12-05T14:30:00+00:00,Bayer Leverkusen,Borussia Mönchengladbach,Borussia Mönchengladbach,3-4-2-1,Moritz Nicolas,238536,G,remplacant,espn
+2026-12-05T14:26:55+00:00,401884716,ger.1,D1,2026-12-05T14:30:00+00:00,Bayer Leverkusen,Borussia Mönchengladbach,Borussia Mönchengladbach,3-4-2-1,Isac Lidberg,221690,F,remplacant,espn
+2026-12-05T14:26:55+00:00,401884716,ger.1,D1,2026-12-05T14:30:00+00:00,Bayer Leverkusen,Borussia Mönchengladbach,Borussia Mönchengladbach,3-4-2-1,David Herold,345873,D,remplacant,espn
+2026-12-05T14:26:55+00:00,401884716,ger.1,D1,2026-12-05T14:30:00+00:00,Bayer Leverkusen,Borussia Mönchengladbach,Borussia Mönchengladbach,3-4-2-1,Nicolas Kühn,260262,F,remplacant,espn
+2026-12-05T14:26:55+00:00,401884716,ger.1,D1,2026-12-05T14:30:00+00:00,Bayer Leverkusen,Borussia Mönchengladbach,Borussia Mönchengladbach,3-4-2-1,Hugo Bolin,330239,M,remplacant,espn
+2026-12-05T14:26:55+00:00,401884716,ger.1,D1,2026-12-05T14:30:00+00:00,Bayer Leverkusen,Borussia Mönchengladbach,Borussia Mönchengladbach,3-4-2-1,Kou Itakura,238033,D,remplacant,espn
+2026-12-05T14:26:55+00:00,401884716,ger.1,D1,2026-12-05T14:30:00+00:00,Bayer Leverkusen,Borussia Mönchengladbach,Borussia Mönchengladbach,3-4-2-1,Tim Kleindienst,185906,F,remplacant,espn
+2026-12-05T14:26:55+00:00,401884713,ger.1,D1,2026-12-05T14:30:00+00:00,FC Augsburg,FC Cologne,FC Augsburg,3-4-2-1,Finn Dahmen,228507,G,titulaire,espn
+2026-12-05T14:26:55+00:00,401884713,ger.1,D1,2026-12-05T14:30:00+00:00,FC Augsburg,FC Cologne,FC Augsburg,3-4-2-1,Yannik Keitel,266657,CD,titulaire,espn
+2026-12-05T14:26:55+00:00,401884713,ger.1,D1,2026-12-05T14:30:00+00:00,FC Augsburg,FC Cologne,FC Augsburg,3-4-2-1,Calvin Brackelmann,345106,CD-L,titulaire,espn
+2026-12-05T14:26:55+00:00,401884713,ger.1,D1,2026-12-05T14:30:00+00:00,FC Augsburg,FC Cologne,FC Augsburg,3-4-2-1,Juma Bah,370703,CD-R,titulaire,espn
+2026-12-05T14:26:55+00:00,401884713,ger.1,D1,2026-12-05T14:30:00+00:00,FC Augsburg,FC Cologne,FC Augsburg,3-4-2-1,Fabian Rieder,308908,CM-L,titulaire,espn
+2026-12-05T14:26:55+00:00,401884713,ger.1,D1,2026-12-05T14:30:00+00:00,FC Augsburg,FC Cologne,FC Augsburg,3-4-2-1,Robin Fellhauer,306928,CM-R,titulaire,espn
+2026-12-05T14:26:55+00:00,401884713,ger.1,D1,2026-12-05T14:30:00+00:00,FC Augsburg,FC Cologne,FC Augsburg,3-4-2-1,Hennes Behrens,399214,LM,titulaire,espn
+2026-12-05T14:26:55+00:00,401884713,ger.1,D1,2026-12-05T14:30:00+00:00,FC Augsburg,FC Cologne,FC Augsburg,3-4-2-1,Marius Wolf,207623,RM,titulaire,espn
+2026-12-05T14:26:55+00:00,401884713,ger.1,D1,2026-12-05T14:30:00+00:00,FC Augsburg,FC Cologne,FC Augsburg,3-4-2-1,Rodrigo Ribeiro,332689,F,titulaire,espn
+2026-12-05T14:26:55+00:00,401884713,ger.1,D1,2026-12-05T14:30:00+00:00,FC Augsburg,FC Cologne,FC Augsburg,3-4-2-1,Alexis Claude-Maurice,228503,CF-L,titulaire,espn
+2026-12-05T14:26:55+00:00,401884713,ger.1,D1,2026-12-05T14:30:00+00:00,FC Augsburg,FC Cologne,FC Augsburg,3-4-2-1,Anton Kade,333837,CF-R,titulaire,espn
+2026-12-05T14:26:55+00:00,401884713,ger.1,D1,2026-12-05T14:30:00+00:00,FC Augsburg,FC Cologne,FC Augsburg,3-4-2-1,Seol Young-Woo,302793,D,remplacant,espn
+2026-12-05T14:26:55+00:00,401884713,ger.1,D1,2026-12-05T14:30:00+00:00,FC Augsburg,FC Cologne,FC Augsburg,3-4-2-1,Tim Schnitzer,416416,M,remplacant,espn
+2026-12-05T14:26:55+00:00,401884713,ger.1,D1,2026-12-05T14:30:00+00:00,FC Augsburg,FC Cologne,FC Augsburg,3-4-2-1,Nediljko Labrovic,322693,G,remplacant,espn
+2026-12-05T14:26:55+00:00,401884713,ger.1,D1,2026-12-05T14:30:00+00:00,FC Augsburg,FC Cologne,FC Augsburg,3-4-2-1,Han-Noah Massengo,282885,M,remplacant,espn
+2026-12-05T14:26:55+00:00,401884713,ger.1,D1,2026-12-05T14:30:00+00:00,FC Augsburg,FC Cologne,FC Augsburg,3-4-2-1,Mert Kömür,359207,M,remplacant,espn
+2026-12-05T14:26:55+00:00,401884713,ger.1,D1,2026-12-05T14:30:00+00:00,FC Augsburg,FC Cologne,FC Augsburg,3-4-2-1,Loris Husic,413727,M,remplacant,espn
+2026-12-05T14:26:55+00:00,401884713,ger.1,D1,2026-12-05T14:30:00+00:00,FC Augsburg,FC Cologne,FC Augsburg,3-4-2-1,Michael Gregoritsch,146804,F,remplacant,espn
+2026-12-05T14:26:55+00:00,401884713,ger.1,D1,2026-12-05T14:30:00+00:00,FC Augsburg,FC Cologne,FC Augsburg,3-4-2-1,Arijon Ibrahimovic,333400,M,remplacant,espn
+2026-12-05T14:26:55+00:00,401884713,ger.1,D1,2026-12-05T14:30:00+00:00,FC Augsburg,FC Cologne,FC Augsburg,3-4-2-1,Uchenna Ogundu,406851,F,remplacant,espn
+2026-12-05T14:26:55+00:00,401884713,ger.1,D1,2026-12-05T14:30:00+00:00,FC Augsburg,FC Cologne,FC Cologne,4-4-2,Marvin Schwäbe,205751,G,titulaire,espn
+2026-12-05T14:26:55+00:00,401884713,ger.1,D1,2026-12-05T14:30:00+00:00,FC Augsburg,FC Cologne,FC Cologne,4-4-2,Jahmai Simpson-Pusey,357337,D,titulaire,espn
+2026-12-05T14:26:55+00:00,401884713,ger.1,D1,2026-12-05T14:30:00+00:00,FC Augsburg,FC Cologne,FC Cologne,4-4-2,Borna Sosa,228319,D,titulaire,espn
+2026-12-05T14:26:55+00:00,401884713,ger.1,D1,2026-12-05T14:30:00+00:00,FC Augsburg,FC Cologne,FC Cologne,4-4-2,Sebastian Sebulonsen,302981,D,titulaire,espn
+2026-12-05T14:26:55+00:00,401884713,ger.1,D1,2026-12-05T14:30:00+00:00,FC Augsburg,FC Cologne,FC Cologne,4-4-2,Luka Lochoshvili,222477,D,titulaire,espn
+2026-12-05T14:26:55+00:00,401884713,ger.1,D1,2026-12-05T14:30:00+00:00,FC Augsburg,FC Cologne,FC Cologne,4-4-2,Mikey Moore,365332,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401884713,ger.1,D1,2026-12-05T14:30:00+00:00,FC Augsburg,FC Cologne,FC Cologne,4-4-2,Jan Thielmann,300444,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401884713,ger.1,D1,2026-12-05T14:30:00+00:00,FC Augsburg,FC Cologne,FC Cologne,4-4-2,Paul Okon-Engstler,403528,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401884713,ger.1,D1,2026-12-05T14:30:00+00:00,FC Augsburg,FC Cologne,FC Cologne,4-4-2,Ísak Jóhannesson,286815,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401884713,ger.1,D1,2026-12-05T14:30:00+00:00,FC Augsburg,FC Cologne,FC Cologne,4-4-2,Said El Mala,380795,F,titulaire,espn
+2026-12-05T14:26:55+00:00,401884713,ger.1,D1,2026-12-05T14:30:00+00:00,FC Augsburg,FC Cologne,FC Cologne,4-4-2,Marius Bulter,275797,F,titulaire,espn
+2026-12-05T14:26:55+00:00,401884713,ger.1,D1,2026-12-05T14:30:00+00:00,FC Augsburg,FC Cologne,FC Cologne,4-4-2,Luis Magnus Stapelmann,3099648,D,remplacant,espn
+2026-12-05T14:26:55+00:00,401884713,ger.1,D1,2026-12-05T14:30:00+00:00,FC Augsburg,FC Cologne,FC Cologne,4-4-2,Malek El Mala,384155,F,remplacant,espn
+2026-12-05T14:26:55+00:00,401884713,ger.1,D1,2026-12-05T14:30:00+00:00,FC Augsburg,FC Cologne,FC Cologne,4-4-2,Gideon Mensah,264484,D,remplacant,espn
+2026-12-05T14:26:55+00:00,401884713,ger.1,D1,2026-12-05T14:30:00+00:00,FC Augsburg,FC Cologne,FC Cologne,4-4-2,Reigan Heskey,378369,F,remplacant,espn
+2026-12-05T14:26:55+00:00,401884713,ger.1,D1,2026-12-05T14:30:00+00:00,FC Augsburg,FC Cologne,FC Cologne,4-4-2,Linton Maina,231173,M,remplacant,espn
+2026-12-05T14:26:55+00:00,401884713,ger.1,D1,2026-12-05T14:30:00+00:00,FC Augsburg,FC Cologne,FC Cologne,4-4-2,Ragnar Ache,255355,F,remplacant,espn
+2026-12-05T14:26:55+00:00,401884713,ger.1,D1,2026-12-05T14:30:00+00:00,FC Augsburg,FC Cologne,FC Cologne,4-4-2,Luca Waldschmidt,191352,F,remplacant,espn
+2026-12-05T14:26:55+00:00,401884713,ger.1,D1,2026-12-05T14:30:00+00:00,FC Augsburg,FC Cologne,FC Cologne,4-4-2,Tom Krauss,283683,M,remplacant,espn
+2026-12-05T14:26:55+00:00,401884713,ger.1,D1,2026-12-05T14:30:00+00:00,FC Augsburg,FC Cologne,FC Cologne,4-4-2,Ron-Robert Zieler,121007,G,remplacant,espn
+2026-12-05T14:26:55+00:00,401884717,ger.1,D1,2026-12-05T14:30:00+00:00,RB Leipzig,Mainz,RB Leipzig,4-2-3-1,Ørjan Nyland,193610,G,titulaire,espn
+2026-12-05T14:26:55+00:00,401884717,ger.1,D1,2026-12-05T14:30:00+00:00,RB Leipzig,Mainz,RB Leipzig,4-2-3-1,Willi Orbán,162162,D,titulaire,espn
+2026-12-05T14:26:55+00:00,401884717,ger.1,D1,2026-12-05T14:30:00+00:00,RB Leipzig,Mainz,RB Leipzig,4-2-3-1,Max Finkgrafe,368003,D,titulaire,espn
+2026-12-05T14:26:55+00:00,401884717,ger.1,D1,2026-12-05T14:30:00+00:00,RB Leipzig,Mainz,RB Leipzig,4-2-3-1,Maxime Estève,318316,D,titulaire,espn
+2026-12-05T14:26:55+00:00,401884717,ger.1,D1,2026-12-05T14:30:00+00:00,RB Leipzig,Mainz,RB Leipzig,4-2-3-1,Benjamin Henrichs,220711,D,titulaire,espn
+2026-12-05T14:26:55+00:00,401884717,ger.1,D1,2026-12-05T14:30:00+00:00,RB Leipzig,Mainz,RB Leipzig,4-2-3-1,Nicolas Seiwald,305956,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401884717,ger.1,D1,2026-12-05T14:30:00+00:00,RB Leipzig,Mainz,RB Leipzig,4-2-3-1,Christopher Nkunku,222176,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401884717,ger.1,D1,2026-12-05T14:30:00+00:00,RB Leipzig,Mainz,RB Leipzig,4-2-3-1,Andrija Maksimovic,372232,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401884717,ger.1,D1,2026-12-05T14:30:00+00:00,RB Leipzig,Mainz,RB Leipzig,4-2-3-1,Tidiam Gomis,366911,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401884717,ger.1,D1,2026-12-05T14:30:00+00:00,RB Leipzig,Mainz,RB Leipzig,4-2-3-1,Rocco Reitz,307364,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401884717,ger.1,D1,2026-12-05T14:30:00+00:00,RB Leipzig,Mainz,RB Leipzig,4-2-3-1,Rômulo,324766,F,titulaire,espn
+2026-12-05T14:26:55+00:00,401884717,ger.1,D1,2026-12-05T14:30:00+00:00,RB Leipzig,Mainz,RB Leipzig,4-2-3-1,Brajan Gruda,357683,F,remplacant,espn
+2026-12-05T14:26:55+00:00,401884717,ger.1,D1,2026-12-05T14:30:00+00:00,RB Leipzig,Mainz,RB Leipzig,4-2-3-1,Ridle Baku,258963,D,remplacant,espn
+2026-12-05T14:26:55+00:00,401884717,ger.1,D1,2026-12-05T14:30:00+00:00,RB Leipzig,Mainz,RB Leipzig,4-2-3-1,Ezechiel Banzuzi,330233,M,remplacant,espn
+2026-12-05T14:26:55+00:00,401884717,ger.1,D1,2026-12-05T14:30:00+00:00,RB Leipzig,Mainz,RB Leipzig,4-2-3-1,Neil El Aynaoui,323807,M,remplacant,espn
+2026-12-05T14:26:55+00:00,401884717,ger.1,D1,2026-12-05T14:30:00+00:00,RB Leipzig,Mainz,RB Leipzig,4-2-3-1,David Raum,249548,D,remplacant,espn
+2026-12-05T14:26:55+00:00,401884717,ger.1,D1,2026-12-05T14:30:00+00:00,RB Leipzig,Mainz,RB Leipzig,4-2-3-1,Antonio Nusa,319368,M,remplacant,espn
+2026-12-05T14:26:55+00:00,401884717,ger.1,D1,2026-12-05T14:30:00+00:00,RB Leipzig,Mainz,RB Leipzig,4-2-3-1,Castello Lukeba,319100,D,remplacant,espn
+2026-12-05T14:26:55+00:00,401884717,ger.1,D1,2026-12-05T14:30:00+00:00,RB Leipzig,Mainz,RB Leipzig,4-2-3-1,Christoph Baumgartner,274897,M,remplacant,espn
+2026-12-05T14:26:55+00:00,401884717,ger.1,D1,2026-12-05T14:30:00+00:00,RB Leipzig,Mainz,RB Leipzig,4-2-3-1,Maarten Vandevoordt,277377,G,remplacant,espn
+2026-12-05T14:26:55+00:00,401884717,ger.1,D1,2026-12-05T14:30:00+00:00,RB Leipzig,Mainz,Mainz,3-4-2-1,Robin Zentner,206114,G,titulaire,espn
+2026-12-05T14:26:55+00:00,401884717,ger.1,D1,2026-12-05T14:30:00+00:00,RB Leipzig,Mainz,Mainz,3-4-2-1,Stefan Posch,238906,D,titulaire,espn
+2026-12-05T14:26:55+00:00,401884717,ger.1,D1,2026-12-05T14:30:00+00:00,RB Leipzig,Mainz,Mainz,3-4-2-1,Danny da Costa,154603,D,titulaire,espn
+2026-12-05T14:26:55+00:00,401884717,ger.1,D1,2026-12-05T14:30:00+00:00,RB Leipzig,Mainz,Mainz,3-4-2-1,Fabio Gruber,399746,D,titulaire,espn
+2026-12-05T14:26:55+00:00,401884717,ger.1,D1,2026-12-05T14:30:00+00:00,RB Leipzig,Mainz,Mainz,3-4-2-1,Nadiem Amiri,210818,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401884717,ger.1,D1,2026-12-05T14:30:00+00:00,RB Leipzig,Mainz,Mainz,3-4-2-1,Silvan Widmer,175905,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401884717,ger.1,D1,2026-12-05T14:30:00+00:00,RB Leipzig,Mainz,Mainz,3-4-2-1,Kaishu Sano,357030,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401884717,ger.1,D1,2026-12-05T14:30:00+00:00,RB Leipzig,Mainz,Mainz,3-4-2-1,Ransford-Yeboah Königsdörffer,300961,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401884717,ger.1,D1,2026-12-05T14:30:00+00:00,RB Leipzig,Mainz,Mainz,3-4-2-1,Eric Martel,290398,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401884717,ger.1,D1,2026-12-05T14:30:00+00:00,RB Leipzig,Mainz,Mainz,3-4-2-1,Anthony Caci,241297,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401884717,ger.1,D1,2026-12-05T14:30:00+00:00,RB Leipzig,Mainz,Mainz,3-4-2-1,Phillip Tietz,234376,F,titulaire,espn
+2026-12-05T14:26:55+00:00,401884717,ger.1,D1,2026-12-05T14:30:00+00:00,RB Leipzig,Mainz,Mainz,3-4-2-1,Rael-Tshimbela Nakuzola,3121808,D,remplacant,espn
+2026-12-05T14:26:55+00:00,401884717,ger.1,D1,2026-12-05T14:30:00+00:00,RB Leipzig,Mainz,Mainz,3-4-2-1,Lee Jae-Sung,134103,M,remplacant,espn
+2026-12-05T14:26:55+00:00,401884717,ger.1,D1,2026-12-05T14:30:00+00:00,RB Leipzig,Mainz,Mainz,3-4-2-1,Maximilian Kinzig,341950,G,remplacant,espn
+2026-12-05T14:26:55+00:00,401884717,ger.1,D1,2026-12-05T14:30:00+00:00,RB Leipzig,Mainz,Mainz,3-4-2-1,Sheraldo Becker,195027,F,remplacant,espn
+2026-12-05T14:26:55+00:00,401884717,ger.1,D1,2026-12-05T14:30:00+00:00,RB Leipzig,Mainz,Mainz,3-4-2-1,Benedict Hollerbach,307515,F,remplacant,espn
+2026-12-05T14:26:55+00:00,401884717,ger.1,D1,2026-12-05T14:30:00+00:00,RB Leipzig,Mainz,Mainz,3-4-2-1,Stefan Bell,144620,D,remplacant,espn
+2026-12-05T14:26:55+00:00,401884717,ger.1,D1,2026-12-05T14:30:00+00:00,RB Leipzig,Mainz,Mainz,3-4-2-1,Paul Nebel,307282,M,remplacant,espn
+2026-12-05T14:26:55+00:00,401884717,ger.1,D1,2026-12-05T14:30:00+00:00,RB Leipzig,Mainz,Mainz,3-4-2-1,Phillipp Mwene,239574,D,remplacant,espn
+2026-12-05T14:26:55+00:00,401884717,ger.1,D1,2026-12-05T14:30:00+00:00,RB Leipzig,Mainz,Mainz,3-4-2-1,Lennard Maloney,267798,M,remplacant,espn
+2026-12-05T14:26:55+00:00,401884715,ger.1,D1,2026-12-05T14:30:00+00:00,SC Freiburg,TSG Hoffenheim,SC Freiburg,4-2-3-1,Mio Backhaus,338852,G,titulaire,espn
+2026-12-05T14:26:55+00:00,401884715,ger.1,D1,2026-12-05T14:30:00+00:00,SC Freiburg,TSG Hoffenheim,SC Freiburg,4-2-3-1,Philipp Lienhart,219316,CD-L,titulaire,espn
+2026-12-05T14:26:55+00:00,401884715,ger.1,D1,2026-12-05T14:30:00+00:00,SC Freiburg,TSG Hoffenheim,SC Freiburg,4-2-3-1,Matthias Ginter,170209,CD-R,titulaire,espn
+2026-12-05T14:26:55+00:00,401884715,ger.1,D1,2026-12-05T14:30:00+00:00,SC Freiburg,TSG Hoffenheim,SC Freiburg,4-2-3-1,Jordy Makengo,367558,LB,titulaire,espn
+2026-12-05T14:26:55+00:00,401884715,ger.1,D1,2026-12-05T14:30:00+00:00,SC Freiburg,TSG Hoffenheim,SC Freiburg,4-2-3-1,Philipp Treu,364596,RB,titulaire,espn
+2026-12-05T14:26:55+00:00,401884715,ger.1,D1,2026-12-05T14:30:00+00:00,SC Freiburg,TSG Hoffenheim,SC Freiburg,4-2-3-1,Yuito Suzuki,303031,AM,titulaire,espn
+2026-12-05T14:26:55+00:00,401884715,ger.1,D1,2026-12-05T14:30:00+00:00,SC Freiburg,TSG Hoffenheim,SC Freiburg,4-2-3-1,Yannick Engelhardt,337079,LM,titulaire,espn
+2026-12-05T14:26:55+00:00,401884715,ger.1,D1,2026-12-05T14:30:00+00:00,SC Freiburg,TSG Hoffenheim,SC Freiburg,4-2-3-1,Maximilian Eggestein,214203,RM,titulaire,espn
+2026-12-05T14:26:55+00:00,401884715,ger.1,D1,2026-12-05T14:30:00+00:00,SC Freiburg,TSG Hoffenheim,SC Freiburg,4-2-3-1,Igor Matanovic,310883,F,titulaire,espn
+2026-12-05T14:26:55+00:00,401884715,ger.1,D1,2026-12-05T14:30:00+00:00,SC Freiburg,TSG Hoffenheim,SC Freiburg,4-2-3-1,Vincenzo Grifo,179571,AM-L,titulaire,espn
+2026-12-05T14:26:55+00:00,401884715,ger.1,D1,2026-12-05T14:30:00+00:00,SC Freiburg,TSG Hoffenheim,SC Freiburg,4-2-3-1,Cyriaque Irié,390031,AM-R,titulaire,espn
+2026-12-05T14:26:55+00:00,401884715,ger.1,D1,2026-12-05T14:30:00+00:00,SC Freiburg,TSG Hoffenheim,SC Freiburg,4-2-3-1,Florian Müller,122292,G,remplacant,espn
+2026-12-05T14:26:55+00:00,401884715,ger.1,D1,2026-12-05T14:30:00+00:00,SC Freiburg,TSG Hoffenheim,SC Freiburg,4-2-3-1,Rihito Yamamoto,347980,M,remplacant,espn
+2026-12-05T14:26:55+00:00,401884715,ger.1,D1,2026-12-05T14:30:00+00:00,SC Freiburg,TSG Hoffenheim,SC Freiburg,4-2-3-1,Christian Günter,174618,D,remplacant,espn
+2026-12-05T14:26:55+00:00,401884715,ger.1,D1,2026-12-05T14:30:00+00:00,SC Freiburg,TSG Hoffenheim,SC Freiburg,4-2-3-1,Berkay Yilmaz,387472,D,remplacant,espn
+2026-12-05T14:26:55+00:00,401884715,ger.1,D1,2026-12-05T14:30:00+00:00,SC Freiburg,TSG Hoffenheim,SC Freiburg,4-2-3-1,Lukas Kübler,171701,D,remplacant,espn
+2026-12-05T14:26:55+00:00,401884715,ger.1,D1,2026-12-05T14:30:00+00:00,SC Freiburg,TSG Hoffenheim,SC Freiburg,4-2-3-1,Max Rosenfelder,367557,D,remplacant,espn
+2026-12-05T14:26:55+00:00,401884715,ger.1,D1,2026-12-05T14:30:00+00:00,SC Freiburg,TSG Hoffenheim,SC Freiburg,4-2-3-1,Lucas Höler,238525,F,remplacant,espn
+2026-12-05T14:26:55+00:00,401884715,ger.1,D1,2026-12-05T14:30:00+00:00,SC Freiburg,TSG Hoffenheim,SC Freiburg,4-2-3-1,Keisuke Goto,346208,F,remplacant,espn
+2026-12-05T14:26:55+00:00,401884715,ger.1,D1,2026-12-05T14:30:00+00:00,SC Freiburg,TSG Hoffenheim,SC Freiburg,4-2-3-1,Patrick Osterhage,291203,M,remplacant,espn
+2026-12-05T14:26:55+00:00,401884715,ger.1,D1,2026-12-05T14:30:00+00:00,SC Freiburg,TSG Hoffenheim,TSG Hoffenheim,3-4-2-1,Oliver Baumann,138213,G,titulaire,espn
+2026-12-05T14:26:55+00:00,401884715,ger.1,D1,2026-12-05T14:30:00+00:00,SC Freiburg,TSG Hoffenheim,TSG Hoffenheim,3-4-2-1,Koki Machida,238025,CD,titulaire,espn
+2026-12-05T14:26:55+00:00,401884715,ger.1,D1,2026-12-05T14:30:00+00:00,SC Freiburg,TSG Hoffenheim,TSG Hoffenheim,3-4-2-1,Bernardo,218980,CD-L,titulaire,espn
+2026-12-05T14:26:55+00:00,401884715,ger.1,D1,2026-12-05T14:30:00+00:00,SC Freiburg,TSG Hoffenheim,TSG Hoffenheim,3-4-2-1,Vladimír Coufal,191209,CD-R,titulaire,espn
+2026-12-05T14:26:55+00:00,401884715,ger.1,D1,2026-12-05T14:30:00+00:00,SC Freiburg,TSG Hoffenheim,TSG Hoffenheim,3-4-2-1,Alexander Prass,320939,CM-L,titulaire,espn
+2026-12-05T14:26:55+00:00,401884715,ger.1,D1,2026-12-05T14:30:00+00:00,SC Freiburg,TSG Hoffenheim,TSG Hoffenheim,3-4-2-1,Leon Avdullahu,362590,CM-R,titulaire,espn
+2026-12-05T14:26:55+00:00,401884715,ger.1,D1,2026-12-05T14:30:00+00:00,SC Freiburg,TSG Hoffenheim,TSG Hoffenheim,3-4-2-1,Patrick Wimmer,300095,LM,titulaire,espn
+2026-12-05T14:26:55+00:00,401884715,ger.1,D1,2026-12-05T14:30:00+00:00,SC Freiburg,TSG Hoffenheim,TSG Hoffenheim,3-4-2-1,Adam Daghim,338854,RM,titulaire,espn
+2026-12-05T14:26:55+00:00,401884715,ger.1,D1,2026-12-05T14:30:00+00:00,SC Freiburg,TSG Hoffenheim,TSG Hoffenheim,3-4-2-1,Fisnik Asllani,331057,F,titulaire,espn
+2026-12-05T14:26:55+00:00,401884715,ger.1,D1,2026-12-05T14:30:00+00:00,SC Freiburg,TSG Hoffenheim,TSG Hoffenheim,3-4-2-1,Adam Hlozek,292169,CF-L,titulaire,espn
+2026-12-05T14:26:55+00:00,401884715,ger.1,D1,2026-12-05T14:30:00+00:00,SC Freiburg,TSG Hoffenheim,TSG Hoffenheim,3-4-2-1,Andrej Kramaric,139520,CF-R,titulaire,espn
+2026-12-05T14:26:55+00:00,401884715,ger.1,D1,2026-12-05T14:30:00+00:00,SC Freiburg,TSG Hoffenheim,TSG Hoffenheim,3-4-2-1,Valentin Lässig,418789,D,remplacant,espn
+2026-12-05T14:26:55+00:00,401884715,ger.1,D1,2026-12-05T14:30:00+00:00,SC Freiburg,TSG Hoffenheim,TSG Hoffenheim,3-4-2-1,Luca Philipp,304795,G,remplacant,espn
+2026-12-05T14:26:55+00:00,401884715,ger.1,D1,2026-12-05T14:30:00+00:00,SC Freiburg,TSG Hoffenheim,TSG Hoffenheim,3-4-2-1,Oskar Hencke,3111134,M,remplacant,espn
+2026-12-05T14:26:55+00:00,401884715,ger.1,D1,2026-12-05T14:30:00+00:00,SC Freiburg,TSG Hoffenheim,TSG Hoffenheim,3-4-2-1,Max Moerstedt,372035,F,remplacant,espn
+2026-12-05T14:26:55+00:00,401884715,ger.1,D1,2026-12-05T14:30:00+00:00,SC Freiburg,TSG Hoffenheim,TSG Hoffenheim,3-4-2-1,Bambasé Conté,336355,M,remplacant,espn
+2026-12-05T14:26:55+00:00,401884715,ger.1,D1,2026-12-05T14:30:00+00:00,SC Freiburg,TSG Hoffenheim,TSG Hoffenheim,3-4-2-1,Klaus Gjasula,208608,M,remplacant,espn
+2026-12-05T14:26:55+00:00,401884715,ger.1,D1,2026-12-05T14:30:00+00:00,SC Freiburg,TSG Hoffenheim,TSG Hoffenheim,3-4-2-1,Natnael Abraha,403802,D,remplacant,espn
+2026-12-05T14:26:55+00:00,401884715,ger.1,D1,2026-12-05T14:30:00+00:00,SC Freiburg,TSG Hoffenheim,TSG Hoffenheim,3-4-2-1,Tim Lemperle,303792,F,remplacant,espn
+2026-12-05T14:26:55+00:00,401884715,ger.1,D1,2026-12-05T14:30:00+00:00,SC Freiburg,TSG Hoffenheim,TSG Hoffenheim,3-4-2-1,Cajetan Lenz,407682,M,remplacant,espn
+2026-12-05T14:26:55+00:00,401882779,esp.1,SP1,2026-12-05T15:15:00+00:00,Rayo Vallecano,Levante,Rayo Vallecano,4-3-3,Emil Audero,207834,G,titulaire,espn
+2026-12-05T14:26:55+00:00,401882779,esp.1,SP1,2026-12-05T15:15:00+00:00,Rayo Vallecano,Levante,Rayo Vallecano,4-3-3,Florian Lejeune,140754,D,titulaire,espn
+2026-12-05T14:26:55+00:00,401882779,esp.1,SP1,2026-12-05T15:15:00+00:00,Rayo Vallecano,Levante,Rayo Vallecano,4-3-3,Pathé Ciss,294228,D,titulaire,espn
+2026-12-05T14:26:55+00:00,401882779,esp.1,SP1,2026-12-05T15:15:00+00:00,Rayo Vallecano,Levante,Rayo Vallecano,4-3-3,Andrei Ratiu,287224,D,titulaire,espn
+2026-12-05T14:26:55+00:00,401882779,esp.1,SP1,2026-12-05T15:15:00+00:00,Rayo Vallecano,Levante,Rayo Vallecano,4-3-3,Adrià Pedrosa,277292,D,titulaire,espn
+2026-12-05T14:26:55+00:00,401882779,esp.1,SP1,2026-12-05T15:15:00+00:00,Rayo Vallecano,Levante,Rayo Vallecano,4-3-3,Unai López,203711,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401882779,esp.1,SP1,2026-12-05T15:15:00+00:00,Rayo Vallecano,Levante,Rayo Vallecano,4-3-3,Pedro Díaz,264078,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401882779,esp.1,SP1,2026-12-05T15:15:00+00:00,Rayo Vallecano,Levante,Rayo Vallecano,4-3-3,Gnangoro Bouare Samake,3115984,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401882779,esp.1,SP1,2026-12-05T15:15:00+00:00,Rayo Vallecano,Levante,Rayo Vallecano,4-3-3,Álvaro García,125200,F,titulaire,espn
+2026-12-05T14:26:55+00:00,401882779,esp.1,SP1,2026-12-05T15:15:00+00:00,Rayo Vallecano,Levante,Rayo Vallecano,4-3-3,Isi Palazón,264197,F,titulaire,espn
+2026-12-05T14:26:55+00:00,401882779,esp.1,SP1,2026-12-05T15:15:00+00:00,Rayo Vallecano,Levante,Rayo Vallecano,4-3-3,Jorge de Frutos,260740,F,titulaire,espn
+2026-12-05T14:26:55+00:00,401882779,esp.1,SP1,2026-12-05T15:15:00+00:00,Rayo Vallecano,Levante,Rayo Vallecano,4-3-3,Randy Nteka,276847,M,remplacant,espn
+2026-12-05T14:26:55+00:00,401882779,esp.1,SP1,2026-12-05T15:15:00+00:00,Rayo Vallecano,Levante,Rayo Vallecano,4-3-3,Iván Balliu,158151,D,remplacant,espn
+2026-12-05T14:26:55+00:00,401882779,esp.1,SP1,2026-12-05T15:15:00+00:00,Rayo Vallecano,Levante,Rayo Vallecano,4-3-3,Pelayo Fernández,386579,D,remplacant,espn
+2026-12-05T14:26:55+00:00,401882779,esp.1,SP1,2026-12-05T15:15:00+00:00,Rayo Vallecano,Levante,Rayo Vallecano,4-3-3,Fran Pérez,324505,F,remplacant,espn
+2026-12-05T14:26:55+00:00,401882779,esp.1,SP1,2026-12-05T15:15:00+00:00,Rayo Vallecano,Levante,Rayo Vallecano,4-3-3,Daniel Cárdenas,192893,G,remplacant,espn
+2026-12-05T14:26:55+00:00,401882779,esp.1,SP1,2026-12-05T15:15:00+00:00,Rayo Vallecano,Levante,Rayo Vallecano,4-3-3,Alexandre Alemão,313024,F,remplacant,espn
+2026-12-05T14:26:55+00:00,401882779,esp.1,SP1,2026-12-05T15:15:00+00:00,Rayo Vallecano,Levante,Rayo Vallecano,4-3-3,Giorgi Tsitaishvili,276067,F,remplacant,espn
+2026-12-05T14:26:55+00:00,401882779,esp.1,SP1,2026-12-05T15:15:00+00:00,Rayo Vallecano,Levante,Rayo Vallecano,4-3-3,Óscar Valentín,264217,M,remplacant,espn
+2026-12-05T14:26:55+00:00,401882779,esp.1,SP1,2026-12-05T15:15:00+00:00,Rayo Vallecano,Levante,Rayo Vallecano,4-3-3,Marash Kumbulla,261403,D,remplacant,espn
+2026-12-05T14:26:55+00:00,401882779,esp.1,SP1,2026-12-05T15:15:00+00:00,Rayo Vallecano,Levante,Rayo Vallecano,4-3-3,Rayane Belaid,377843,F,remplacant,espn
+2026-12-05T14:26:55+00:00,401882779,esp.1,SP1,2026-12-05T15:15:00+00:00,Rayo Vallecano,Levante,Rayo Vallecano,4-3-3,Jozhua Vertrouwd,319231,D,remplacant,espn
+2026-12-05T14:26:55+00:00,401882779,esp.1,SP1,2026-12-05T15:15:00+00:00,Rayo Vallecano,Levante,Levante,4-4-2,Mathew Ryan,141438,G,titulaire,espn
+2026-12-05T14:26:55+00:00,401882779,esp.1,SP1,2026-12-05T15:15:00+00:00,Rayo Vallecano,Levante,Levante,4-4-2,Adrián de la Fuente,276841,D,titulaire,espn
+2026-12-05T14:26:55+00:00,401882779,esp.1,SP1,2026-12-05T15:15:00+00:00,Rayo Vallecano,Levante,Levante,4-4-2,Aïssa Mandi,150451,D,titulaire,espn
+2026-12-05T14:26:55+00:00,401882779,esp.1,SP1,2026-12-05T15:15:00+00:00,Rayo Vallecano,Levante,Levante,4-4-2,Marc Santos Gavilán,3129043,D,titulaire,espn
+2026-12-05T14:26:55+00:00,401882779,esp.1,SP1,2026-12-05T15:15:00+00:00,Rayo Vallecano,Levante,Levante,4-4-2,Nacho Pérez,409383,D,titulaire,espn
+2026-12-05T14:26:55+00:00,401882779,esp.1,SP1,2026-12-05T15:15:00+00:00,Rayo Vallecano,Levante,Levante,4-4-2,Thiago Fernández,339195,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401882779,esp.1,SP1,2026-12-05T15:15:00+00:00,Rayo Vallecano,Levante,Levante,4-4-2,Víctor García,203680,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401882779,esp.1,SP1,2026-12-05T15:15:00+00:00,Rayo Vallecano,Levante,Levante,4-4-2,Jon Ander Olasagasti,317784,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401882779,esp.1,SP1,2026-12-05T15:15:00+00:00,Rayo Vallecano,Levante,Levante,4-4-2,Dani Requena,362752,M,titulaire,espn
+2026-12-05T14:26:55+00:00,401882779,esp.1,SP1,2026-12-05T15:15:00+00:00,Rayo Vallecano,Levante,Levante,4-4-2,Iván Romero,311054,F,titulaire,espn
+2026-12-05T14:26:55+00:00,401882779,esp.1,SP1,2026-12-05T15:15:00+00:00,Rayo Vallecano,Levante,Levante,4-4-2,Roger Brugué,267591,F,titulaire,espn
+2026-12-05T14:26:55+00:00,401882779,esp.1,SP1,2026-12-05T15:15:00+00:00,Rayo Vallecano,Levante,Levante,4-4-2,Etta Eyong,346676,F,remplacant,espn
+2026-12-05T14:26:55+00:00,401882779,esp.1,SP1,2026-12-05T15:15:00+00:00,Rayo Vallecano,Levante,Levante,4-4-2,Petar Ratkov,342136,F,remplacant,espn
+2026-12-05T14:26:55+00:00,401882779,esp.1,SP1,2026-12-05T15:15:00+00:00,Rayo Vallecano,Levante,Levante,4-4-2,Yanis Kasonga Musuayi,3102194,F,remplacant,espn
+2026-12-05T14:26:55+00:00,401882779,esp.1,SP1,2026-12-05T15:15:00+00:00,Rayo Vallecano,Levante,Levante,4-4-2,Ifeanyi Ndukwe,407397,D,remplacant,espn
+2026-12-05T14:26:55+00:00,401882779,esp.1,SP1,2026-12-05T15:15:00+00:00,Rayo Vallecano,Levante,Levante,4-4-2,Pablo Cuñat,316040,G,remplacant,espn
+2026-12-05T14:26:55+00:00,401882779,esp.1,SP1,2026-12-05T15:15:00+00:00,Rayo Vallecano,Levante,Levante,4-4-2,Paco Cortés,384985,F,remplacant,espn
+2026-12-05T14:26:55+00:00,401882779,esp.1,SP1,2026-12-05T15:15:00+00:00,Rayo Vallecano,Levante,Levante,4-4-2,Alejandro Primo,340744,G,remplacant,espn
+2026-12-05T14:26:55+00:00,401882779,esp.1,SP1,2026-12-05T15:15:00+00:00,Rayo Vallecano,Levante,Levante,4-4-2,Axel Tape,396655,D,remplacant,espn
+2026-12-05T14:26:55+00:00,401882779,esp.1,SP1,2026-12-05T15:15:00+00:00,Rayo Vallecano,Levante,Levante,4-4-2,Jorge Cabello,381071,D,remplacant,espn
+2026-12-05T14:26:55+00:00,401882779,esp.1,SP1,2026-12-05T15:15:00+00:00,Rayo Vallecano,Levante,Levante,4-4-2,Enzo Bardeli,334794,M,remplacant,espn
+2026-12-05T14:26:55+00:00,401882779,esp.1,SP1,2026-12-05T15:15:00+00:00,Rayo Vallecano,Levante,Levante,4-4-2,Hugo Sotelo,319114,M,remplacant,espn
+2026-12-05T14:26:55+00:00,401843506,nor.1,NOR,2026-12-05T15:00:00+00:00,Aalesund,Bodo/Glimt,Aalesund,5-3-2,Magnus Rugland Ree,322622,G,titulaire,espn
+2026-12-05T14:26:55+00:00,401843506,nor.1,NOR,2026-12-05T15:00:00+00:00,Aalesund,Bodo/Glimt,Aalesund,5-3-2,Philip Aukland,249079,CD,titulaire,espn
+2026-12-05T14:26:55+00:00,401843506,nor.1,NOR,2026-12-05T15:00:00+00:00,Aalesund,Bodo/Glimt,Aalesund,5-3-2,Aleksander Hammer Kjelsen,341307,CD-L,titulaire,espn
+2026-12-05T14:26:55+00:00,401843506,nor.1,NOR,2026-12-05T15:00:00+00:00,Aalesund,Bodo/Glimt,Aalesund,5-3-2,Marius Andresen,397296,CD-R,titulaire,espn
+2026-12-05T14:26:55+00:00,401843506,nor.1,NOR,2026-12-05T15:00:00+00:00,Aalesund,Bodo/Glimt,Aalesund,5-3-2,Jakob Nyland Orsahl,288374,LB,titulaire,espn
+2026-12-05T14:26:55+00:00,401843506,nor.1,NOR,2026-12-05T15:00:00+00:00,Aalesund,Bodo/Glimt,Aalesund,5-3-2,Kristoffer Nessø,415424,RB,titulaire,espn
+2026-12-05T14:26:55+00:00,401843506,nor.1,NOR,2026-12-05T15:00:00+00:00,Aalesund,Bodo/Glimt,Aalesund,5-3-2,Elias Hagen,290110,CM,titulaire,espn
+2026-12-05T14:26:55+00:00,401843506,nor.1,NOR,2026-12-05T15:00:00+00:00,Aalesund,Bodo/Glimt,Aalesund,5-3-2,Endre Osenbroch,418377,CM-L,titulaire,espn
+2026-12-05T14:26:55+00:00,401843506,nor.1,NOR,2026-12-05T15:00:00+00:00,Aalesund,Bodo/Glimt,Aalesund,5-3-2,Mathias Christensen,415425,CM-R,titulaire,espn
+2026-12-05T14:26:55+00:00,401843506,nor.1,NOR,2026-12-05T15:00:00+00:00,Aalesund,Bodo/Glimt,Aalesund,5-3-2,Marcus Haagensen Reed,415430,CF-L,titulaire,espn
+2026-12-05T14:26:55+00:00,401843506,nor.1,NOR,2026-12-05T15:00:00+00:00,Aalesund,Bodo/Glimt,Aalesund,5-3-2,Paul Ngongo,415423,CF-R,titulaire,espn
+2026-12-05T14:26:55+00:00,401843506,nor.1,NOR,2026-12-05T15:00:00+00:00,Aalesund,Bodo/Glimt,Aalesund,5-3-2,Philip Storås,415462,G,remplacant,espn
+2026-12-05T14:26:55+00:00,401843506,nor.1,NOR,2026-12-05T15:00:00+00:00,Aalesund,Bodo/Glimt,Aalesund,5-3-2,Uba Charles,357118,M,remplacant,espn
+2026-12-05T14:26:55+00:00,401843506,nor.1,NOR,2026-12-05T15:00:00+00:00,Aalesund,Bodo/Glimt,Aalesund,5-3-2,Sander Kartum,312900,M,remplacant,espn
+2026-12-05T14:26:55+00:00,401843506,nor.1,NOR,2026-12-05T15:00:00+00:00,Aalesund,Bodo/Glimt,Aalesund,5-3-2,Isak Gabriel Skotheim,3138246,M,remplacant,espn
+2026-12-05T14:26:55+00:00,401843506,nor.1,NOR,2026-12-05T15:00:00+00:00,Aalesund,Bodo/Glimt,Aalesund,5-3-2,Mathias Krisetensen,235734,M,remplacant,espn
+2026-12-05T14:26:55+00:00,401843506,nor.1,NOR,2026-12-05T15:00:00+00:00,Aalesund,Bodo/Glimt,Aalesund,5-3-2,Theodor Kvalsund Pedersen,3132041,D,remplacant,espn
+2026-12-05T14:26:55+00:00,401843506,nor.1,NOR,2026-12-05T15:00:00+00:00,Aalesund,Bodo/Glimt,Aalesund,5-3-2,Emil Engqvist,354349,D,remplacant,espn
+2026-12-05T14:26:55+00:00,401843506,nor.1,NOR,2026-12-05T15:00:00+00:00,Aalesund,Bodo/Glimt,Aalesund,5-3-2,Elias Myrlid,332567,F,remplacant,espn
+2026-12-05T14:26:55+00:00,401843506,nor.1,NOR,2026-12-05T15:00:00+00:00,Aalesund,Bodo/Glimt,Aalesund,5-3-2,Ólafur Gudmundsson,293396,D,remplacant,espn
+2026-12-05T14:26:55+00:00,401843506,nor.1,NOR,2026-12-05T15:00:00+00:00,Aalesund,Bodo/Glimt,Bodo/Glimt,4-4-2,Nikita Haykin,217655,G,titulaire,espn
+2026-12-05T14:26:55+00:00,401843506,nor.1,NOR,2026-12-05T15:00:00+00:00,Aalesund,Bodo/Glimt,Bodo/Glimt,4-4-2,Jostein Gundersen,218466,CD-L,titulaire,espn
+2026-12-05T14:26:55+00:00,401843506,nor.1,NOR,2026-12-05T15:00:00+00:00,Aalesund,Bodo/Glimt,Bodo/Glimt,4-4-2,Odin Bjørtuft,269732,CD-R,titulaire,espn
+2026-12-05T14:26:55+00:00,401843506,nor.1,NOR,2026-12-05T15:00:00+00:00,Aalesund,Bodo/Glimt,Bodo/Glimt,4-4-2,Fredrik André Bjørkan,238088,LB,titulaire,espn
+2026-12-05T14:26:55+00:00,401843506,nor.1,NOR,2026-12-05T15:00:00+00:00,Aalesund,Bodo/Glimt,Bodo/Glimt,4-4-2,Fredrik Sjøvold,333755,RB,titulaire,espn
+2026-12-05T14:26:55+00:00,401843506,nor.1,NOR,2026-12-05T15:00:00+00:00,Aalesund,Bodo/Glimt,Bodo/Glimt,4-4-2,Sondre Brunstad Fet,208353,CM-L,titulaire,espn
+2026-12-05T14:26:55+00:00,401843506,nor.1,NOR,2026-12-05T15:00:00+00:00,Aalesund,Bodo/Glimt,Bodo/Glimt,4-4-2,Patrick Berg,205924,CM-R,titulaire,espn
+2026-12-05T14:26:55+00:00,401843506,nor.1,NOR,2026-12-05T15:00:00+00:00,Aalesund,Bodo/Glimt,Bodo/Glimt,4-4-2,Jens Petter Hauge,235789,LM,titulaire,espn
+2026-12-05T14:26:55+00:00,401843506,nor.1,NOR,2026-12-05T15:00:00+00:00,Aalesund,Bodo/Glimt,Bodo/Glimt,4-4-2,Joshua Kitolano,268460,RM,titulaire,espn
+2026-12-05T14:26:55+00:00,401843506,nor.1,NOR,2026-12-05T15:00:00+00:00,Aalesund,Bodo/Glimt,Bodo/Glimt,4-4-2,Ola Brynhildsen,255311,CF-L,titulaire,espn
+2026-12-05T14:26:55+00:00,401843506,nor.1,NOR,2026-12-05T15:00:00+00:00,Aalesund,Bodo/Glimt,Bodo/Glimt,4-4-2,Ole Didrik Blomberg,307798,CF-R,titulaire,espn
+2026-12-05T14:26:55+00:00,401843506,nor.1,NOR,2026-12-05T15:00:00+00:00,Aalesund,Bodo/Glimt,Bodo/Glimt,4-4-2,Julian Faye Lund,227625,G,remplacant,espn
+2026-12-05T14:26:55+00:00,401843506,nor.1,NOR,2026-12-05T15:00:00+00:00,Aalesund,Bodo/Glimt,Bodo/Glimt,4-4-2,Haitam Aleesami,176883,D,remplacant,espn
+2026-12-05T14:26:55+00:00,401843506,nor.1,NOR,2026-12-05T15:00:00+00:00,Aalesund,Bodo/Glimt,Bodo/Glimt,4-4-2,Sondre Auklend,303740,M,remplacant,espn
+2026-12-05T14:26:55+00:00,401843506,nor.1,NOR,2026-12-05T15:00:00+00:00,Aalesund,Bodo/Glimt,Bodo/Glimt,4-4-2,Magnus Riisnaes,319066,M,remplacant,espn
+2026-12-05T14:26:55+00:00,401843506,nor.1,NOR,2026-12-05T15:00:00+00:00,Aalesund,Bodo/Glimt,Bodo/Glimt,4-4-2,Isak Dybvik Määttä,302019,D,remplacant,espn
+2026-12-05T14:26:55+00:00,401843506,nor.1,NOR,2026-12-05T15:00:00+00:00,Aalesund,Bodo/Glimt,Bodo/Glimt,4-4-2,Ulrik Saltnes,203670,M,remplacant,espn
+2026-12-05T14:26:55+00:00,401843506,nor.1,NOR,2026-12-05T15:00:00+00:00,Aalesund,Bodo/Glimt,Bodo/Glimt,4-4-2,Andreas Helmersen,218561,F,remplacant,espn
+2026-12-05T14:26:55+00:00,401843506,nor.1,NOR,2026-12-05T15:00:00+00:00,Aalesund,Bodo/Glimt,Bodo/Glimt,4-4-2,Joel Mvuka,324932,M,remplacant,espn
+2026-12-05T14:26:55+00:00,401843506,nor.1,NOR,2026-12-05T15:00:00+00:00,Aalesund,Bodo/Glimt,Bodo/Glimt,4-4-2,Villads Nielsen,387380,D,remplacant,espn
