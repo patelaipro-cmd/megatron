@@ -1,20 +1,32 @@
 {
- "execution_le": "2026-12-05T14:26:55+00:00",
+ "execution_le": "2026-12-05T14:42:11+00:00",
  "sources": {
+  "sofascore": {
+   "statut": "erreur",
+   "erreur": "RuntimeError: HTTP 403 sur https://api.sofascore.com/api/v1/sport/football/scheduled-events/2026-12-05"
+  },
   "fpl": {
-   "lignes": 202,
-   "fichier": "fpl/2026-12-05/1426.csv",
+   "lignes": 195,
+   "fichier": "fpl/2026-12-05/1442.csv",
    "statut": "ok"
+  },
+  "clubelo": {
+   "statut": "erreur",
+   "erreur": "URLError: <urlopen error timed out>"
+  },
+  "understat": {
+   "statut": "erreur",
+   "erreur": "OSError: Failed to download the required TLS library."
   },
   "apifootball": {
    "statut": "erreur",
    "erreur": "RuntimeError: API-Football /status : {'access': 'Your account is suspended, check on https://dashboard.api-football.com.'}"
   },
   "espn": {
-   "matchs_proches": 27,
-   "lignes": 952,
+   "matchs_proches": 3,
+   "lignes": 137,
    "erreurs_ligues": [],
-   "fichier": "espn/compos/2026-12-05/1426.csv",
+   "fichier": "espn/compos/2026-12-05/1442.csv",
    "statut": "ok"
   },
   "apify": {

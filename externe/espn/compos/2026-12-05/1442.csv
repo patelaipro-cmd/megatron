@@ -1,0 +1,138 @@
+collecte_le,event_id,ligue,division,coup_envoi,domicile,exterieur,equipe,formation,joueur,joueur_id,poste,statut,source
+2026-12-05T14:42:11+00:00,401882291,esp.2,SP2,2026-12-05T15:15:00+00:00,CD Sabadell,Eibar,CD Sabadell,4-4-2,Ton Ripoll,300272,F,titulaire,espn
+2026-12-05T14:42:11+00:00,401882291,esp.2,SP2,2026-12-05T15:15:00+00:00,CD Sabadell,Eibar,CD Sabadell,4-4-2,Eneko Aguilar,300776,M,remplacant,espn
+2026-12-05T14:42:11+00:00,401882291,esp.2,SP2,2026-12-05T15:15:00+00:00,CD Sabadell,Eibar,CD Sabadell,4-4-2,Marc Vidal,138674,G,remplacant,espn
+2026-12-05T14:42:11+00:00,401882291,esp.2,SP2,2026-12-05T15:15:00+00:00,CD Sabadell,Eibar,CD Sabadell,4-4-2,Alain Ribeiro,300303,M,remplacant,espn
+2026-12-05T14:42:11+00:00,401882291,esp.2,SP2,2026-12-05T15:15:00+00:00,CD Sabadell,Eibar,CD Sabadell,4-4-2,Nikolai Óbolo,218510,F,remplacant,espn
+2026-12-05T14:42:11+00:00,401882291,esp.2,SP2,2026-12-05T15:15:00+00:00,CD Sabadell,Eibar,CD Sabadell,4-4-2,Diego Fuoli,306293,G,titulaire,espn
+2026-12-05T14:42:11+00:00,401882291,esp.2,SP2,2026-12-05T15:15:00+00:00,CD Sabadell,Eibar,CD Sabadell,4-4-2,Gerard Fornés,300270,D,titulaire,espn
+2026-12-05T14:42:11+00:00,401882291,esp.2,SP2,2026-12-05T15:15:00+00:00,CD Sabadell,Eibar,CD Sabadell,4-4-2,Pere Pons,178565,M,titulaire,espn
+2026-12-05T14:42:11+00:00,401882291,esp.2,SP2,2026-12-05T15:15:00+00:00,CD Sabadell,Eibar,CD Sabadell,4-4-2,Quadri Liameed,287445,M,titulaire,espn
+2026-12-05T14:42:11+00:00,401882291,esp.2,SP2,2026-12-05T15:15:00+00:00,CD Sabadell,Eibar,CD Sabadell,4-4-2,Yanis Rahmani,245840,F,titulaire,espn
+2026-12-05T14:42:11+00:00,401882291,esp.2,SP2,2026-12-05T15:15:00+00:00,CD Sabadell,Eibar,CD Sabadell,4-4-2,Patrick Nuamah,346850,F,remplacant,espn
+2026-12-05T14:42:11+00:00,401882291,esp.2,SP2,2026-12-05T15:15:00+00:00,CD Sabadell,Eibar,CD Sabadell,4-4-2,Yussif Owusu,388399,M,remplacant,espn
+2026-12-05T14:42:11+00:00,401882291,esp.2,SP2,2026-12-05T15:15:00+00:00,CD Sabadell,Eibar,CD Sabadell,4-4-2,Urri,345216,M,remplacant,espn
+2026-12-05T14:42:11+00:00,401882291,esp.2,SP2,2026-12-05T15:15:00+00:00,CD Sabadell,Eibar,CD Sabadell,4-4-2,Jose Ortega,311302,G,remplacant,espn
+2026-12-05T14:42:11+00:00,401882291,esp.2,SP2,2026-12-05T15:15:00+00:00,CD Sabadell,Eibar,CD Sabadell,4-4-2,Óscar Sanz,155283,M,titulaire,espn
+2026-12-05T14:42:11+00:00,401882291,esp.2,SP2,2026-12-05T15:15:00+00:00,CD Sabadell,Eibar,CD Sabadell,4-4-2,Juan Carlos Lázaro Cervera,242434,D,remplacant,espn
+2026-12-05T14:42:11+00:00,401882291,esp.2,SP2,2026-12-05T15:15:00+00:00,CD Sabadell,Eibar,CD Sabadell,4-4-2,Quim Utgés,412261,F,remplacant,espn
+2026-12-05T14:42:11+00:00,401882291,esp.2,SP2,2026-12-05T15:15:00+00:00,CD Sabadell,Eibar,CD Sabadell,4-4-2,Xavi Moreno,403617,F,remplacant,espn
+2026-12-05T14:42:11+00:00,401882291,esp.2,SP2,2026-12-05T15:15:00+00:00,CD Sabadell,Eibar,CD Sabadell,4-4-2,Edgar González,128669,D,titulaire,espn
+2026-12-05T14:42:11+00:00,401882291,esp.2,SP2,2026-12-05T15:15:00+00:00,CD Sabadell,Eibar,CD Sabadell,4-4-2,José Luis Català Vázquez,376662,D,remplacant,espn
+2026-12-05T14:42:11+00:00,401882291,esp.2,SP2,2026-12-05T15:15:00+00:00,CD Sabadell,Eibar,CD Sabadell,4-4-2,Miquel Codina,356085,D,titulaire,espn
+2026-12-05T14:42:11+00:00,401882291,esp.2,SP2,2026-12-05T15:15:00+00:00,CD Sabadell,Eibar,CD Sabadell,4-4-2,Joel Priego,307709,F,titulaire,espn
+2026-12-05T14:42:11+00:00,401882291,esp.2,SP2,2026-12-05T15:15:00+00:00,CD Sabadell,Eibar,CD Sabadell,4-4-2,Ángel Baena,303843,F,titulaire,espn
+2026-12-05T14:42:11+00:00,401882291,esp.2,SP2,2026-12-05T15:15:00+00:00,CD Sabadell,Eibar,Eibar,4-2-3-1,Jon Mikel Magunagoitia,290751,G,titulaire,espn
+2026-12-05T14:42:11+00:00,401882291,esp.2,SP2,2026-12-05T15:15:00+00:00,CD Sabadell,Eibar,Eibar,4-2-3-1,Peru Nolaskoain,271822,D,titulaire,espn
+2026-12-05T14:42:11+00:00,401882291,esp.2,SP2,2026-12-05T15:15:00+00:00,CD Sabadell,Eibar,Eibar,4-2-3-1,Álvaro Rodríguez Pérez,251661,D,titulaire,espn
+2026-12-05T14:42:11+00:00,401882291,esp.2,SP2,2026-12-05T15:15:00+00:00,CD Sabadell,Eibar,Eibar,4-2-3-1,Unai Elgezabel,231214,D,titulaire,espn
+2026-12-05T14:42:11+00:00,401882291,esp.2,SP2,2026-12-05T15:15:00+00:00,CD Sabadell,Eibar,Eibar,4-2-3-1,Anaitz Arbilla,150806,D,titulaire,espn
+2026-12-05T14:42:11+00:00,401882291,esp.2,SP2,2026-12-05T15:15:00+00:00,CD Sabadell,Eibar,Eibar,4-2-3-1,Sergio Álvarez,87963,M,titulaire,espn
+2026-12-05T14:42:11+00:00,401882291,esp.2,SP2,2026-12-05T15:15:00+00:00,CD Sabadell,Eibar,Eibar,4-2-3-1,Malcom Adu Ares,347412,M,titulaire,espn
+2026-12-05T14:42:11+00:00,401882291,esp.2,SP2,2026-12-05T15:15:00+00:00,CD Sabadell,Eibar,Eibar,4-2-3-1,Iván Gil,331283,M,titulaire,espn
+2026-12-05T14:42:11+00:00,401882291,esp.2,SP2,2026-12-05T15:15:00+00:00,CD Sabadell,Eibar,Eibar,4-2-3-1,Jon Guruzeta,376033,M,titulaire,espn
+2026-12-05T14:42:11+00:00,401882291,esp.2,SP2,2026-12-05T15:15:00+00:00,CD Sabadell,Eibar,Eibar,4-2-3-1,Ander Madariaga,367721,M,titulaire,espn
+2026-12-05T14:42:11+00:00,401882291,esp.2,SP2,2026-12-05T15:15:00+00:00,CD Sabadell,Eibar,Eibar,4-2-3-1,Javier Martón,324351,F,titulaire,espn
+2026-12-05T14:42:11+00:00,401882291,esp.2,SP2,2026-12-05T15:15:00+00:00,CD Sabadell,Eibar,Eibar,4-2-3-1,Jon Bautista,234335,F,remplacant,espn
+2026-12-05T14:42:11+00:00,401882291,esp.2,SP2,2026-12-05T15:15:00+00:00,CD Sabadell,Eibar,Eibar,4-2-3-1,Jair Amador Silos,238894,D,remplacant,espn
+2026-12-05T14:42:11+00:00,401882291,esp.2,SP2,2026-12-05T15:15:00+00:00,CD Sabadell,Eibar,Eibar,4-2-3-1,Lander Olaetxea,224587,M,remplacant,espn
+2026-12-05T14:42:11+00:00,401882291,esp.2,SP2,2026-12-05T15:15:00+00:00,CD Sabadell,Eibar,Eibar,4-2-3-1,Eric Pérez,385027,F,remplacant,espn
+2026-12-05T14:42:11+00:00,401882291,esp.2,SP2,2026-12-05T15:15:00+00:00,CD Sabadell,Eibar,Eibar,4-2-3-1,Aleix Garrido,361257,M,remplacant,espn
+2026-12-05T14:42:11+00:00,401882291,esp.2,SP2,2026-12-05T15:15:00+00:00,CD Sabadell,Eibar,Eibar,4-2-3-1,Lucas Núñez,307986,M,remplacant,espn
+2026-12-05T14:42:11+00:00,401882291,esp.2,SP2,2026-12-05T15:15:00+00:00,CD Sabadell,Eibar,Eibar,4-2-3-1,Pejiño,270597,F,remplacant,espn
+2026-12-05T14:42:11+00:00,401882291,esp.2,SP2,2026-12-05T15:15:00+00:00,CD Sabadell,Eibar,Eibar,4-2-3-1,Arana,354555,D,remplacant,espn
+2026-12-05T14:42:11+00:00,401882291,esp.2,SP2,2026-12-05T15:15:00+00:00,CD Sabadell,Eibar,Eibar,4-2-3-1,Jon Magunacelaya,325010,M,remplacant,espn
+2026-12-05T14:42:11+00:00,401882291,esp.2,SP2,2026-12-05T15:15:00+00:00,CD Sabadell,Eibar,Eibar,4-2-3-1,Sergio Cubero,300512,D,remplacant,espn
+2026-12-05T14:42:11+00:00,401882291,esp.2,SP2,2026-12-05T15:15:00+00:00,CD Sabadell,Eibar,Eibar,4-2-3-1,Luis López,304321,G,remplacant,espn
+2026-12-05T14:42:11+00:00,401875521,ned.1,N1,2026-12-05T15:30:00+00:00,Willem II,Feyenoord Rotterdam,Willem II,4-2-3-1,Karst De Leeuw,397856,G,titulaire,espn
+2026-12-05T14:42:11+00:00,401875521,ned.1,N1,2026-12-05T15:30:00+00:00,Willem II,Feyenoord Rotterdam,Willem II,4-2-3-1,Maxim Dekker,318531,D,titulaire,espn
+2026-12-05T14:42:11+00:00,401875521,ned.1,N1,2026-12-05T15:30:00+00:00,Willem II,Feyenoord Rotterdam,Willem II,4-2-3-1,Nathan Tjoe-A-On,291612,D,titulaire,espn
+2026-12-05T14:42:11+00:00,401875521,ned.1,N1,2026-12-05T15:30:00+00:00,Willem II,Feyenoord Rotterdam,Willem II,4-2-3-1,Hidde ter Avest,208840,D,titulaire,espn
+2026-12-05T14:42:11+00:00,401875521,ned.1,N1,2026-12-05T15:30:00+00:00,Willem II,Feyenoord Rotterdam,Willem II,4-2-3-1,Mats Lemmens,347344,D,titulaire,espn
+2026-12-05T14:42:11+00:00,401875521,ned.1,N1,2026-12-05T15:30:00+00:00,Willem II,Feyenoord Rotterdam,Willem II,4-2-3-1,Kasper Boogaard,380174,M,titulaire,espn
+2026-12-05T14:42:11+00:00,401875521,ned.1,N1,2026-12-05T15:30:00+00:00,Willem II,Feyenoord Rotterdam,Willem II,4-2-3-1,Calvin Twigt,307375,M,titulaire,espn
+2026-12-05T14:42:11+00:00,401875521,ned.1,N1,2026-12-05T15:30:00+00:00,Willem II,Feyenoord Rotterdam,Willem II,4-2-3-1,Tonny Vilhena,170327,M,titulaire,espn
+2026-12-05T14:42:11+00:00,401875521,ned.1,N1,2026-12-05T15:30:00+00:00,Willem II,Feyenoord Rotterdam,Willem II,4-2-3-1,Eser Gürbüz,395480,M,titulaire,espn
+2026-12-05T14:42:11+00:00,401875521,ned.1,N1,2026-12-05T15:30:00+00:00,Willem II,Feyenoord Rotterdam,Willem II,4-2-3-1,Vito van Crooij,200194,M,titulaire,espn
+2026-12-05T14:42:11+00:00,401875521,ned.1,N1,2026-12-05T15:30:00+00:00,Willem II,Feyenoord Rotterdam,Willem II,4-2-3-1,Devin Haen,315631,F,titulaire,espn
+2026-12-05T14:42:11+00:00,401875521,ned.1,N1,2026-12-05T15:30:00+00:00,Willem II,Feyenoord Rotterdam,Willem II,4-2-3-1,Wouter van der Steen,152989,G,remplacant,espn
+2026-12-05T14:42:11+00:00,401875521,ned.1,N1,2026-12-05T15:30:00+00:00,Willem II,Feyenoord Rotterdam,Willem II,4-2-3-1,Armin Culum,409864,F,remplacant,espn
+2026-12-05T14:42:11+00:00,401875521,ned.1,N1,2026-12-05T15:30:00+00:00,Willem II,Feyenoord Rotterdam,Willem II,4-2-3-1,Jens Mathijsen,388667,D,remplacant,espn
+2026-12-05T14:42:11+00:00,401875521,ned.1,N1,2026-12-05T15:30:00+00:00,Willem II,Feyenoord Rotterdam,Willem II,4-2-3-1,Anass Zarrouk,388593,M,remplacant,espn
+2026-12-05T14:42:11+00:00,401875521,ned.1,N1,2026-12-05T15:30:00+00:00,Willem II,Feyenoord Rotterdam,Willem II,4-2-3-1,Chido Obi,375738,F,remplacant,espn
+2026-12-05T14:42:11+00:00,401875521,ned.1,N1,2026-12-05T15:30:00+00:00,Willem II,Feyenoord Rotterdam,Willem II,4-2-3-1,Per Van Loon,388668,M,remplacant,espn
+2026-12-05T14:42:11+00:00,401875521,ned.1,N1,2026-12-05T15:30:00+00:00,Willem II,Feyenoord Rotterdam,Willem II,4-2-3-1,Amine Et-Taibi,363130,D,remplacant,espn
+2026-12-05T14:42:11+00:00,401875521,ned.1,N1,2026-12-05T15:30:00+00:00,Willem II,Feyenoord Rotterdam,Willem II,4-2-3-1,Jari Schuurman,215171,M,remplacant,espn
+2026-12-05T14:42:11+00:00,401875521,ned.1,N1,2026-12-05T15:30:00+00:00,Willem II,Feyenoord Rotterdam,Willem II,4-2-3-1,Thomas Verheydt,195865,F,remplacant,espn
+2026-12-05T14:42:11+00:00,401875521,ned.1,N1,2026-12-05T15:30:00+00:00,Willem II,Feyenoord Rotterdam,Willem II,4-2-3-1,Tygo Kotte,414529,G,remplacant,espn
+2026-12-05T14:42:11+00:00,401875521,ned.1,N1,2026-12-05T15:30:00+00:00,Willem II,Feyenoord Rotterdam,Willem II,4-2-3-1,Jaden Slory,344195,F,remplacant,espn
+2026-12-05T14:42:11+00:00,401875521,ned.1,N1,2026-12-05T15:30:00+00:00,Willem II,Feyenoord Rotterdam,Willem II,4-2-3-1,Alessandro Ciranni,232390,D,remplacant,espn
+2026-12-05T14:42:11+00:00,401875521,ned.1,N1,2026-12-05T15:30:00+00:00,Willem II,Feyenoord Rotterdam,Feyenoord Rotterdam,4-3-3,Florian Kastenmeier,289334,G,titulaire,espn
+2026-12-05T14:42:11+00:00,401875521,ned.1,N1,2026-12-05T15:30:00+00:00,Willem II,Feyenoord Rotterdam,Feyenoord Rotterdam,4-3-3,Mika Mármol,332573,D,titulaire,espn
+2026-12-05T14:42:11+00:00,401875521,ned.1,N1,2026-12-05T15:30:00+00:00,Willem II,Feyenoord Rotterdam,Feyenoord Rotterdam,4-3-3,Givairo Read,337084,D,titulaire,espn
+2026-12-05T14:42:11+00:00,401875521,ned.1,N1,2026-12-05T15:30:00+00:00,Willem II,Feyenoord Rotterdam,Feyenoord Rotterdam,4-3-3,Javi López,297354,D,titulaire,espn
+2026-12-05T14:42:11+00:00,401875521,ned.1,N1,2026-12-05T15:30:00+00:00,Willem II,Feyenoord Rotterdam,Feyenoord Rotterdam,4-3-3,Thijs Kraaijeveld,343202,D,titulaire,espn
+2026-12-05T14:42:11+00:00,401875521,ned.1,N1,2026-12-05T15:30:00+00:00,Willem II,Feyenoord Rotterdam,Feyenoord Rotterdam,4-3-3,Sem Steijn,277106,M,titulaire,espn
+2026-12-05T14:42:11+00:00,401875521,ned.1,N1,2026-12-05T15:30:00+00:00,Willem II,Feyenoord Rotterdam,Feyenoord Rotterdam,4-3-3,Oussama Targhaline,313354,M,titulaire,espn
+2026-12-05T14:42:11+00:00,401875521,ned.1,N1,2026-12-05T15:30:00+00:00,Willem II,Feyenoord Rotterdam,Feyenoord Rotterdam,4-3-3,Jakub Moder,287461,M,titulaire,espn
+2026-12-05T14:42:11+00:00,401875521,ned.1,N1,2026-12-05T15:30:00+00:00,Willem II,Feyenoord Rotterdam,Feyenoord Rotterdam,4-3-3,Nacho Ferri,364582,F,titulaire,espn
+2026-12-05T14:42:11+00:00,401875521,ned.1,N1,2026-12-05T15:30:00+00:00,Willem II,Feyenoord Rotterdam,Feyenoord Rotterdam,4-3-3,Anis Hadj Moussa,341711,F,titulaire,espn
+2026-12-05T14:42:11+00:00,401875521,ned.1,N1,2026-12-05T15:30:00+00:00,Willem II,Feyenoord Rotterdam,Feyenoord Rotterdam,4-3-3,Luciano Valente,319296,F,titulaire,espn
+2026-12-05T14:42:11+00:00,401875521,ned.1,N1,2026-12-05T15:30:00+00:00,Willem II,Feyenoord Rotterdam,Feyenoord Rotterdam,4-3-3,Liam Bossin,226979,G,remplacant,espn
+2026-12-05T14:42:11+00:00,401875521,ned.1,N1,2026-12-05T15:30:00+00:00,Willem II,Feyenoord Rotterdam,Feyenoord Rotterdam,4-3-3,Jerayno Schaken,415969,F,remplacant,espn
+2026-12-05T14:42:11+00:00,401875521,ned.1,N1,2026-12-05T15:30:00+00:00,Willem II,Feyenoord Rotterdam,Feyenoord Rotterdam,4-3-3,Tobias van den Elshout,399714,M,remplacant,espn
+2026-12-05T14:42:11+00:00,401875521,ned.1,N1,2026-12-05T15:30:00+00:00,Willem II,Feyenoord Rotterdam,Feyenoord Rotterdam,4-3-3,Charles Vanhoutte,276260,M,remplacant,espn
+2026-12-05T14:42:11+00:00,401875521,ned.1,N1,2026-12-05T15:30:00+00:00,Willem II,Feyenoord Rotterdam,Feyenoord Rotterdam,4-3-3,Shaqueel Van Persie,415052,F,remplacant,espn
+2026-12-05T14:42:11+00:00,401875521,ned.1,N1,2026-12-05T15:30:00+00:00,Willem II,Feyenoord Rotterdam,Feyenoord Rotterdam,4-3-3,Gijs Smal,240911,D,remplacant,espn
+2026-12-05T14:42:11+00:00,401875521,ned.1,N1,2026-12-05T15:30:00+00:00,Willem II,Feyenoord Rotterdam,Feyenoord Rotterdam,4-3-3,Tjark Ernst,335870,G,remplacant,espn
+2026-12-05T14:42:11+00:00,401875521,ned.1,N1,2026-12-05T15:30:00+00:00,Willem II,Feyenoord Rotterdam,Feyenoord Rotterdam,4-3-3,Tsuyoshi Watanabe,276279,D,remplacant,espn
+2026-12-05T14:42:11+00:00,401875521,ned.1,N1,2026-12-05T15:30:00+00:00,Willem II,Feyenoord Rotterdam,Feyenoord Rotterdam,4-3-3,Reiss Nelson,227794,F,remplacant,espn
+2026-12-05T14:42:11+00:00,401875521,ned.1,N1,2026-12-05T15:30:00+00:00,Willem II,Feyenoord Rotterdam,Feyenoord Rotterdam,4-3-3,Gonçalo Borges,332362,F,remplacant,espn
+2026-12-05T14:42:11+00:00,401875521,ned.1,N1,2026-12-05T15:30:00+00:00,Willem II,Feyenoord Rotterdam,Feyenoord Rotterdam,4-3-3,Mats Deijl,218529,D,remplacant,espn
+2026-12-05T14:42:11+00:00,401875521,ned.1,N1,2026-12-05T15:30:00+00:00,Willem II,Feyenoord Rotterdam,Feyenoord Rotterdam,4-3-3,Gaoussou Diarra,402344,F,remplacant,espn
+2026-12-05T14:42:11+00:00,401885379,por.1,P1,2026-12-05T15:30:00+00:00,C.D. Nacional,Benfica,C.D. Nacional,4-2-3-1,Renato Marin,379089,G,titulaire,espn
+2026-12-05T14:42:11+00:00,401885379,por.1,P1,2026-12-05T15:30:00+00:00,C.D. Nacional,Benfica,C.D. Nacional,4-2-3-1,Francisco Gonçalves,351581,CD-L,titulaire,espn
+2026-12-05T14:42:11+00:00,401885379,por.1,P1,2026-12-05T15:30:00+00:00,C.D. Nacional,Benfica,C.D. Nacional,4-2-3-1,Zé Vitor,317232,CD-R,titulaire,espn
+2026-12-05T14:42:11+00:00,401885379,por.1,P1,2026-12-05T15:30:00+00:00,C.D. Nacional,Benfica,C.D. Nacional,4-2-3-1,William Kokolo,283177,LB,titulaire,espn
+2026-12-05T14:42:11+00:00,401885379,por.1,P1,2026-12-05T15:30:00+00:00,C.D. Nacional,Benfica,C.D. Nacional,4-2-3-1,Markus Jensen,362770,RB,titulaire,espn
+2026-12-05T14:42:11+00:00,401885379,por.1,P1,2026-12-05T15:30:00+00:00,C.D. Nacional,Benfica,C.D. Nacional,4-2-3-1,Miguel Baeza,306580,AM,titulaire,espn
+2026-12-05T14:42:11+00:00,401885379,por.1,P1,2026-12-05T15:30:00+00:00,C.D. Nacional,Benfica,C.D. Nacional,4-2-3-1,Matheus Dias Moreira Salgado,216371,LM,titulaire,espn
+2026-12-05T14:42:11+00:00,401885379,por.1,P1,2026-12-05T15:30:00+00:00,C.D. Nacional,Benfica,C.D. Nacional,4-2-3-1,Chiheb Labidi,318755,RM,titulaire,espn
+2026-12-05T14:42:11+00:00,401885379,por.1,P1,2026-12-05T15:30:00+00:00,C.D. Nacional,Benfica,C.D. Nacional,4-2-3-1,Njoya Kader,405951,F,titulaire,espn
+2026-12-05T14:42:11+00:00,401885379,por.1,P1,2026-12-05T15:30:00+00:00,C.D. Nacional,Benfica,C.D. Nacional,4-2-3-1,Song Min-Kyu,316511,AM-L,titulaire,espn
+2026-12-05T14:42:11+00:00,401885379,por.1,P1,2026-12-05T15:30:00+00:00,C.D. Nacional,Benfica,C.D. Nacional,4-2-3-1,Pablo Ruan,369840,AM-R,titulaire,espn
+2026-12-05T14:42:11+00:00,401885379,por.1,P1,2026-12-05T15:30:00+00:00,C.D. Nacional,Benfica,C.D. Nacional,4-2-3-1,Matchoi Djoló,290503,M,remplacant,espn
+2026-12-05T14:42:11+00:00,401885379,por.1,P1,2026-12-05T15:30:00+00:00,C.D. Nacional,Benfica,C.D. Nacional,4-2-3-1,Allen Obando,347042,F,remplacant,espn
+2026-12-05T14:42:11+00:00,401885379,por.1,P1,2026-12-05T15:30:00+00:00,C.D. Nacional,Benfica,C.D. Nacional,4-2-3-1,Stavros Gavriel,305923,M,remplacant,espn
+2026-12-05T14:42:11+00:00,401885379,por.1,P1,2026-12-05T15:30:00+00:00,C.D. Nacional,Benfica,C.D. Nacional,4-2-3-1,Ulisses,269954,D,remplacant,espn
+2026-12-05T14:42:11+00:00,401885379,por.1,P1,2026-12-05T15:30:00+00:00,C.D. Nacional,Benfica,C.D. Nacional,4-2-3-1,Wesley Gasolina,266671,D,remplacant,espn
+2026-12-05T14:42:11+00:00,401885379,por.1,P1,2026-12-05T15:30:00+00:00,C.D. Nacional,Benfica,C.D. Nacional,4-2-3-1,Ivanildo Fernandes,264019,D,remplacant,espn
+2026-12-05T14:42:11+00:00,401885379,por.1,P1,2026-12-05T15:30:00+00:00,C.D. Nacional,Benfica,C.D. Nacional,4-2-3-1,Deivison,406871,M,remplacant,espn
+2026-12-05T14:42:11+00:00,401885379,por.1,P1,2026-12-05T15:30:00+00:00,C.D. Nacional,Benfica,C.D. Nacional,4-2-3-1,Liziero,228403,M,remplacant,espn
+2026-12-05T14:42:11+00:00,401885379,por.1,P1,2026-12-05T15:30:00+00:00,C.D. Nacional,Benfica,C.D. Nacional,4-2-3-1,Joel Silva,346832,M,remplacant,espn
+2026-12-05T14:42:11+00:00,401885379,por.1,P1,2026-12-05T15:30:00+00:00,C.D. Nacional,Benfica,C.D. Nacional,4-2-3-1,João Gonçalves,289498,G,remplacant,espn
+2026-12-05T14:42:11+00:00,401885379,por.1,P1,2026-12-05T15:30:00+00:00,C.D. Nacional,Benfica,C.D. Nacional,4-2-3-1,Fernando Nava,361361,F,remplacant,espn
+2026-12-05T14:42:11+00:00,401885379,por.1,P1,2026-12-05T15:30:00+00:00,C.D. Nacional,Benfica,C.D. Nacional,4-2-3-1,Daniel Júnior,335241,M,remplacant,espn
+2026-12-05T14:42:11+00:00,401885379,por.1,P1,2026-12-05T15:30:00+00:00,C.D. Nacional,Benfica,Benfica,4-2-3-1,Anatoliy Trubin,286109,G,titulaire,espn
+2026-12-05T14:42:11+00:00,401885379,por.1,P1,2026-12-05T15:30:00+00:00,C.D. Nacional,Benfica,Benfica,4-2-3-1,Clément Lenglet,193917,CD-L,titulaire,espn
+2026-12-05T14:42:11+00:00,401885379,por.1,P1,2026-12-05T15:30:00+00:00,C.D. Nacional,Benfica,Benfica,4-2-3-1,Tomás Araújo,329691,CD-R,titulaire,espn
+2026-12-05T14:42:11+00:00,401885379,por.1,P1,2026-12-05T15:30:00+00:00,C.D. Nacional,Benfica,Benfica,4-2-3-1,Samuel Dahl,329653,LB,titulaire,espn
+2026-12-05T14:42:11+00:00,401885379,por.1,P1,2026-12-05T15:30:00+00:00,C.D. Nacional,Benfica,Benfica,4-2-3-1,Alexander Bah,265944,RB,titulaire,espn
+2026-12-05T14:42:11+00:00,401885379,por.1,P1,2026-12-05T15:30:00+00:00,C.D. Nacional,Benfica,Benfica,4-2-3-1,Claudio Echeverri,361355,AM,titulaire,espn
+2026-12-05T14:42:11+00:00,401885379,por.1,P1,2026-12-05T15:30:00+00:00,C.D. Nacional,Benfica,Benfica,4-2-3-1,João Palhinha,224144,LM,titulaire,espn
+2026-12-05T14:42:11+00:00,401885379,por.1,P1,2026-12-05T15:30:00+00:00,C.D. Nacional,Benfica,Benfica,4-2-3-1,Georgiy Sudakov,308603,RM,titulaire,espn
+2026-12-05T14:42:11+00:00,401885379,por.1,P1,2026-12-05T15:30:00+00:00,C.D. Nacional,Benfica,Benfica,4-2-3-1,Vangelis Pavlidis,220819,F,titulaire,espn
+2026-12-05T14:42:11+00:00,401885379,por.1,P1,2026-12-05T15:30:00+00:00,C.D. Nacional,Benfica,Benfica,4-2-3-1,Gianluca Prestianni,339191,AM-L,titulaire,espn
+2026-12-05T14:42:11+00:00,401885379,por.1,P1,2026-12-05T15:30:00+00:00,C.D. Nacional,Benfica,Benfica,4-2-3-1,Andreas Schjelderup,313415,AM-R,titulaire,espn
+2026-12-05T14:42:11+00:00,401885379,por.1,P1,2026-12-05T15:30:00+00:00,C.D. Nacional,Benfica,Benfica,4-2-3-1,José Neto,403878,D,remplacant,espn
+2026-12-05T14:42:11+00:00,401885379,por.1,P1,2026-12-05T15:30:00+00:00,C.D. Nacional,Benfica,Benfica,4-2-3-1,Dodi Lukébakio,229443,F,remplacant,espn
+2026-12-05T14:42:11+00:00,401885379,por.1,P1,2026-12-05T15:30:00+00:00,C.D. Nacional,Benfica,Benfica,4-2-3-1,Daniel Banjaqui,403874,D,remplacant,espn
+2026-12-05T14:42:11+00:00,401885379,por.1,P1,2026-12-05T15:30:00+00:00,C.D. Nacional,Benfica,Benfica,4-2-3-1,Anísio Cabral,403873,F,remplacant,espn
+2026-12-05T14:42:11+00:00,401885379,por.1,P1,2026-12-05T15:30:00+00:00,C.D. Nacional,Benfica,Benfica,4-2-3-1,Alessandro Circati,332081,D,remplacant,espn
+2026-12-05T14:42:11+00:00,401885379,por.1,P1,2026-12-05T15:30:00+00:00,C.D. Nacional,Benfica,Benfica,4-2-3-1,Samuel Soares,307631,G,remplacant,espn
+2026-12-05T14:42:11+00:00,401885379,por.1,P1,2026-12-05T15:30:00+00:00,C.D. Nacional,Benfica,Benfica,4-2-3-1,Jakub Kaminski,304933,F,remplacant,espn
+2026-12-05T14:42:11+00:00,401885379,por.1,P1,2026-12-05T15:30:00+00:00,C.D. Nacional,Benfica,Benfica,4-2-3-1,Souffian El Karouani,291730,D,remplacant,espn
+2026-12-05T14:42:11+00:00,401885379,por.1,P1,2026-12-05T15:30:00+00:00,C.D. Nacional,Benfica,Benfica,4-2-3-1,Rafa Silva,192421,M,remplacant,espn
+2026-12-05T14:42:11+00:00,401885379,por.1,P1,2026-12-05T15:30:00+00:00,C.D. Nacional,Benfica,Benfica,4-2-3-1,Tiago Dias Freitas,400474,M,remplacant,espn
+2026-12-05T14:42:11+00:00,401885379,por.1,P1,2026-12-05T15:30:00+00:00,C.D. Nacional,Benfica,Benfica,4-2-3-1,Fredrik Aursnes,212900,M,remplacant,espn
+2026-12-05T14:42:11+00:00,401885379,por.1,P1,2026-12-05T15:30:00+00:00,C.D. Nacional,Benfica,Benfica,4-2-3-1,Manu Silva,358451,M,remplacant,espn
