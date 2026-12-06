@@ -1,0 +1,47 @@
+collecte_le,event_id,ligue,division,coup_envoi,domicile,exterieur,equipe,formation,joueur,joueur_id,poste,statut,source
+2026-12-06T21:56:07+00:00,401937453,arg.1,ARG,2026-12-06T22:00:00+00:00,River Plate,Independiente,River Plate,4-2-3-1,Santiago Beltrán,361402,G,titulaire,espn
+2026-12-06T21:56:07+00:00,401937453,arg.1,ARG,2026-12-06T22:00:00+00:00,River Plate,Independiente,River Plate,4-2-3-1,Lautaruo Rivero,382912,CD-L,titulaire,espn
+2026-12-06T21:56:07+00:00,401937453,arg.1,ARG,2026-12-06T22:00:00+00:00,River Plate,Independiente,River Plate,4-2-3-1,Nicolás Otamendi,119289,CD-R,titulaire,espn
+2026-12-06T21:56:07+00:00,401937453,arg.1,ARG,2026-12-06T22:00:00+00:00,River Plate,Independiente,River Plate,4-2-3-1,Marcos Acuña,157557,LB,titulaire,espn
+2026-12-06T21:56:07+00:00,401937453,arg.1,ARG,2026-12-06T22:00:00+00:00,River Plate,Independiente,River Plate,4-2-3-1,Gonzalo Montiel,228262,RB,titulaire,espn
+2026-12-06T21:56:07+00:00,401937453,arg.1,ARG,2026-12-06T22:00:00+00:00,River Plate,Independiente,River Plate,4-2-3-1,Ángel Correa,195681,AM,titulaire,espn
+2026-12-06T21:56:07+00:00,401937453,arg.1,ARG,2026-12-06T22:00:00+00:00,River Plate,Independiente,River Plate,4-2-3-1,Santiago Espíndola,413765,LM,titulaire,espn
+2026-12-06T21:56:07+00:00,401937453,arg.1,ARG,2026-12-06T22:00:00+00:00,River Plate,Independiente,River Plate,4-2-3-1,Tobías Andrada,402601,RM,titulaire,espn
+2026-12-06T21:56:07+00:00,401937453,arg.1,ARG,2026-12-06T22:00:00+00:00,River Plate,Independiente,River Plate,4-2-3-1,Sebastián Driussi,195334,F,titulaire,espn
+2026-12-06T21:56:07+00:00,401937453,arg.1,ARG,2026-12-06T22:00:00+00:00,River Plate,Independiente,River Plate,4-2-3-1,Thiago Almada,277208,AM-L,titulaire,espn
+2026-12-06T21:56:07+00:00,401937453,arg.1,ARG,2026-12-06T22:00:00+00:00,River Plate,Independiente,River Plate,4-2-3-1,Tomás Galván,307332,AM-R,titulaire,espn
+2026-12-06T21:56:07+00:00,401937453,arg.1,ARG,2026-12-06T22:00:00+00:00,River Plate,Independiente,River Plate,4-2-3-1,Juan Meza,164158,M,remplacant,espn
+2026-12-06T21:56:07+00:00,401937453,arg.1,ARG,2026-12-06T22:00:00+00:00,River Plate,Independiente,River Plate,4-2-3-1,Lucas Martínez Quarta,219086,D,remplacant,espn
+2026-12-06T21:56:07+00:00,401937453,arg.1,ARG,2026-12-06T22:00:00+00:00,River Plate,Independiente,River Plate,4-2-3-1,Lautaro Pereyra,421410,F,remplacant,espn
+2026-12-06T21:56:07+00:00,401937453,arg.1,ARG,2026-12-06T22:00:00+00:00,River Plate,Independiente,River Plate,4-2-3-1,Francisco Ortega,268525,D,remplacant,espn
+2026-12-06T21:56:07+00:00,401937453,arg.1,ARG,2026-12-06T22:00:00+00:00,River Plate,Independiente,River Plate,4-2-3-1,Lucas Silva,421516,M,remplacant,espn
+2026-12-06T21:56:07+00:00,401937453,arg.1,ARG,2026-12-06T22:00:00+00:00,River Plate,Independiente,River Plate,4-2-3-1,Tobías Palacio,371487,D,remplacant,espn
+2026-12-06T21:56:07+00:00,401937453,arg.1,ARG,2026-12-06T22:00:00+00:00,River Plate,Independiente,River Plate,4-2-3-1,Lucas Beltrán,280381,M,remplacant,espn
+2026-12-06T21:56:07+00:00,401937453,arg.1,ARG,2026-12-06T22:00:00+00:00,River Plate,Independiente,River Plate,4-2-3-1,Juan Portillo,184658,D,remplacant,espn
+2026-12-06T21:56:07+00:00,401937453,arg.1,ARG,2026-12-06T22:00:00+00:00,River Plate,Independiente,River Plate,4-2-3-1,Mauro Arambarri,199775,M,remplacant,espn
+2026-12-06T21:56:07+00:00,401937453,arg.1,ARG,2026-12-06T22:00:00+00:00,River Plate,Independiente,River Plate,4-2-3-1,Rafael Borré,197052,F,remplacant,espn
+2026-12-06T21:56:07+00:00,401937453,arg.1,ARG,2026-12-06T22:00:00+00:00,River Plate,Independiente,River Plate,4-2-3-1,Ezequiel Centuríon,254324,G,remplacant,espn
+2026-12-06T21:56:07+00:00,401937453,arg.1,ARG,2026-12-06T22:00:00+00:00,River Plate,Independiente,River Plate,4-2-3-1,Giovanni González,208642,D,remplacant,espn
+2026-12-06T21:56:07+00:00,401937453,arg.1,ARG,2026-12-06T22:00:00+00:00,River Plate,Independiente,Independiente,4-2-3-1,Santiago Mele,203067,G,titulaire,espn
+2026-12-06T21:56:07+00:00,401937453,arg.1,ARG,2026-12-06T22:00:00+00:00,River Plate,Independiente,Independiente,4-2-3-1,Juan Migue Arrayago,3112633,CD-L,titulaire,espn
+2026-12-06T21:56:07+00:00,401937453,arg.1,ARG,2026-12-06T22:00:00+00:00,River Plate,Independiente,Independiente,4-2-3-1,Sebastián Valdez,236681,CD-R,titulaire,espn
+2026-12-06T21:56:07+00:00,401937453,arg.1,ARG,2026-12-06T22:00:00+00:00,River Plate,Independiente,Independiente,4-2-3-1,Nahuel Banegas,292059,LB,titulaire,espn
+2026-12-06T21:56:07+00:00,401937453,arg.1,ARG,2026-12-06T22:00:00+00:00,River Plate,Independiente,Independiente,4-2-3-1,Leonardo Godoy,187848,RB,titulaire,espn
+2026-12-06T21:56:07+00:00,401937453,arg.1,ARG,2026-12-06T22:00:00+00:00,River Plate,Independiente,Independiente,4-2-3-1,Maximiliano Meza,172539,AM,titulaire,espn
+2026-12-06T21:56:07+00:00,401937453,arg.1,ARG,2026-12-06T22:00:00+00:00,River Plate,Independiente,Independiente,4-2-3-1,Iván Marcone,127893,LM,titulaire,espn
+2026-12-06T21:56:07+00:00,401937453,arg.1,ARG,2026-12-06T22:00:00+00:00,River Plate,Independiente,Independiente,4-2-3-1,Mateo Pérez,317219,RM,titulaire,espn
+2026-12-06T21:56:07+00:00,401937453,arg.1,ARG,2026-12-06T22:00:00+00:00,River Plate,Independiente,Independiente,4-2-3-1,Felipe Tempone,420706,F,titulaire,espn
+2026-12-06T21:56:07+00:00,401937453,arg.1,ARG,2026-12-06T22:00:00+00:00,River Plate,Independiente,Independiente,4-2-3-1,Josias Palais,414360,AM-L,titulaire,espn
+2026-12-06T21:56:07+00:00,401937453,arg.1,ARG,2026-12-06T22:00:00+00:00,River Plate,Independiente,Independiente,4-2-3-1,Santiago Montiel,307331,AM-R,titulaire,espn
+2026-12-06T21:56:07+00:00,401937453,arg.1,ARG,2026-12-06T22:00:00+00:00,River Plate,Independiente,Independiente,4-2-3-1,Horacio Junco,407282,F,remplacant,espn
+2026-12-06T21:56:07+00:00,401937453,arg.1,ARG,2026-12-06T22:00:00+00:00,River Plate,Independiente,Independiente,4-2-3-1,Iván Morales,242437,G,remplacant,espn
+2026-12-06T21:56:07+00:00,401937453,arg.1,ARG,2026-12-06T22:00:00+00:00,River Plate,Independiente,Independiente,4-2-3-1,Ruben Martinez,361260,M,remplacant,espn
+2026-12-06T21:56:07+00:00,401937453,arg.1,ARG,2026-12-06T22:00:00+00:00,River Plate,Independiente,Independiente,4-2-3-1,Lautaro Millán,384667,M,remplacant,espn
+2026-12-06T21:56:07+00:00,401937453,arg.1,ARG,2026-12-06T22:00:00+00:00,River Plate,Independiente,Independiente,4-2-3-1,Tomás Parmo,379664,M,remplacant,espn
+2026-12-06T21:56:07+00:00,401937453,arg.1,ARG,2026-12-06T22:00:00+00:00,River Plate,Independiente,Independiente,4-2-3-1,Matías Abaldo,359827,F,remplacant,espn
+2026-12-06T21:56:07+00:00,401937453,arg.1,ARG,2026-12-06T22:00:00+00:00,River Plate,Independiente,Independiente,4-2-3-1,Juan Fedorco,293381,D,remplacant,espn
+2026-12-06T21:56:07+00:00,401937453,arg.1,ARG,2026-12-06T22:00:00+00:00,River Plate,Independiente,Independiente,4-2-3-1,Facundo Lionel Cruz,3112632,M,remplacant,espn
+2026-12-06T21:56:07+00:00,401937453,arg.1,ARG,2026-12-06T22:00:00+00:00,River Plate,Independiente,Independiente,4-2-3-1,Facundo Zabala,310003,D,remplacant,espn
+2026-12-06T21:56:07+00:00,401937453,arg.1,ARG,2026-12-06T22:00:00+00:00,River Plate,Independiente,Independiente,4-2-3-1,Franco Calderon,285042,D,remplacant,espn
+2026-12-06T21:56:07+00:00,401937453,arg.1,ARG,2026-12-06T22:00:00+00:00,River Plate,Independiente,Independiente,4-2-3-1,Luciano Cabral,158304,M,remplacant,espn
+2026-12-06T21:56:07+00:00,401937453,arg.1,ARG,2026-12-06T22:00:00+00:00,River Plate,Independiente,Independiente,4-2-3-1,Rodrigo Rey,154747,G,remplacant,espn
