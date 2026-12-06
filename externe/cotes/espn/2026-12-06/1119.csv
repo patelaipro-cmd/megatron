@@ -1,0 +1,2 @@
+collecte_le,source,bookmaker,type_ligne,division,coup_envoi,domicile,exterieur,evenement_id,cote_H,cote_D,cote_A,minutes_avant,horizon,url,sha256_brut,marche
+2026-12-06T11:19:00+00:00,espn,DraftKings,courante,I1,2026-12-06T11:30+00:00,Genoa,Torino,401875017,2.2,2.95,3.5,11.0,T-5,https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261206,11ced8491ac2ad3d485032e85a4bd3b0990d50d4443a948708de891bb265111f,1X2
