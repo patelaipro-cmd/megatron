@@ -1,0 +1,246 @@
+collecte_le,event_id,ligue,division,coup_envoi,domicile,exterieur,equipe,formation,joueur,joueur_id,poste,statut,source
+2026-12-06T14:41:54+00:00,401882785,esp.1,SP1,2026-12-06T15:15:00+00:00,Athletic Club,Real Madrid,Athletic Club,4-2-3-1,Unai Simón,222375,G,titulaire,espn
+2026-12-06T14:41:54+00:00,401882785,esp.1,SP1,2026-12-06T15:15:00+00:00,Athletic Club,Real Madrid,Athletic Club,4-2-3-1,Hugo Rincón,362572,D,titulaire,espn
+2026-12-06T14:41:54+00:00,401882785,esp.1,SP1,2026-12-06T15:15:00+00:00,Athletic Club,Real Madrid,Athletic Club,4-2-3-1,Aymeric Laporte,159317,D,titulaire,espn
+2026-12-06T14:41:54+00:00,401882785,esp.1,SP1,2026-12-06T15:15:00+00:00,Athletic Club,Real Madrid,Athletic Club,4-2-3-1,Aitor Paredes,308254,D,titulaire,espn
+2026-12-06T14:41:54+00:00,401882785,esp.1,SP1,2026-12-06T15:15:00+00:00,Athletic Club,Real Madrid,Athletic Club,4-2-3-1,Yuri Berchiche,133768,D,titulaire,espn
+2026-12-06T14:41:54+00:00,401882785,esp.1,SP1,2026-12-06T15:15:00+00:00,Athletic Club,Real Madrid,Athletic Club,4-2-3-1,Oihan Sancet,291616,M,titulaire,espn
+2026-12-06T14:41:54+00:00,401882785,esp.1,SP1,2026-12-06T15:15:00+00:00,Athletic Club,Real Madrid,Athletic Club,4-2-3-1,Beñat Gerenabarrena,388803,M,titulaire,espn
+2026-12-06T14:41:54+00:00,401882785,esp.1,SP1,2026-12-06T15:15:00+00:00,Athletic Club,Real Madrid,Athletic Club,4-2-3-1,Nico Williams,312146,M,titulaire,espn
+2026-12-06T14:41:54+00:00,401882785,esp.1,SP1,2026-12-06T15:15:00+00:00,Athletic Club,Real Madrid,Athletic Club,4-2-3-1,Peio Canales,388805,M,titulaire,espn
+2026-12-06T14:41:54+00:00,401882785,esp.1,SP1,2026-12-06T15:15:00+00:00,Athletic Club,Real Madrid,Athletic Club,4-2-3-1,Álex Berenguer,209579,M,titulaire,espn
+2026-12-06T14:41:54+00:00,401882785,esp.1,SP1,2026-12-06T15:15:00+00:00,Athletic Club,Real Madrid,Athletic Club,4-2-3-1,Iñaki Williams,214412,F,titulaire,espn
+2026-12-06T14:41:54+00:00,401882785,esp.1,SP1,2026-12-06T15:15:00+00:00,Athletic Club,Real Madrid,Athletic Club,4-2-3-1,Beñat Larrea Martín,3122618,D,remplacant,espn
+2026-12-06T14:41:54+00:00,401882785,esp.1,SP1,2026-12-06T15:15:00+00:00,Athletic Club,Real Madrid,Athletic Club,4-2-3-1,Beñat Prados,318785,M,remplacant,espn
+2026-12-06T14:41:54+00:00,401882785,esp.1,SP1,2026-12-06T15:15:00+00:00,Athletic Club,Real Madrid,Athletic Club,4-2-3-1,Yeray,217225,D,remplacant,espn
+2026-12-06T14:41:54+00:00,401882785,esp.1,SP1,2026-12-06T15:15:00+00:00,Athletic Club,Real Madrid,Athletic Club,4-2-3-1,Nico Serrano,323971,F,remplacant,espn
+2026-12-06T14:41:54+00:00,401882785,esp.1,SP1,2026-12-06T15:15:00+00:00,Athletic Club,Real Madrid,Athletic Club,4-2-3-1,Robert Navarro,276996,M,remplacant,espn
+2026-12-06T14:41:54+00:00,401882785,esp.1,SP1,2026-12-06T15:15:00+00:00,Athletic Club,Real Madrid,Athletic Club,4-2-3-1,Jesús Vizcay Hurtado,3106512,F,remplacant,espn
+2026-12-06T14:41:54+00:00,401882785,esp.1,SP1,2026-12-06T15:15:00+00:00,Athletic Club,Real Madrid,Athletic Club,4-2-3-1,Mikel Jauregizar,377792,M,remplacant,espn
+2026-12-06T14:41:54+00:00,401882785,esp.1,SP1,2026-12-06T15:15:00+00:00,Athletic Club,Real Madrid,Athletic Club,4-2-3-1,Álex Padilla,347411,G,remplacant,espn
+2026-12-06T14:41:54+00:00,401882785,esp.1,SP1,2026-12-06T15:15:00+00:00,Athletic Club,Real Madrid,Athletic Club,4-2-3-1,Álvaro Djaló,347033,F,remplacant,espn
+2026-12-06T14:41:54+00:00,401882785,esp.1,SP1,2026-12-06T15:15:00+00:00,Athletic Club,Real Madrid,Athletic Club,4-2-3-1,Johaneko Louis Jean,333214,D,remplacant,espn
+2026-12-06T14:41:54+00:00,401882785,esp.1,SP1,2026-12-06T15:15:00+00:00,Athletic Club,Real Madrid,Athletic Club,4-2-3-1,Alejandro Rego,403371,M,remplacant,espn
+2026-12-06T14:41:54+00:00,401882785,esp.1,SP1,2026-12-06T15:15:00+00:00,Athletic Club,Real Madrid,Athletic Club,4-2-3-1,Jesús Areso,300876,D,remplacant,espn
+2026-12-06T14:41:54+00:00,401882785,esp.1,SP1,2026-12-06T15:15:00+00:00,Athletic Club,Real Madrid,Real Madrid,4-2-3-1,Thibaut Courtois,134283,G,titulaire,espn
+2026-12-06T14:41:54+00:00,401882785,esp.1,SP1,2026-12-06T15:15:00+00:00,Athletic Club,Real Madrid,Real Madrid,4-2-3-1,Marc Cucurella,259910,D,titulaire,espn
+2026-12-06T14:41:54+00:00,401882785,esp.1,SP1,2026-12-06T15:15:00+00:00,Athletic Club,Real Madrid,Real Madrid,4-2-3-1,Federico Valverde,235818,D,titulaire,espn
+2026-12-06T14:41:54+00:00,401882785,esp.1,SP1,2026-12-06T15:15:00+00:00,Athletic Club,Real Madrid,Real Madrid,4-2-3-1,Dean Huijsen,356000,D,titulaire,espn
+2026-12-06T14:41:54+00:00,401882785,esp.1,SP1,2026-12-06T15:15:00+00:00,Athletic Club,Real Madrid,Real Madrid,4-2-3-1,Antonio Rüdiger,169438,D,titulaire,espn
+2026-12-06T14:41:54+00:00,401882785,esp.1,SP1,2026-12-06T15:15:00+00:00,Athletic Club,Real Madrid,Real Madrid,4-2-3-1,Arda Güler,310452,M,titulaire,espn
+2026-12-06T14:41:54+00:00,401882785,esp.1,SP1,2026-12-06T15:15:00+00:00,Athletic Club,Real Madrid,Real Madrid,4-2-3-1,Yan Diomande,402479,M,titulaire,espn
+2026-12-06T14:41:54+00:00,401882785,esp.1,SP1,2026-12-06T15:15:00+00:00,Athletic Club,Real Madrid,Real Madrid,4-2-3-1,Jude Bellingham,291281,M,titulaire,espn
+2026-12-06T14:41:54+00:00,401882785,esp.1,SP1,2026-12-06T15:15:00+00:00,Athletic Club,Real Madrid,Real Madrid,4-2-3-1,Aurélien Tchouaméni,265919,M,titulaire,espn
+2026-12-06T14:41:54+00:00,401882785,esp.1,SP1,2026-12-06T15:15:00+00:00,Athletic Club,Real Madrid,Real Madrid,4-2-3-1,Eduardo Camavinga,285150,M,titulaire,espn
+2026-12-06T14:41:54+00:00,401882785,esp.1,SP1,2026-12-06T15:15:00+00:00,Athletic Club,Real Madrid,Real Madrid,4-2-3-1,Vinícius Júnior,252107,F,titulaire,espn
+2026-12-06T14:41:54+00:00,401882785,esp.1,SP1,2026-12-06T15:15:00+00:00,Athletic Club,Real Madrid,Real Madrid,4-2-3-1,Éder Militão,228402,D,remplacant,espn
+2026-12-06T14:41:54+00:00,401882785,esp.1,SP1,2026-12-06T15:15:00+00:00,Athletic Club,Real Madrid,Real Madrid,4-2-3-1,Endrick,346612,F,remplacant,espn
+2026-12-06T14:41:54+00:00,401882785,esp.1,SP1,2026-12-06T15:15:00+00:00,Athletic Club,Real Madrid,Real Madrid,4-2-3-1,Kylian Mbappé,231388,F,remplacant,espn
+2026-12-06T14:41:54+00:00,401882785,esp.1,SP1,2026-12-06T15:15:00+00:00,Athletic Club,Real Madrid,Real Madrid,4-2-3-1,Álvaro Carreras,310637,D,remplacant,espn
+2026-12-06T14:41:54+00:00,401882785,esp.1,SP1,2026-12-06T15:15:00+00:00,Athletic Club,Real Madrid,Real Madrid,4-2-3-1,Andriy Lunin,257237,G,remplacant,espn
+2026-12-06T14:41:54+00:00,401882785,esp.1,SP1,2026-12-06T15:15:00+00:00,Athletic Club,Real Madrid,Real Madrid,4-2-3-1,Trent Alexander-Arnold,223532,D,remplacant,espn
+2026-12-06T14:41:54+00:00,401882785,esp.1,SP1,2026-12-06T15:15:00+00:00,Athletic Club,Real Madrid,Real Madrid,4-2-3-1,Ferland Mendy,217475,D,remplacant,espn
+2026-12-06T14:41:54+00:00,401882785,esp.1,SP1,2026-12-06T15:15:00+00:00,Athletic Club,Real Madrid,Real Madrid,4-2-3-1,Brahim Díaz,246532,M,remplacant,espn
+2026-12-06T14:41:54+00:00,401882785,esp.1,SP1,2026-12-06T15:15:00+00:00,Athletic Club,Real Madrid,Real Madrid,4-2-3-1,Bernardo Silva,199833,M,remplacant,espn
+2026-12-06T14:41:54+00:00,401882785,esp.1,SP1,2026-12-06T15:15:00+00:00,Athletic Club,Real Madrid,Real Madrid,4-2-3-1,Denzel Dumfries,213248,D,remplacant,espn
+2026-12-06T14:41:54+00:00,401882785,esp.1,SP1,2026-12-06T15:15:00+00:00,Athletic Club,Real Madrid,Real Madrid,4-2-3-1,Thiago Pitarch,409019,M,remplacant,espn
+2026-12-06T14:41:54+00:00,401882785,esp.1,SP1,2026-12-06T15:15:00+00:00,Athletic Club,Real Madrid,Real Madrid,4-2-3-1,Carlos Espí,380286,F,remplacant,espn
+2026-12-06T14:41:54+00:00,401883099,esp.2,SP2,2026-12-06T15:15:00+00:00,Castellón,Almería,Castellón,4-4-2,Romain Matthys,290546,G,titulaire,espn
+2026-12-06T14:41:54+00:00,401883099,esp.2,SP2,2026-12-06T15:15:00+00:00,Castellón,Almería,Castellón,4-4-2,Agustín Sienra,303324,CD-L,titulaire,espn
+2026-12-06T14:41:54+00:00,401883099,esp.2,SP2,2026-12-06T15:15:00+00:00,Castellón,Almería,Castellón,4-4-2,Alberto,192132,CD-R,titulaire,espn
+2026-12-06T14:41:54+00:00,401883099,esp.2,SP2,2026-12-06T15:15:00+00:00,Castellón,Almería,Castellón,4-4-2,Iñigo Córdoba,227414,LB,titulaire,espn
+2026-12-06T14:41:54+00:00,401883099,esp.2,SP2,2026-12-06T15:15:00+00:00,Castellón,Almería,Castellón,4-4-2,Jeremy Mellot,289894,RB,titulaire,espn
+2026-12-06T14:41:54+00:00,401883099,esp.2,SP2,2026-12-06T15:15:00+00:00,Castellón,Almería,Castellón,4-4-2,Diego Hernández Barriuso,261186,CM-L,titulaire,espn
+2026-12-06T14:41:54+00:00,401883099,esp.2,SP2,2026-12-06T15:15:00+00:00,Castellón,Almería,Castellón,4-4-2,Matías Orozco,405713,CM-R,titulaire,espn
+2026-12-06T14:41:54+00:00,401883099,esp.2,SP2,2026-12-06T15:15:00+00:00,Castellón,Almería,Castellón,4-4-2,Adam Jakobsen,274984,LM,titulaire,espn
+2026-12-06T14:41:54+00:00,401883099,esp.2,SP2,2026-12-06T15:15:00+00:00,Castellón,Almería,Castellón,4-4-2,Juanjo,251935,RM,titulaire,espn
+2026-12-06T14:41:54+00:00,401883099,esp.2,SP2,2026-12-06T15:15:00+00:00,Castellón,Almería,Castellón,4-4-2,Ousmane Camara,412188,CF-L,titulaire,espn
+2026-12-06T14:41:54+00:00,401883099,esp.2,SP2,2026-12-06T15:15:00+00:00,Castellón,Almería,Castellón,4-4-2,Israel Suero,278015,CF-R,titulaire,espn
+2026-12-06T14:41:54+00:00,401883099,esp.2,SP2,2026-12-06T15:15:00+00:00,Castellón,Almería,Castellón,4-4-2,Federico Ceccherini,153315,D,remplacant,espn
+2026-12-06T14:41:54+00:00,401883099,esp.2,SP2,2026-12-06T15:15:00+00:00,Castellón,Almería,Castellón,4-4-2,Antonio Gala,89223,M,remplacant,espn
+2026-12-06T14:41:54+00:00,401883099,esp.2,SP2,2026-12-06T15:15:00+00:00,Castellón,Almería,Castellón,4-4-2,Amir Saipi,288729,G,remplacant,espn
+2026-12-06T14:41:54+00:00,401883099,esp.2,SP2,2026-12-06T15:15:00+00:00,Castellón,Almería,Castellón,4-4-2,Hamza Bellari,401594,F,remplacant,espn
+2026-12-06T14:41:54+00:00,401883099,esp.2,SP2,2026-12-06T15:15:00+00:00,Castellón,Almería,Castellón,4-4-2,Martín Conde,354041,D,remplacant,espn
+2026-12-06T14:41:54+00:00,401883099,esp.2,SP2,2026-12-06T15:15:00+00:00,Castellón,Almería,Castellón,4-4-2,Álvaro Martín,331546,M,remplacant,espn
+2026-12-06T14:41:54+00:00,401883099,esp.2,SP2,2026-12-06T15:15:00+00:00,Castellón,Almería,Castellón,4-4-2,Raúl Sánchez,264285,F,remplacant,espn
+2026-12-06T14:41:54+00:00,401883099,esp.2,SP2,2026-12-06T15:15:00+00:00,Castellón,Almería,Castellón,4-4-2,Varo,311793,F,remplacant,espn
+2026-12-06T14:41:54+00:00,401883099,esp.2,SP2,2026-12-06T15:15:00+00:00,Castellón,Almería,Castellón,4-4-2,Lucas Alcázar,388057,D,remplacant,espn
+2026-12-06T14:41:54+00:00,401883099,esp.2,SP2,2026-12-06T15:15:00+00:00,Castellón,Almería,Castellón,4-4-2,Ilias Kostis,355900,D,remplacant,espn
+2026-12-06T14:41:54+00:00,401883099,esp.2,SP2,2026-12-06T15:15:00+00:00,Castellón,Almería,Castellón,4-4-2,David,297042,F,remplacant,espn
+2026-12-06T14:41:54+00:00,401883099,esp.2,SP2,2026-12-06T15:15:00+00:00,Castellón,Almería,Castellón,4-4-2,Jari Vlak,272720,M,remplacant,espn
+2026-12-06T14:41:54+00:00,401883099,esp.2,SP2,2026-12-06T15:15:00+00:00,Castellón,Almería,Almería,4-2-3-1,Andrés Fernández,87897,G,titulaire,espn
+2026-12-06T14:41:54+00:00,401883099,esp.2,SP2,2026-12-06T15:15:00+00:00,Castellón,Almería,Almería,4-2-3-1,Federico Bonini,283833,CD-L,titulaire,espn
+2026-12-06T14:41:54+00:00,401883099,esp.2,SP2,2026-12-06T15:15:00+00:00,Castellón,Almería,Almería,4-2-3-1,Chumi,268439,CD-R,titulaire,espn
+2026-12-06T14:41:54+00:00,401883099,esp.2,SP2,2026-12-06T15:15:00+00:00,Castellón,Almería,Almería,4-2-3-1,Leonardo Lelo,344843,LB,titulaire,espn
+2026-12-06T14:41:54+00:00,401883099,esp.2,SP2,2026-12-06T15:15:00+00:00,Castellón,Almería,Almería,4-2-3-1,Marcos Luna Marcos Ruiz,347438,RB,titulaire,espn
+2026-12-06T14:41:54+00:00,401883099,esp.2,SP2,2026-12-06T15:15:00+00:00,Castellón,Almería,Almería,4-2-3-1,Sergio Arribas,307917,AM,titulaire,espn
+2026-12-06T14:41:54+00:00,401883099,esp.2,SP2,2026-12-06T15:15:00+00:00,Castellón,Almería,Almería,4-2-3-1,Stefan Dzodic,389437,LM,titulaire,espn
+2026-12-06T14:41:54+00:00,401883099,esp.2,SP2,2026-12-06T15:15:00+00:00,Castellón,Almería,Almería,4-2-3-1,Mikel Vesga,222373,RM,titulaire,espn
+2026-12-06T14:41:54+00:00,401883099,esp.2,SP2,2026-12-06T15:15:00+00:00,Castellón,Almería,Almería,4-2-3-1,Miguel de la Fuente,277717,F,titulaire,espn
+2026-12-06T14:41:54+00:00,401883099,esp.2,SP2,2026-12-06T15:15:00+00:00,Castellón,Almería,Almería,4-2-3-1,Brian Cipenga,352285,AM-L,titulaire,espn
+2026-12-06T14:41:54+00:00,401883099,esp.2,SP2,2026-12-06T15:15:00+00:00,Castellón,Almería,Almería,4-2-3-1,Quim Junyent,376425,AM-R,titulaire,espn
+2026-12-06T14:41:54+00:00,401883099,esp.2,SP2,2026-12-06T15:15:00+00:00,Castellón,Almería,Almería,4-2-3-1,Fernando Martínez,161896,G,remplacant,espn
+2026-12-06T14:41:54+00:00,401883099,esp.2,SP2,2026-12-06T15:15:00+00:00,Castellón,Almería,Almería,4-2-3-1,Daijiro Chirino,297291,D,remplacant,espn
+2026-12-06T14:41:54+00:00,401883099,esp.2,SP2,2026-12-06T15:15:00+00:00,Castellón,Almería,Almería,4-2-3-1,Álex Sola,286167,F,remplacant,espn
+2026-12-06T14:41:54+00:00,401883099,esp.2,SP2,2026-12-06T15:15:00+00:00,Castellón,Almería,Almería,4-2-3-1,Álex Muñoz,178896,D,remplacant,espn
+2026-12-06T14:41:54+00:00,401883099,esp.2,SP2,2026-12-06T15:15:00+00:00,Castellón,Almería,Almería,4-2-3-1,Adri Embarba,193130,F,remplacant,espn
+2026-12-06T14:41:54+00:00,401883099,esp.2,SP2,2026-12-06T15:15:00+00:00,Castellón,Almería,Almería,4-2-3-1,Áron Yaakobishvili,377529,G,remplacant,espn
+2026-12-06T14:41:54+00:00,401883099,esp.2,SP2,2026-12-06T15:15:00+00:00,Castellón,Almería,Almería,4-2-3-1,Thalys,361458,F,remplacant,espn
+2026-12-06T14:41:54+00:00,401883099,esp.2,SP2,2026-12-06T15:15:00+00:00,Castellón,Almería,Almería,4-2-3-1,Nicolás Melamed,290565,M,remplacant,espn
+2026-12-06T14:41:54+00:00,401883099,esp.2,SP2,2026-12-06T15:15:00+00:00,Castellón,Almería,Almería,4-2-3-1,Javi Muñoz,214275,M,remplacant,espn
+2026-12-06T14:41:54+00:00,401883099,esp.2,SP2,2026-12-06T15:15:00+00:00,Castellón,Almería,Almería,4-2-3-1,Léo Baptistão,175010,F,remplacant,espn
+2026-12-06T14:41:54+00:00,401883099,esp.2,SP2,2026-12-06T15:15:00+00:00,Castellón,Almería,Almería,4-2-3-1,Jon Morcillo,306578,F,remplacant,espn
+2026-12-06T14:41:54+00:00,401883099,esp.2,SP2,2026-12-06T15:15:00+00:00,Castellón,Almería,Almería,4-2-3-1,Guilherme Borges Guedes,324005,M,remplacant,espn
+2026-12-06T14:41:54+00:00,401885383,por.1,P1,2026-12-06T15:30:00+00:00,Estrela,Gil Vicente,Estrela,4-2-3-1,Leo Linck,310822,G,titulaire,espn
+2026-12-06T14:41:54+00:00,401885383,por.1,P1,2026-12-06T15:30:00+00:00,Estrela,Gil Vicente,Estrela,4-2-3-1,Stefan Lekovic,342146,D,titulaire,espn
+2026-12-06T14:41:54+00:00,401885383,por.1,P1,2026-12-06T15:30:00+00:00,Estrela,Gil Vicente,Estrela,4-2-3-1,Luan Patrick,297764,D,titulaire,espn
+2026-12-06T14:41:54+00:00,401885383,por.1,P1,2026-12-06T15:30:00+00:00,Estrela,Gil Vicente,Estrela,4-2-3-1,Bernardo Schappo,303631,D,titulaire,espn
+2026-12-06T14:41:54+00:00,401885383,por.1,P1,2026-12-06T15:30:00+00:00,Estrela,Gil Vicente,Estrela,4-2-3-1,Lucas Mincarelli,367924,D,titulaire,espn
+2026-12-06T14:41:54+00:00,401885383,por.1,P1,2026-12-06T15:30:00+00:00,Estrela,Gil Vicente,Estrela,4-2-3-1,Alisson Souza,399173,M,titulaire,espn
+2026-12-06T14:41:54+00:00,401885383,por.1,P1,2026-12-06T15:30:00+00:00,Estrela,Gil Vicente,Estrela,4-2-3-1,Kevin Höög Jansson,364988,M,titulaire,espn
+2026-12-06T14:41:54+00:00,401885383,por.1,P1,2026-12-06T15:30:00+00:00,Estrela,Gil Vicente,Estrela,4-2-3-1,Joan Jordán,208850,M,titulaire,espn
+2026-12-06T14:41:54+00:00,401885383,por.1,P1,2026-12-06T15:30:00+00:00,Estrela,Gil Vicente,Estrela,4-2-3-1,Ianis Stoica,267578,M,titulaire,espn
+2026-12-06T14:41:54+00:00,401885383,por.1,P1,2026-12-06T15:30:00+00:00,Estrela,Gil Vicente,Estrela,4-2-3-1,Lovro Zvonarek,346760,M,titulaire,espn
+2026-12-06T14:41:54+00:00,401885383,por.1,P1,2026-12-06T15:30:00+00:00,Estrela,Gil Vicente,Estrela,4-2-3-1,Leandro Antonetti,332252,F,titulaire,espn
+2026-12-06T14:41:54+00:00,401885383,por.1,P1,2026-12-06T15:30:00+00:00,Estrela,Gil Vicente,Estrela,4-2-3-1,Rafa Soares,219663,D,remplacant,espn
+2026-12-06T14:41:54+00:00,401885383,por.1,P1,2026-12-06T15:30:00+00:00,Estrela,Gil Vicente,Estrela,4-2-3-1,Santiago Serra,403376,M,remplacant,espn
+2026-12-06T14:41:54+00:00,401885383,por.1,P1,2026-12-06T15:30:00+00:00,Estrela,Gil Vicente,Estrela,4-2-3-1,Rodrigo Dudok,380121,F,remplacant,espn
+2026-12-06T14:41:54+00:00,401885383,por.1,P1,2026-12-06T15:30:00+00:00,Estrela,Gil Vicente,Estrela,4-2-3-1,David Grilo,373606,G,remplacant,espn
+2026-12-06T14:41:54+00:00,401885383,por.1,P1,2026-12-06T15:30:00+00:00,Estrela,Gil Vicente,Estrela,4-2-3-1,Emerson Vanga,409905,M,remplacant,espn
+2026-12-06T14:41:54+00:00,401885383,por.1,P1,2026-12-06T15:30:00+00:00,Estrela,Gil Vicente,Estrela,4-2-3-1,Diogo Pinto,362113,G,remplacant,espn
+2026-12-06T14:41:54+00:00,401885383,por.1,P1,2026-12-06T15:30:00+00:00,Estrela,Gil Vicente,Estrela,4-2-3-1,Tom Moustier,340086,M,remplacant,espn
+2026-12-06T14:41:54+00:00,401885383,por.1,P1,2026-12-06T15:30:00+00:00,Estrela,Gil Vicente,Estrela,4-2-3-1,Eddy Doué,418107,M,remplacant,espn
+2026-12-06T14:41:54+00:00,401885383,por.1,P1,2026-12-06T15:30:00+00:00,Estrela,Gil Vicente,Estrela,4-2-3-1,Robinho,357717,M,remplacant,espn
+2026-12-06T14:41:54+00:00,401885383,por.1,P1,2026-12-06T15:30:00+00:00,Estrela,Gil Vicente,Estrela,4-2-3-1,Atanas Chernev,338229,D,remplacant,espn
+2026-12-06T14:41:54+00:00,401885383,por.1,P1,2026-12-06T15:30:00+00:00,Estrela,Gil Vicente,Estrela,4-2-3-1,Henrique Poniewas,418460,F,remplacant,espn
+2026-12-06T14:41:54+00:00,401885383,por.1,P1,2026-12-06T15:30:00+00:00,Estrela,Gil Vicente,Gil Vicente,4-2-3-1,Lucão,266667,G,titulaire,espn
+2026-12-06T14:41:54+00:00,401885383,por.1,P1,2026-12-06T15:30:00+00:00,Estrela,Gil Vicente,Gil Vicente,4-2-3-1,Buatu,183070,D,titulaire,espn
+2026-12-06T14:41:54+00:00,401885383,por.1,P1,2026-12-06T15:30:00+00:00,Estrela,Gil Vicente,Gil Vicente,4-2-3-1,Ricardo Esgaio,169400,D,titulaire,espn
+2026-12-06T14:41:54+00:00,401885383,por.1,P1,2026-12-06T15:30:00+00:00,Estrela,Gil Vicente,Gil Vicente,4-2-3-1,Antonio Espigares,354375,D,titulaire,espn
+2026-12-06T14:41:54+00:00,401885383,por.1,P1,2026-12-06T15:30:00+00:00,Estrela,Gil Vicente,Gil Vicente,4-2-3-1,David Moreira,402224,D,titulaire,espn
+2026-12-06T14:41:54+00:00,401885383,por.1,P1,2026-12-06T15:30:00+00:00,Estrela,Gil Vicente,Gil Vicente,4-2-3-1,Santi García,332042,M,titulaire,espn
+2026-12-06T14:41:54+00:00,401885383,por.1,P1,2026-12-06T15:30:00+00:00,Estrela,Gil Vicente,Gil Vicente,4-2-3-1,Gil Martins,405552,M,titulaire,espn
+2026-12-06T14:41:54+00:00,401885383,por.1,P1,2026-12-06T15:30:00+00:00,Estrela,Gil Vicente,Gil Vicente,4-2-3-1,Murilo,172285,M,titulaire,espn
+2026-12-06T14:41:54+00:00,401885383,por.1,P1,2026-12-06T15:30:00+00:00,Estrela,Gil Vicente,Gil Vicente,4-2-3-1,Andreas Lausen,3100746,M,titulaire,espn
+2026-12-06T14:41:54+00:00,401885383,por.1,P1,2026-12-06T15:30:00+00:00,Estrela,Gil Vicente,Gil Vicente,4-2-3-1,Diogo Prioste,364640,M,titulaire,espn
+2026-12-06T14:41:54+00:00,401885383,por.1,P1,2026-12-06T15:30:00+00:00,Estrela,Gil Vicente,Gil Vicente,4-2-3-1,Walace França,382870,F,titulaire,espn
+2026-12-06T14:41:54+00:00,401885383,por.1,P1,2026-12-06T15:30:00+00:00,Estrela,Gil Vicente,Gil Vicente,4-2-3-1,Hector Hernández,123865,F,remplacant,espn
+2026-12-06T14:41:54+00:00,401885383,por.1,P1,2026-12-06T15:30:00+00:00,Estrela,Gil Vicente,Gil Vicente,4-2-3-1,Martín Fernández,358927,M,remplacant,espn
+2026-12-06T14:41:54+00:00,401885383,por.1,P1,2026-12-06T15:30:00+00:00,Estrela,Gil Vicente,Gil Vicente,4-2-3-1,Agustín Moreira,407341,F,remplacant,espn
+2026-12-06T14:41:54+00:00,401885383,por.1,P1,2026-12-06T15:30:00+00:00,Estrela,Gil Vicente,Gil Vicente,4-2-3-1,José Silva,400593,D,remplacant,espn
+2026-12-06T14:41:54+00:00,401885383,por.1,P1,2026-12-06T15:30:00+00:00,Estrela,Gil Vicente,Gil Vicente,4-2-3-1,Mohamed Kaba,223292,F,remplacant,espn
+2026-12-06T14:41:54+00:00,401885383,por.1,P1,2026-12-06T15:30:00+00:00,Estrela,Gil Vicente,Gil Vicente,4-2-3-1,Mohamed Bamba,345529,F,remplacant,espn
+2026-12-06T14:41:54+00:00,401885383,por.1,P1,2026-12-06T15:30:00+00:00,Estrela,Gil Vicente,Gil Vicente,4-2-3-1,Joelson Mendes,303866,F,remplacant,espn
+2026-12-06T14:41:54+00:00,401885383,por.1,P1,2026-12-06T15:30:00+00:00,Estrela,Gil Vicente,Gil Vicente,4-2-3-1,Zé Carlos,338296,M,remplacant,espn
+2026-12-06T14:41:54+00:00,401885383,por.1,P1,2026-12-06T15:30:00+00:00,Estrela,Gil Vicente,Gil Vicente,4-2-3-1,Guilherme Gomes,379497,M,remplacant,espn
+2026-12-06T14:41:54+00:00,401885383,por.1,P1,2026-12-06T15:30:00+00:00,Estrela,Gil Vicente,Gil Vicente,4-2-3-1,Weverson,266675,D,remplacant,espn
+2026-12-06T14:41:54+00:00,401885383,por.1,P1,2026-12-06T15:30:00+00:00,Estrela,Gil Vicente,Gil Vicente,4-2-3-1,Samuel Portugal,202301,G,remplacant,espn
+2026-12-06T14:41:54+00:00,401885383,por.1,P1,2026-12-06T15:30:00+00:00,Estrela,Gil Vicente,Gil Vicente,4-2-3-1,Tidjany Touré,358444,F,remplacant,espn
+2026-12-06T14:41:54+00:00,401885378,por.1,P1,2026-12-06T15:30:00+00:00,Rio Ave,Casa Pia,Rio Ave,5-4-1,Ennio van der Gouw,298877,G,titulaire,espn
+2026-12-06T14:41:54+00:00,401885378,por.1,P1,2026-12-06T15:30:00+00:00,Rio Ave,Casa Pia,Rio Ave,5-4-1,Julien Lomboto,360362,CD,titulaire,espn
+2026-12-06T14:41:54+00:00,401885378,por.1,P1,2026-12-06T15:30:00+00:00,Rio Ave,Casa Pia,Rio Ave,5-4-1,Andreas Ntoi,325226,CD-L,titulaire,espn
+2026-12-06T14:41:54+00:00,401885378,por.1,P1,2026-12-06T15:30:00+00:00,Rio Ave,Casa Pia,Rio Ave,5-4-1,Georgios Liavas,278788,CD-R,titulaire,espn
+2026-12-06T14:41:54+00:00,401885378,por.1,P1,2026-12-06T15:30:00+00:00,Rio Ave,Casa Pia,Rio Ave,5-4-1,Nelson Abbey,306864,LB,titulaire,espn
+2026-12-06T14:41:54+00:00,401885378,por.1,P1,2026-12-06T15:30:00+00:00,Rio Ave,Casa Pia,Rio Ave,5-4-1,Francisco Petrasso,358393,RB,titulaire,espn
+2026-12-06T14:41:54+00:00,401885378,por.1,P1,2026-12-06T15:30:00+00:00,Rio Ave,Casa Pia,Rio Ave,5-4-1,Ryan Guilherme,314907,CM-L,titulaire,espn
+2026-12-06T14:41:54+00:00,401885378,por.1,P1,2026-12-06T15:30:00+00:00,Rio Ave,Casa Pia,Rio Ave,5-4-1,Diogo Nascimento,365808,CM-R,titulaire,espn
+2026-12-06T14:41:54+00:00,401885378,por.1,P1,2026-12-06T15:30:00+00:00,Rio Ave,Casa Pia,Rio Ave,5-4-1,Diogo Bezerra,335153,LM,titulaire,espn
+2026-12-06T14:41:54+00:00,401885378,por.1,P1,2026-12-06T15:30:00+00:00,Rio Ave,Casa Pia,Rio Ave,5-4-1,Roland Galcik,326484,RM,titulaire,espn
+2026-12-06T14:41:54+00:00,401885378,por.1,P1,2026-12-06T15:30:00+00:00,Rio Ave,Casa Pia,Rio Ave,5-4-1,Tamble,353127,F,titulaire,espn
+2026-12-06T14:41:54+00:00,401885378,por.1,P1,2026-12-06T15:30:00+00:00,Rio Ave,Casa Pia,Rio Ave,5-4-1,Gustavo Mancha,400882,D,remplacant,espn
+2026-12-06T14:41:54+00:00,401885378,por.1,P1,2026-12-06T15:30:00+00:00,Rio Ave,Casa Pia,Rio Ave,5-4-1,Jalen Blesa,380563,F,remplacant,espn
+2026-12-06T14:41:54+00:00,401885378,por.1,P1,2026-12-06T15:30:00+00:00,Rio Ave,Casa Pia,Rio Ave,5-4-1,João Tomé,361902,D,remplacant,espn
+2026-12-06T14:41:54+00:00,401885378,por.1,P1,2026-12-06T15:30:00+00:00,Rio Ave,Casa Pia,Rio Ave,5-4-1,Vitor Hugo ,315111,G,remplacant,espn
+2026-12-06T14:41:54+00:00,401885378,por.1,P1,2026-12-06T15:30:00+00:00,Rio Ave,Casa Pia,Rio Ave,5-4-1,Malik Sellouki,306837,M,remplacant,espn
+2026-12-06T14:41:54+00:00,401885378,por.1,P1,2026-12-06T15:30:00+00:00,Rio Ave,Casa Pia,Rio Ave,5-4-1,Pedro Amaral,284764,D,remplacant,espn
+2026-12-06T14:41:54+00:00,401885378,por.1,P1,2026-12-06T15:30:00+00:00,Rio Ave,Casa Pia,Rio Ave,5-4-1,Dario Spikic,277705,F,remplacant,espn
+2026-12-06T14:41:54+00:00,401885378,por.1,P1,2026-12-06T15:30:00+00:00,Rio Ave,Casa Pia,Rio Ave,5-4-1,Sebastian Clemmensen,390390,F,remplacant,espn
+2026-12-06T14:41:54+00:00,401885378,por.1,P1,2026-12-06T15:30:00+00:00,Rio Ave,Casa Pia,Rio Ave,5-4-1,Tamás Nikitscher,364176,M,remplacant,espn
+2026-12-06T14:41:54+00:00,401885378,por.1,P1,2026-12-06T15:30:00+00:00,Rio Ave,Casa Pia,Rio Ave,5-4-1,Miguel Patrício,3125446,M,remplacant,espn
+2026-12-06T14:41:54+00:00,401885378,por.1,P1,2026-12-06T15:30:00+00:00,Rio Ave,Casa Pia,Rio Ave,5-4-1,Radek Siler,386396,F,remplacant,espn
+2026-12-06T14:41:54+00:00,401885378,por.1,P1,2026-12-06T15:30:00+00:00,Rio Ave,Casa Pia,Rio Ave,5-4-1,Brandon Aguilera,310001,M,remplacant,espn
+2026-12-06T14:41:54+00:00,401885378,por.1,P1,2026-12-06T15:30:00+00:00,Rio Ave,Casa Pia,Casa Pia,4-2-3-1,Patrick Sequeira,228458,G,titulaire,espn
+2026-12-06T14:41:54+00:00,401885378,por.1,P1,2026-12-06T15:30:00+00:00,Rio Ave,Casa Pia,Casa Pia,4-2-3-1,David Sousa,301593,D,titulaire,espn
+2026-12-06T14:41:54+00:00,401885378,por.1,P1,2026-12-06T15:30:00+00:00,Rio Ave,Casa Pia,Casa Pia,4-2-3-1,Joao Goulart,328225,D,titulaire,espn
+2026-12-06T14:41:54+00:00,401885378,por.1,P1,2026-12-06T15:30:00+00:00,Rio Ave,Casa Pia,Casa Pia,4-2-3-1,André Geraldes,149660,D,titulaire,espn
+2026-12-06T14:41:54+00:00,401885378,por.1,P1,2026-12-06T15:30:00+00:00,Rio Ave,Casa Pia,Casa Pia,4-2-3-1,Pedro Rosas,373713,D,titulaire,espn
+2026-12-06T14:41:54+00:00,401885378,por.1,P1,2026-12-06T15:30:00+00:00,Rio Ave,Casa Pia,Casa Pia,4-2-3-1,Jeremy Livolant,231196,M,titulaire,espn
+2026-12-06T14:41:54+00:00,401885378,por.1,P1,2026-12-06T15:30:00+00:00,Rio Ave,Casa Pia,Casa Pia,4-2-3-1,Silvi Clua,367661,M,titulaire,espn
+2026-12-06T14:41:54+00:00,401885378,por.1,P1,2026-12-06T15:30:00+00:00,Rio Ave,Casa Pia,Casa Pia,4-2-3-1,João Rêgo,384419,M,titulaire,espn
+2026-12-06T14:41:54+00:00,401885378,por.1,P1,2026-12-06T15:30:00+00:00,Rio Ave,Casa Pia,Casa Pia,4-2-3-1,Sebastián Pérez,156818,M,titulaire,espn
+2026-12-06T14:41:54+00:00,401885378,por.1,P1,2026-12-06T15:30:00+00:00,Rio Ave,Casa Pia,Casa Pia,4-2-3-1,Mohamed Salah El Boukammiri,345624,M,titulaire,espn
+2026-12-06T14:41:54+00:00,401885378,por.1,P1,2026-12-06T15:30:00+00:00,Rio Ave,Casa Pia,Casa Pia,4-2-3-1,Henrique Araújo,334530,F,titulaire,espn
+2026-12-06T14:41:54+00:00,401885378,por.1,P1,2026-12-06T15:30:00+00:00,Rio Ave,Casa Pia,Casa Pia,4-2-3-1,Cassiano,201763,F,remplacant,espn
+2026-12-06T14:41:54+00:00,401885378,por.1,P1,2026-12-06T15:30:00+00:00,Rio Ave,Casa Pia,Casa Pia,4-2-3-1,Felipe Florencio Da Silva,322793,D,remplacant,espn
+2026-12-06T14:41:54+00:00,401885378,por.1,P1,2026-12-06T15:30:00+00:00,Rio Ave,Casa Pia,Casa Pia,4-2-3-1,Abdu Dafe,421533,M,remplacant,espn
+2026-12-06T14:41:54+00:00,401885378,por.1,P1,2026-12-06T15:30:00+00:00,Rio Ave,Casa Pia,Casa Pia,4-2-3-1,Lawrence Ofori,285846,M,remplacant,espn
+2026-12-06T14:41:54+00:00,401885378,por.1,P1,2026-12-06T15:30:00+00:00,Rio Ave,Casa Pia,Casa Pia,4-2-3-1,Rochinha,215742,F,remplacant,espn
+2026-12-06T14:41:54+00:00,401885378,por.1,P1,2026-12-06T15:30:00+00:00,Rio Ave,Casa Pia,Casa Pia,4-2-3-1,Benjamin Pauwels,385189,F,remplacant,espn
+2026-12-06T14:41:54+00:00,401885378,por.1,P1,2026-12-06T15:30:00+00:00,Rio Ave,Casa Pia,Casa Pia,4-2-3-1,Kevin Prieto,380131,F,remplacant,espn
+2026-12-06T14:41:54+00:00,401885378,por.1,P1,2026-12-06T15:30:00+00:00,Rio Ave,Casa Pia,Casa Pia,4-2-3-1,Daniel Azevedo,373547,G,remplacant,espn
+2026-12-06T14:41:54+00:00,401885378,por.1,P1,2026-12-06T15:30:00+00:00,Rio Ave,Casa Pia,Casa Pia,4-2-3-1,Ivan Mandic,358088,G,remplacant,espn
+2026-12-06T14:41:54+00:00,401885378,por.1,P1,2026-12-06T15:30:00+00:00,Rio Ave,Casa Pia,Casa Pia,4-2-3-1,Aymen Zouin,3119835,F,remplacant,espn
+2026-12-06T14:41:54+00:00,401885378,por.1,P1,2026-12-06T15:30:00+00:00,Rio Ave,Casa Pia,Casa Pia,4-2-3-1,Evans Maurin,364133,F,remplacant,espn
+2026-12-06T14:41:54+00:00,401885378,por.1,P1,2026-12-06T15:30:00+00:00,Rio Ave,Casa Pia,Casa Pia,4-2-3-1,Gabi Pereira,373716,M,remplacant,espn
+2026-12-06T14:41:54+00:00,401896716,gre.1,G1,2026-12-06T15:30:00+00:00,Panathinaikos,Aris,Panathinaikos,4-2-3-1,Facundo Pellistri,290538,M,titulaire,espn
+2026-12-06T14:41:54+00:00,401896716,gre.1,G1,2026-12-06T15:30:00+00:00,Panathinaikos,Aris,Panathinaikos,4-2-3-1,Kings Kangwa,289073,M,titulaire,espn
+2026-12-06T14:41:54+00:00,401896716,gre.1,G1,2026-12-06T15:30:00+00:00,Panathinaikos,Aris,Panathinaikos,4-2-3-1,Georgios Katris,366064,D,remplacant,espn
+2026-12-06T14:41:54+00:00,401896716,gre.1,G1,2026-12-06T15:30:00+00:00,Panathinaikos,Aris,Panathinaikos,4-2-3-1,Pedro Chirivella,222212,M,remplacant,espn
+2026-12-06T14:41:54+00:00,401896716,gre.1,G1,2026-12-06T15:30:00+00:00,Panathinaikos,Aris,Panathinaikos,4-2-3-1,Rick Van Drongelen,229562,D,titulaire,espn
+2026-12-06T14:41:54+00:00,401896716,gre.1,G1,2026-12-06T15:30:00+00:00,Panathinaikos,Aris,Panathinaikos,4-2-3-1,Davide Calabria,194747,D,titulaire,espn
+2026-12-06T14:41:54+00:00,401896716,gre.1,G1,2026-12-06T15:30:00+00:00,Panathinaikos,Aris,Panathinaikos,4-2-3-1,Erik Palmer-Brown,191847,D,remplacant,espn
+2026-12-06T14:41:54+00:00,401896716,gre.1,G1,2026-12-06T15:30:00+00:00,Panathinaikos,Aris,Panathinaikos,4-2-3-1,Stefan de Vrij,141443,D,titulaire,espn
+2026-12-06T14:41:54+00:00,401896716,gre.1,G1,2026-12-06T15:30:00+00:00,Panathinaikos,Aris,Panathinaikos,4-2-3-1,Levi García,224632,F,titulaire,espn
+2026-12-06T14:41:54+00:00,401896716,gre.1,G1,2026-12-06T15:30:00+00:00,Panathinaikos,Aris,Panathinaikos,4-2-3-1,Cyriel Dessers,212250,F,titulaire,espn
+2026-12-06T14:41:54+00:00,401896716,gre.1,G1,2026-12-06T15:30:00+00:00,Panathinaikos,Aris,Panathinaikos,4-2-3-1,Sotiris Terzis,415169,F,remplacant,espn
+2026-12-06T14:41:54+00:00,401896716,gre.1,G1,2026-12-06T15:30:00+00:00,Panathinaikos,Aris,Panathinaikos,4-2-3-1,Vicente Taborda,324043,F,remplacant,espn
+2026-12-06T14:41:54+00:00,401896716,gre.1,G1,2026-12-06T15:30:00+00:00,Panathinaikos,Aris,Panathinaikos,4-2-3-1,Etienne Camara,312550,M,titulaire,espn
+2026-12-06T14:41:54+00:00,401896716,gre.1,G1,2026-12-06T15:30:00+00:00,Panathinaikos,Aris,Panathinaikos,4-2-3-1,Victor Kristiansen,310991,D,titulaire,espn
+2026-12-06T14:41:54+00:00,401896716,gre.1,G1,2026-12-06T15:30:00+00:00,Panathinaikos,Aris,Panathinaikos,4-2-3-1,Imran Louza,283699,M,remplacant,espn
+2026-12-06T14:41:54+00:00,401896716,gre.1,G1,2026-12-06T15:30:00+00:00,Panathinaikos,Aris,Panathinaikos,4-2-3-1,Iñaki Peña,282680,G,titulaire,espn
+2026-12-06T14:41:54+00:00,401896716,gre.1,G1,2026-12-06T15:30:00+00:00,Panathinaikos,Aris,Panathinaikos,4-2-3-1,Lucas Cháves,215870,G,remplacant,espn
+2026-12-06T14:41:54+00:00,401896716,gre.1,G1,2026-12-06T15:30:00+00:00,Panathinaikos,Aris,Panathinaikos,4-2-3-1,Adriano Jagusic,402292,M,remplacant,espn
+2026-12-06T14:41:54+00:00,401896716,gre.1,G1,2026-12-06T15:30:00+00:00,Panathinaikos,Aris,Panathinaikos,4-2-3-1,Andrews Tetteh,365703,F,titulaire,espn
+2026-12-06T14:41:54+00:00,401896716,gre.1,G1,2026-12-06T15:30:00+00:00,Panathinaikos,Aris,Panathinaikos,4-2-3-1,Konstantinos Kotsaris,214534,G,remplacant,espn
+2026-12-06T14:41:54+00:00,401896716,gre.1,G1,2026-12-06T15:30:00+00:00,Panathinaikos,Aris,Panathinaikos,4-2-3-1,Triantafyllos Tsapras,346306,M,remplacant,espn
+2026-12-06T14:41:54+00:00,401896716,gre.1,G1,2026-12-06T15:30:00+00:00,Panathinaikos,Aris,Panathinaikos,4-2-3-1,Elmin Rastoder,320850,F,remplacant,espn
+2026-12-06T14:41:54+00:00,401874543,den.1,DEN,2026-12-06T15:00:00+00:00,Brøndby IF,Odense Boldklub,Brøndby IF,4-2-3-1,Patrick Pentz,237966,G,titulaire,espn
+2026-12-06T14:41:54+00:00,401874543,den.1,DEN,2026-12-06T15:00:00+00:00,Brøndby IF,Odense Boldklub,Brøndby IF,4-2-3-1,Frederik Alves,290039,CD-L,titulaire,espn
+2026-12-06T14:41:54+00:00,401874543,den.1,DEN,2026-12-06T15:00:00+00:00,Brøndby IF,Odense Boldklub,Brøndby IF,4-2-3-1,Jordi Vanlerberghe,227032,CD-R,titulaire,espn
+2026-12-06T14:41:54+00:00,401874543,den.1,DEN,2026-12-06T15:00:00+00:00,Brøndby IF,Odense Boldklub,Brøndby IF,4-2-3-1,Mats Köhlert,225574,LB,titulaire,espn
+2026-12-06T14:41:54+00:00,401874543,den.1,DEN,2026-12-06T15:00:00+00:00,Brøndby IF,Odense Boldklub,Brøndby IF,4-2-3-1,Christopher Olivier,393123,RB,titulaire,espn
+2026-12-06T14:41:54+00:00,401874543,den.1,DEN,2026-12-06T15:00:00+00:00,Brøndby IF,Odense Boldklub,Brøndby IF,4-2-3-1,Mads Frökjaer,274976,AM,titulaire,espn
+2026-12-06T14:41:54+00:00,401874543,den.1,DEN,2026-12-06T15:00:00+00:00,Brøndby IF,Odense Boldklub,Brøndby IF,4-2-3-1,Max Ejdum,346525,LM,titulaire,espn
+2026-12-06T14:41:54+00:00,401874543,den.1,DEN,2026-12-06T15:00:00+00:00,Brøndby IF,Odense Boldklub,Brøndby IF,4-2-3-1,Bartosz Slisz,288479,RM,titulaire,espn
+2026-12-06T14:41:54+00:00,401874543,den.1,DEN,2026-12-06T15:00:00+00:00,Brøndby IF,Odense Boldklub,Brøndby IF,4-2-3-1,Patrick Mortensen,118411,F,titulaire,espn
+2026-12-06T14:41:54+00:00,401874543,den.1,DEN,2026-12-06T15:00:00+00:00,Brøndby IF,Odense Boldklub,Brøndby IF,4-2-3-1,Filip Bundgaard,304068,AM-L,titulaire,espn
+2026-12-06T14:41:54+00:00,401874543,den.1,DEN,2026-12-06T15:00:00+00:00,Brøndby IF,Odense Boldklub,Brøndby IF,4-2-3-1,Marko Divkovic,275089,AM-R,titulaire,espn
+2026-12-06T14:41:54+00:00,401874543,den.1,DEN,2026-12-06T15:00:00+00:00,Brøndby IF,Odense Boldklub,Brøndby IF,4-2-3-1,Casper Winther,296747,M,remplacant,espn
+2026-12-06T14:41:54+00:00,401874543,den.1,DEN,2026-12-06T15:00:00+00:00,Brøndby IF,Odense Boldklub,Brøndby IF,4-2-3-1,Daniel Wass,153822,M,remplacant,espn
+2026-12-06T14:41:54+00:00,401874543,den.1,DEN,2026-12-06T15:00:00+00:00,Brøndby IF,Odense Boldklub,Brøndby IF,4-2-3-1,Oliver Villadsen,290032,D,remplacant,espn
+2026-12-06T14:41:54+00:00,401874543,den.1,DEN,2026-12-06T15:00:00+00:00,Brøndby IF,Odense Boldklub,Brøndby IF,4-2-3-1,William Sonne-Schmidt,388349,G,remplacant,espn
+2026-12-06T14:41:54+00:00,401874543,den.1,DEN,2026-12-06T15:00:00+00:00,Brøndby IF,Odense Boldklub,Brøndby IF,4-2-3-1,Oskar Fenger,420944,F,remplacant,espn
+2026-12-06T14:41:54+00:00,401874543,den.1,DEN,2026-12-06T15:00:00+00:00,Brøndby IF,Odense Boldklub,Brøndby IF,4-2-3-1,Raphael Canut,421623,D,remplacant,espn
+2026-12-06T14:41:54+00:00,401874543,den.1,DEN,2026-12-06T15:00:00+00:00,Brøndby IF,Odense Boldklub,Brøndby IF,4-2-3-1,Sho Fukuda,368328,F,remplacant,espn
+2026-12-06T14:41:54+00:00,401874543,den.1,DEN,2026-12-06T15:00:00+00:00,Brøndby IF,Odense Boldklub,Brøndby IF,4-2-3-1,Marcus Younis,357341,F,remplacant,espn
+2026-12-06T14:41:54+00:00,401874543,den.1,DEN,2026-12-06T15:00:00+00:00,Brøndby IF,Odense Boldklub,Brøndby IF,4-2-3-1,Jacob Ambæk,400230,F,remplacant,espn
+2026-12-06T14:41:54+00:00,401874543,den.1,DEN,2026-12-06T15:00:00+00:00,Brøndby IF,Odense Boldklub,Odense Boldklub,4-3-3,Viljar Myhra,194215,G,titulaire,espn
+2026-12-06T14:41:54+00:00,401874543,den.1,DEN,2026-12-06T15:00:00+00:00,Brøndby IF,Odense Boldklub,Odense Boldklub,4-3-3,Ulrik Jenssen,222439,CD-L,titulaire,espn
+2026-12-06T14:41:54+00:00,401874543,den.1,DEN,2026-12-06T15:00:00+00:00,Brøndby IF,Odense Boldklub,Odense Boldklub,4-3-3,Julius Berthel Askou,405519,CD-R,titulaire,espn
+2026-12-06T14:41:54+00:00,401874543,den.1,DEN,2026-12-06T15:00:00+00:00,Brøndby IF,Odense Boldklub,Odense Boldklub,4-3-3,Marcus Mccoy,353462,LB,titulaire,espn
+2026-12-06T14:41:54+00:00,401874543,den.1,DEN,2026-12-06T15:00:00+00:00,Brøndby IF,Odense Boldklub,Odense Boldklub,4-3-3,Magnus Andersen,159996,RB,titulaire,espn
+2026-12-06T14:41:54+00:00,401874543,den.1,DEN,2026-12-06T15:00:00+00:00,Brøndby IF,Odense Boldklub,Odense Boldklub,4-3-3,Ismahila Ouédraogo,312748,CM,titulaire,espn
+2026-12-06T14:41:54+00:00,401874543,den.1,DEN,2026-12-06T15:00:00+00:00,Brøndby IF,Odense Boldklub,Odense Boldklub,4-3-3,Fredrik Ulvestad,147257,LM,titulaire,espn
+2026-12-06T14:41:54+00:00,401874543,den.1,DEN,2026-12-06T15:00:00+00:00,Brøndby IF,Odense Boldklub,Odense Boldklub,4-3-3,Rasmus Falk Jensen,193621,RM,titulaire,espn
+2026-12-06T14:41:54+00:00,401874543,den.1,DEN,2026-12-06T15:00:00+00:00,Brøndby IF,Odense Boldklub,Odense Boldklub,4-3-3,Noah Ganaus,365729,F,titulaire,espn
+2026-12-06T14:41:54+00:00,401874543,den.1,DEN,2026-12-06T15:00:00+00:00,Brøndby IF,Odense Boldklub,Odense Boldklub,4-3-3,Topi Keskinen,341438,LF,titulaire,espn
+2026-12-06T14:41:54+00:00,401874543,den.1,DEN,2026-12-06T15:00:00+00:00,Brøndby IF,Odense Boldklub,Odense Boldklub,4-3-3,Jann-Fiete Arp,261164,RF,titulaire,espn
+2026-12-06T14:41:54+00:00,401874543,den.1,DEN,2026-12-06T15:00:00+00:00,Brøndby IF,Odense Boldklub,Odense Boldklub,4-3-3,Lasse Legolas,417257,F,remplacant,espn
+2026-12-06T14:41:54+00:00,401874543,den.1,DEN,2026-12-06T15:00:00+00:00,Brøndby IF,Odense Boldklub,Odense Boldklub,4-3-3,Adam Sorensen,270885,D,remplacant,espn
+2026-12-06T14:41:54+00:00,401874543,den.1,DEN,2026-12-06T15:00:00+00:00,Brøndby IF,Odense Boldklub,Odense Boldklub,4-3-3,Martin Hansen,108321,G,remplacant,espn
+2026-12-06T14:41:54+00:00,401874543,den.1,DEN,2026-12-06T15:00:00+00:00,Brøndby IF,Odense Boldklub,Odense Boldklub,4-3-3,Julian Pauli,387975,D,remplacant,espn
+2026-12-06T14:41:54+00:00,401874543,den.1,DEN,2026-12-06T15:00:00+00:00,Brøndby IF,Odense Boldklub,Odense Boldklub,4-3-3,Christian Gammelgaard,329740,F,remplacant,espn
+2026-12-06T14:41:54+00:00,401874543,den.1,DEN,2026-12-06T15:00:00+00:00,Brøndby IF,Odense Boldklub,Odense Boldklub,4-3-3,James Gomez,301019,D,remplacant,espn
+2026-12-06T14:41:54+00:00,401874543,den.1,DEN,2026-12-06T15:00:00+00:00,Brøndby IF,Odense Boldklub,Odense Boldklub,4-3-3,Anssi Suhonen,275993,M,remplacant,espn
+2026-12-06T14:41:54+00:00,401874543,den.1,DEN,2026-12-06T15:00:00+00:00,Brøndby IF,Odense Boldklub,Odense Boldklub,4-3-3,Mikkel Rakneberg,335096,D,remplacant,espn
+2026-12-06T14:41:54+00:00,401874543,den.1,DEN,2026-12-06T15:00:00+00:00,Brøndby IF,Odense Boldklub,Odense Boldklub,4-3-3,Nikolaj Juul-Sandberg,403039,M,remplacant,espn
