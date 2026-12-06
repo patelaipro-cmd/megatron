@@ -1,0 +1,2 @@
+collecte_le,source,bookmaker,type_ligne,division,coup_envoi,domicile,exterieur,evenement_id,cote_H,cote_D,cote_A,minutes_avant,horizon,url,sha256_brut,marche
+2026-12-06T19:47:00+00:00,espn,DraftKings,courante,SP1,2026-12-06T20:00+00:00,Atlético Madrid,Real Betis,401882784,1.6061,4.2,5.5,13.0,T-5,https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261206,4094e53cce808e61dadd4d03cdca7ffc749cd53c21d6505abc5970d49905edf9,1X2
