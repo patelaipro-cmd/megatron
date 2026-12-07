@@ -1,0 +1,41 @@
+collecte_le,event_id,ligue,division,coup_envoi,domicile,exterieur,equipe,formation,joueur,joueur_id,poste,statut,source
+2026-12-07T17:31:50+00:00,401874729,den.1,DEN,2026-12-07T18:00:00+00:00,Viborg FF,Sønderjyske Fodbold,Viborg FF,4-3-3,Kasper Kiilerich,333398,G,titulaire,espn
+2026-12-07T17:31:50+00:00,401874729,den.1,DEN,2026-12-07T18:00:00+00:00,Viborg FF,Sønderjyske Fodbold,Viborg FF,4-3-3,Oliver Kristensen,288880,D,titulaire,espn
+2026-12-07T17:31:50+00:00,401874729,den.1,DEN,2026-12-07T18:00:00+00:00,Viborg FF,Sønderjyske Fodbold,Viborg FF,4-3-3,Zan Zaletel,305439,D,titulaire,espn
+2026-12-07T17:31:50+00:00,401874729,den.1,DEN,2026-12-07T18:00:00+00:00,Viborg FF,Sønderjyske Fodbold,Viborg FF,4-3-3,Hjalte Bidstrup,387497,D,titulaire,espn
+2026-12-07T17:31:50+00:00,401874729,den.1,DEN,2026-12-07T18:00:00+00:00,Viborg FF,Sønderjyske Fodbold,Viborg FF,4-3-3,Lukas Kirkegaard,366212,D,titulaire,espn
+2026-12-07T17:31:50+00:00,401874729,den.1,DEN,2026-12-07T18:00:00+00:00,Viborg FF,Sønderjyske Fodbold,Viborg FF,4-3-3,Mads Søndergaard,321067,M,titulaire,espn
+2026-12-07T17:31:50+00:00,401874729,den.1,DEN,2026-12-07T18:00:00+00:00,Viborg FF,Sønderjyske Fodbold,Viborg FF,4-3-3,Frederik Damkjer,374072,M,titulaire,espn
+2026-12-07T17:31:50+00:00,401874729,den.1,DEN,2026-12-07T18:00:00+00:00,Viborg FF,Sønderjyske Fodbold,Viborg FF,4-3-3,Asker Bech,328578,M,titulaire,espn
+2026-12-07T17:31:50+00:00,401874729,den.1,DEN,2026-12-07T18:00:00+00:00,Viborg FF,Sønderjyske Fodbold,Viborg FF,4-3-3,Sami Jalal,404849,F,titulaire,espn
+2026-12-07T17:31:50+00:00,401874729,den.1,DEN,2026-12-07T18:00:00+00:00,Viborg FF,Sønderjyske Fodbold,Viborg FF,4-3-3,Dorian Hanza,333130,F,titulaire,espn
+2026-12-07T17:31:50+00:00,401874729,den.1,DEN,2026-12-07T18:00:00+00:00,Viborg FF,Sønderjyske Fodbold,Viborg FF,4-3-3,Charly Horneman,337147,F,titulaire,espn
+2026-12-07T17:31:50+00:00,401874729,den.1,DEN,2026-12-07T18:00:00+00:00,Viborg FF,Sønderjyske Fodbold,Viborg FF,4-3-3,Lucas Lund Pedersen,288807,G,remplacant,espn
+2026-12-07T17:31:50+00:00,401874729,den.1,DEN,2026-12-07T18:00:00+00:00,Viborg FF,Sønderjyske Fodbold,Viborg FF,4-3-3,Ruben Alte,379954,M,remplacant,espn
+2026-12-07T17:31:50+00:00,401874729,den.1,DEN,2026-12-07T18:00:00+00:00,Viborg FF,Sønderjyske Fodbold,Viborg FF,4-3-3,Andreas Søndergaard,3140895,D,remplacant,espn
+2026-12-07T17:31:50+00:00,401874729,den.1,DEN,2026-12-07T18:00:00+00:00,Viborg FF,Sønderjyske Fodbold,Viborg FF,4-3-3,Daniel Anyembe,236576,D,remplacant,espn
+2026-12-07T17:31:50+00:00,401874729,den.1,DEN,2026-12-07T18:00:00+00:00,Viborg FF,Sønderjyske Fodbold,Viborg FF,4-3-3,Adam Kleis-Kristoffersen,410614,F,remplacant,espn
+2026-12-07T17:31:50+00:00,401874729,den.1,DEN,2026-12-07T18:00:00+00:00,Viborg FF,Sønderjyske Fodbold,Viborg FF,4-3-3,Emil Monrad,422136,D,remplacant,espn
+2026-12-07T17:31:50+00:00,401874729,den.1,DEN,2026-12-07T18:00:00+00:00,Viborg FF,Sønderjyske Fodbold,Viborg FF,4-3-3,Philip Keller,410612,M,remplacant,espn
+2026-12-07T17:31:50+00:00,401874729,den.1,DEN,2026-12-07T18:00:00+00:00,Viborg FF,Sønderjyske Fodbold,Viborg FF,4-3-3,Lasso Coulibaly,323175,M,remplacant,espn
+2026-12-07T17:31:50+00:00,401874729,den.1,DEN,2026-12-07T18:00:00+00:00,Viborg FF,Sønderjyske Fodbold,Viborg FF,4-3-3,Giulio,418254,F,remplacant,espn
+2026-12-07T17:31:50+00:00,401874729,den.1,DEN,2026-12-07T18:00:00+00:00,Viborg FF,Sønderjyske Fodbold,Sønderjyske Fodbold,4-2-3-1,Marcus Bundgaard Sorensen,287797,G,titulaire,espn
+2026-12-07T17:31:50+00:00,401874729,den.1,DEN,2026-12-07T18:00:00+00:00,Viborg FF,Sønderjyske Fodbold,Sønderjyske Fodbold,4-2-3-1,Alexander Munksgaard,226212,D,titulaire,espn
+2026-12-07T17:31:50+00:00,401874729,den.1,DEN,2026-12-07T18:00:00+00:00,Viborg FF,Sønderjyske Fodbold,Sønderjyske Fodbold,4-2-3-1,Maxime Soulas,263499,D,titulaire,espn
+2026-12-07T17:31:50+00:00,401874729,den.1,DEN,2026-12-07T18:00:00+00:00,Viborg FF,Sønderjyske Fodbold,Sønderjyske Fodbold,4-2-3-1,Pachanga Kristensen,407343,D,titulaire,espn
+2026-12-07T17:31:50+00:00,401874729,den.1,DEN,2026-12-07T18:00:00+00:00,Viborg FF,Sønderjyske Fodbold,Sønderjyske Fodbold,4-2-3-1,Stefan Velkov,237660,D,titulaire,espn
+2026-12-07T17:31:50+00:00,401874729,den.1,DEN,2026-12-07T18:00:00+00:00,Viborg FF,Sønderjyske Fodbold,Sønderjyske Fodbold,4-2-3-1,Ismaïl Seydi,368540,M,titulaire,espn
+2026-12-07T17:31:50+00:00,401874729,den.1,DEN,2026-12-07T18:00:00+00:00,Viborg FF,Sønderjyske Fodbold,Sønderjyske Fodbold,4-2-3-1,Mathias Olesen,294277,M,titulaire,espn
+2026-12-07T17:31:50+00:00,401874729,den.1,DEN,2026-12-07T18:00:00+00:00,Viborg FF,Sønderjyske Fodbold,Sønderjyske Fodbold,4-2-3-1,Sefer Emini,289672,M,titulaire,espn
+2026-12-07T17:31:50+00:00,401874729,den.1,DEN,2026-12-07T18:00:00+00:00,Viborg FF,Sønderjyske Fodbold,Sønderjyske Fodbold,4-2-3-1,Mohamed Haidara,228550,M,titulaire,espn
+2026-12-07T17:31:50+00:00,401874729,den.1,DEN,2026-12-07T18:00:00+00:00,Viborg FF,Sønderjyske Fodbold,Sønderjyske Fodbold,4-2-3-1,Rasmus Hjorth Vinderslev,255314,M,titulaire,espn
+2026-12-07T17:31:50+00:00,401874729,den.1,DEN,2026-12-07T18:00:00+00:00,Viborg FF,Sønderjyske Fodbold,Sønderjyske Fodbold,4-2-3-1,Osaze De Rosario,301856,F,titulaire,espn
+2026-12-07T17:31:50+00:00,401874729,den.1,DEN,2026-12-07T18:00:00+00:00,Viborg FF,Sønderjyske Fodbold,Sønderjyske Fodbold,4-2-3-1,Andreas Oggesen,186179,M,remplacant,espn
+2026-12-07T17:31:50+00:00,401874729,den.1,DEN,2026-12-07T18:00:00+00:00,Viborg FF,Sønderjyske Fodbold,Sønderjyske Fodbold,4-2-3-1,Matthew Hoppe,310964,F,remplacant,espn
+2026-12-07T17:31:50+00:00,401874729,den.1,DEN,2026-12-07T18:00:00+00:00,Viborg FF,Sønderjyske Fodbold,Sønderjyske Fodbold,4-2-3-1,Berkant Bayrak,3098850,G,remplacant,espn
+2026-12-07T17:31:50+00:00,401874729,den.1,DEN,2026-12-07T18:00:00+00:00,Viborg FF,Sønderjyske Fodbold,Sønderjyske Fodbold,4-2-3-1,Elias Hjort-Pedersen,410319,M,remplacant,espn
+2026-12-07T17:31:50+00:00,401874729,den.1,DEN,2026-12-07T18:00:00+00:00,Viborg FF,Sønderjyske Fodbold,Sønderjyske Fodbold,4-2-3-1,Anders Pedersen,386349,M,remplacant,espn
+2026-12-07T17:31:50+00:00,401874729,den.1,DEN,2026-12-07T18:00:00+00:00,Viborg FF,Sønderjyske Fodbold,Sønderjyske Fodbold,4-2-3-1,Lirim Kjamili,307422,F,remplacant,espn
+2026-12-07T17:31:50+00:00,401874729,den.1,DEN,2026-12-07T18:00:00+00:00,Viborg FF,Sønderjyske Fodbold,Sønderjyske Fodbold,4-2-3-1,Tobias Klysner,287599,D,remplacant,espn
+2026-12-07T17:31:50+00:00,401874729,den.1,DEN,2026-12-07T18:00:00+00:00,Viborg FF,Sønderjyske Fodbold,Sønderjyske Fodbold,4-2-3-1,Teodor Haltvik,277210,M,remplacant,espn
+2026-12-07T17:31:50+00:00,401874729,den.1,DEN,2026-12-07T18:00:00+00:00,Viborg FF,Sønderjyske Fodbold,Sønderjyske Fodbold,4-2-3-1,Brynjar Bjarnason,319426,D,remplacant,espn
