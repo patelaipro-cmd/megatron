@@ -1,0 +1,93 @@
+collecte_le,event_id,ligue,division,coup_envoi,domicile,exterieur,equipe,formation,joueur,joueur_id,poste,statut,source
+2026-12-08T16:49:24+00:00,401915290,uefa.champions,,2026-12-08T17:45:00+00:00,Viking FK,Feyenoord Rotterdam,Viking FK,4-3-3,Arild Østbø,149479,G,titulaire,espn
+2026-12-08T16:49:24+00:00,401915290,uefa.champions,,2026-12-08T17:45:00+00:00,Viking FK,Feyenoord Rotterdam,Viking FK,4-3-3,Kristoffer Haugen,173356,D,titulaire,espn
+2026-12-08T16:49:24+00:00,401915290,uefa.champions,,2026-12-08T17:45:00+00:00,Viking FK,Feyenoord Rotterdam,Viking FK,4-3-3,Jesper Daland,300089,D,titulaire,espn
+2026-12-08T16:49:24+00:00,401915290,uefa.champions,,2026-12-08T17:45:00+00:00,Viking FK,Feyenoord Rotterdam,Viking FK,4-3-3,Henrik Heggheim,303977,D,titulaire,espn
+2026-12-08T16:49:24+00:00,401915290,uefa.champions,,2026-12-08T17:45:00+00:00,Viking FK,Feyenoord Rotterdam,Viking FK,4-3-3,Gianni Stensness,286826,D,titulaire,espn
+2026-12-08T16:49:24+00:00,401915290,uefa.champions,,2026-12-08T17:45:00+00:00,Viking FK,Feyenoord Rotterdam,Viking FK,4-3-3,Kristoffer Askildsen,280963,M,titulaire,espn
+2026-12-08T16:49:24+00:00,401915290,uefa.champions,,2026-12-08T17:45:00+00:00,Viking FK,Feyenoord Rotterdam,Viking FK,4-3-3,Henrik Bjørdal,186172,M,titulaire,espn
+2026-12-08T16:49:24+00:00,401915290,uefa.champions,,2026-12-08T17:45:00+00:00,Viking FK,Feyenoord Rotterdam,Viking FK,4-3-3,Tobias Moi,392602,M,titulaire,espn
+2026-12-08T16:49:24+00:00,401915290,uefa.champions,,2026-12-08T17:45:00+00:00,Viking FK,Feyenoord Rotterdam,Viking FK,4-3-3,Zlatko Tripic,164279,F,titulaire,espn
+2026-12-08T16:49:24+00:00,401915290,uefa.champions,,2026-12-08T17:45:00+00:00,Viking FK,Feyenoord Rotterdam,Viking FK,4-3-3,Peter Christiansen,9167,F,titulaire,espn
+2026-12-08T16:49:24+00:00,401915290,uefa.champions,,2026-12-08T17:45:00+00:00,Viking FK,Feyenoord Rotterdam,Viking FK,4-3-3,Erik Botheim,239925,F,titulaire,espn
+2026-12-08T16:49:24+00:00,401915290,uefa.champions,,2026-12-08T17:45:00+00:00,Viking FK,Feyenoord Rotterdam,Viking FK,4-3-3,Vetle Auklend,377601,D,remplacant,espn
+2026-12-08T16:49:24+00:00,401915290,uefa.champions,,2026-12-08T17:45:00+00:00,Viking FK,Feyenoord Rotterdam,Viking FK,4-3-3,Essien Bassey,365392,D,remplacant,espn
+2026-12-08T16:49:24+00:00,401915290,uefa.champions,,2026-12-08T17:45:00+00:00,Viking FK,Feyenoord Rotterdam,Viking FK,4-3-3,Amin Cosic,420982,F,remplacant,espn
+2026-12-08T16:49:24+00:00,401915290,uefa.champions,,2026-12-08T17:45:00+00:00,Viking FK,Feyenoord Rotterdam,Viking FK,4-3-3,Niklas Fuglestad,386923,F,remplacant,espn
+2026-12-08T16:49:24+00:00,401915290,uefa.champions,,2026-12-08T17:45:00+00:00,Viking FK,Feyenoord Rotterdam,Viking FK,4-3-3,Viljar Vevatne,186071,D,remplacant,espn
+2026-12-08T16:49:24+00:00,401915290,uefa.champions,,2026-12-08T17:45:00+00:00,Viking FK,Feyenoord Rotterdam,Viking FK,4-3-3,Herman Haugen,303105,D,remplacant,espn
+2026-12-08T16:49:24+00:00,401915290,uefa.champions,,2026-12-08T17:45:00+00:00,Viking FK,Feyenoord Rotterdam,Viking FK,4-3-3,Veton Berisha,162495,F,remplacant,espn
+2026-12-08T16:49:24+00:00,401915290,uefa.champions,,2026-12-08T17:45:00+00:00,Viking FK,Feyenoord Rotterdam,Viking FK,4-3-3,Jakob Segadal Hansen,380299,M,remplacant,espn
+2026-12-08T16:49:24+00:00,401915290,uefa.champions,,2026-12-08T17:45:00+00:00,Viking FK,Feyenoord Rotterdam,Viking FK,4-3-3,Simen Kvia-Egeskog,320678,M,remplacant,espn
+2026-12-08T16:49:24+00:00,401915290,uefa.champions,,2026-12-08T17:45:00+00:00,Viking FK,Feyenoord Rotterdam,Viking FK,4-3-3,Joe Bell,228294,M,remplacant,espn
+2026-12-08T16:49:24+00:00,401915290,uefa.champions,,2026-12-08T17:45:00+00:00,Viking FK,Feyenoord Rotterdam,Viking FK,4-3-3,Lubomir Belko,304956,G,remplacant,espn
+2026-12-08T16:49:24+00:00,401915290,uefa.champions,,2026-12-08T17:45:00+00:00,Viking FK,Feyenoord Rotterdam,Viking FK,4-3-3,Romano Postema,292270,F,remplacant,espn
+2026-12-08T16:49:24+00:00,401915290,uefa.champions,,2026-12-08T17:45:00+00:00,Viking FK,Feyenoord Rotterdam,Feyenoord Rotterdam,4-3-3,Florian Kastenmeier,289334,G,titulaire,espn
+2026-12-08T16:49:24+00:00,401915290,uefa.champions,,2026-12-08T17:45:00+00:00,Viking FK,Feyenoord Rotterdam,Feyenoord Rotterdam,4-3-3,Javi López,297354,D,titulaire,espn
+2026-12-08T16:49:24+00:00,401915290,uefa.champions,,2026-12-08T17:45:00+00:00,Viking FK,Feyenoord Rotterdam,Feyenoord Rotterdam,4-3-3,Thijs Kraaijeveld,343202,D,titulaire,espn
+2026-12-08T16:49:24+00:00,401915290,uefa.champions,,2026-12-08T17:45:00+00:00,Viking FK,Feyenoord Rotterdam,Feyenoord Rotterdam,4-3-3,Mika Mármol,332573,D,titulaire,espn
+2026-12-08T16:49:24+00:00,401915290,uefa.champions,,2026-12-08T17:45:00+00:00,Viking FK,Feyenoord Rotterdam,Feyenoord Rotterdam,4-3-3,Givairo Read,337084,D,titulaire,espn
+2026-12-08T16:49:24+00:00,401915290,uefa.champions,,2026-12-08T17:45:00+00:00,Viking FK,Feyenoord Rotterdam,Feyenoord Rotterdam,4-3-3,Oussama Targhaline,313354,M,titulaire,espn
+2026-12-08T16:49:24+00:00,401915290,uefa.champions,,2026-12-08T17:45:00+00:00,Viking FK,Feyenoord Rotterdam,Feyenoord Rotterdam,4-3-3,Charles Vanhoutte,276260,M,titulaire,espn
+2026-12-08T16:49:24+00:00,401915290,uefa.champions,,2026-12-08T17:45:00+00:00,Viking FK,Feyenoord Rotterdam,Feyenoord Rotterdam,4-3-3,Luciano Valente,319296,M,titulaire,espn
+2026-12-08T16:49:24+00:00,401915290,uefa.champions,,2026-12-08T17:45:00+00:00,Viking FK,Feyenoord Rotterdam,Feyenoord Rotterdam,4-3-3,Reiss Nelson,227794,F,titulaire,espn
+2026-12-08T16:49:24+00:00,401915290,uefa.champions,,2026-12-08T17:45:00+00:00,Viking FK,Feyenoord Rotterdam,Feyenoord Rotterdam,4-3-3,Nacho Ferri,364582,F,titulaire,espn
+2026-12-08T16:49:24+00:00,401915290,uefa.champions,,2026-12-08T17:45:00+00:00,Viking FK,Feyenoord Rotterdam,Feyenoord Rotterdam,4-3-3,Jerayno Schaken,415969,F,titulaire,espn
+2026-12-08T16:49:24+00:00,401915290,uefa.champions,,2026-12-08T17:45:00+00:00,Viking FK,Feyenoord Rotterdam,Feyenoord Rotterdam,4-3-3,Gonçalo Borges,332362,F,remplacant,espn
+2026-12-08T16:49:24+00:00,401915290,uefa.champions,,2026-12-08T17:45:00+00:00,Viking FK,Feyenoord Rotterdam,Feyenoord Rotterdam,4-3-3,Gijs Smal,240911,D,remplacant,espn
+2026-12-08T16:49:24+00:00,401915290,uefa.champions,,2026-12-08T17:45:00+00:00,Viking FK,Feyenoord Rotterdam,Feyenoord Rotterdam,4-3-3,Mats Deijl,218529,D,remplacant,espn
+2026-12-08T16:49:24+00:00,401915290,uefa.champions,,2026-12-08T17:45:00+00:00,Viking FK,Feyenoord Rotterdam,Feyenoord Rotterdam,4-3-3,Shaqueel Van Persie,415052,F,remplacant,espn
+2026-12-08T16:49:24+00:00,401915290,uefa.champions,,2026-12-08T17:45:00+00:00,Viking FK,Feyenoord Rotterdam,Feyenoord Rotterdam,4-3-3,Tsuyoshi Watanabe,276279,D,remplacant,espn
+2026-12-08T16:49:24+00:00,401915290,uefa.champions,,2026-12-08T17:45:00+00:00,Viking FK,Feyenoord Rotterdam,Feyenoord Rotterdam,4-3-3,Tobias van den Elshout,399714,M,remplacant,espn
+2026-12-08T16:49:24+00:00,401915290,uefa.champions,,2026-12-08T17:45:00+00:00,Viking FK,Feyenoord Rotterdam,Feyenoord Rotterdam,4-3-3,Jakub Moder,287461,M,remplacant,espn
+2026-12-08T16:49:24+00:00,401915290,uefa.champions,,2026-12-08T17:45:00+00:00,Viking FK,Feyenoord Rotterdam,Feyenoord Rotterdam,4-3-3,Sem Steijn,277106,M,remplacant,espn
+2026-12-08T16:49:24+00:00,401915290,uefa.champions,,2026-12-08T17:45:00+00:00,Viking FK,Feyenoord Rotterdam,Feyenoord Rotterdam,4-3-3,Gaoussou Diarra,402344,F,remplacant,espn
+2026-12-08T16:49:24+00:00,401915290,uefa.champions,,2026-12-08T17:45:00+00:00,Viking FK,Feyenoord Rotterdam,Feyenoord Rotterdam,4-3-3,Tjark Ernst,335870,G,remplacant,espn
+2026-12-08T16:49:24+00:00,401915290,uefa.champions,,2026-12-08T17:45:00+00:00,Viking FK,Feyenoord Rotterdam,Feyenoord Rotterdam,4-3-3,Liam Bossin,226979,G,remplacant,espn
+2026-12-08T16:49:24+00:00,401915290,uefa.champions,,2026-12-08T17:45:00+00:00,Viking FK,Feyenoord Rotterdam,Feyenoord Rotterdam,4-3-3,Gjivai Zechiël,365021,M,remplacant,espn
+2026-12-08T16:49:24+00:00,401915372,uefa.champions,,2026-12-08T17:45:00+00:00,Villarreal,Sabah FK,Villarreal,4-4-2,Luiz Júnior,307648,G,titulaire,espn
+2026-12-08T16:49:24+00:00,401915372,uefa.champions,,2026-12-08T17:45:00+00:00,Villarreal,Sabah FK,Villarreal,4-4-2,Sergi Cardona,289072,D,titulaire,espn
+2026-12-08T16:49:24+00:00,401915372,uefa.champions,,2026-12-08T17:45:00+00:00,Villarreal,Sabah FK,Villarreal,4-4-2,Logan Costa,271129,D,titulaire,espn
+2026-12-08T16:49:24+00:00,401915372,uefa.champions,,2026-12-08T17:45:00+00:00,Villarreal,Sabah FK,Villarreal,4-4-2,Pau Navarro,368878,D,titulaire,espn
+2026-12-08T16:49:24+00:00,401915372,uefa.champions,,2026-12-08T17:45:00+00:00,Villarreal,Sabah FK,Villarreal,4-4-2,Alex Freeman,248276,D,titulaire,espn
+2026-12-08T16:49:24+00:00,401915372,uefa.champions,,2026-12-08T17:45:00+00:00,Villarreal,Sabah FK,Villarreal,4-4-2,Tajon Buchanan,284769,M,titulaire,espn
+2026-12-08T16:49:24+00:00,401915372,uefa.champions,,2026-12-08T17:45:00+00:00,Villarreal,Sabah FK,Villarreal,4-4-2,Pape Gueye,255889,M,titulaire,espn
+2026-12-08T16:49:24+00:00,401915372,uefa.champions,,2026-12-08T17:45:00+00:00,Villarreal,Sabah FK,Villarreal,4-4-2,Ayoze Pérez,192133,M,titulaire,espn
+2026-12-08T16:49:24+00:00,401915372,uefa.champions,,2026-12-08T17:45:00+00:00,Villarreal,Sabah FK,Villarreal,4-4-2,Santi Comesaña,240623,M,titulaire,espn
+2026-12-08T16:49:24+00:00,401915372,uefa.champions,,2026-12-08T17:45:00+00:00,Villarreal,Sabah FK,Villarreal,4-4-2,Gerard Moreno,156172,F,titulaire,espn
+2026-12-08T16:49:24+00:00,401915372,uefa.champions,,2026-12-08T17:45:00+00:00,Villarreal,Sabah FK,Villarreal,4-4-2,Nicolas Pépé,210397,F,titulaire,espn
+2026-12-08T16:49:24+00:00,401915372,uefa.champions,,2026-12-08T17:45:00+00:00,Villarreal,Sabah FK,Villarreal,4-4-2,Ilias Akhomach,331047,F,remplacant,espn
+2026-12-08T16:49:24+00:00,401915372,uefa.champions,,2026-12-08T17:45:00+00:00,Villarreal,Sabah FK,Villarreal,4-4-2,Joselillo,371619,F,remplacant,espn
+2026-12-08T16:49:24+00:00,401915372,uefa.champions,,2026-12-08T17:45:00+00:00,Villarreal,Sabah FK,Villarreal,4-4-2,Carlos Romero,271904,D,remplacant,espn
+2026-12-08T16:49:24+00:00,401915372,uefa.champions,,2026-12-08T17:45:00+00:00,Villarreal,Sabah FK,Villarreal,4-4-2,Nizar El Jmili Ben Hamou,3101324,F,remplacant,espn
+2026-12-08T16:49:24+00:00,401915372,uefa.champions,,2026-12-08T17:45:00+00:00,Villarreal,Sabah FK,Villarreal,4-4-2,Georges Mikautadze,300002,F,remplacant,espn
+2026-12-08T16:49:24+00:00,401915372,uefa.champions,,2026-12-08T17:45:00+00:00,Villarreal,Sabah FK,Villarreal,4-4-2,Cheikh Ahmad Tidiane Thiam,3101325,M,remplacant,espn
+2026-12-08T16:49:24+00:00,401915372,uefa.champions,,2026-12-08T17:45:00+00:00,Villarreal,Sabah FK,Villarreal,4-4-2,Juan Foyth,242710,D,remplacant,espn
+2026-12-08T16:49:24+00:00,401915372,uefa.champions,,2026-12-08T17:45:00+00:00,Villarreal,Sabah FK,Villarreal,4-4-2,Tani Oluwaseyi,294039,F,remplacant,espn
+2026-12-08T16:49:24+00:00,401915372,uefa.champions,,2026-12-08T17:45:00+00:00,Villarreal,Sabah FK,Villarreal,4-4-2,Alberto Moleiro,307390,M,remplacant,espn
+2026-12-08T16:49:24+00:00,401915372,uefa.champions,,2026-12-08T17:45:00+00:00,Villarreal,Sabah FK,Villarreal,4-4-2,Santiago Mouriño,318098,D,remplacant,espn
+2026-12-08T16:49:24+00:00,401915372,uefa.champions,,2026-12-08T17:45:00+00:00,Villarreal,Sabah FK,Villarreal,4-4-2,Péter Gulácsi,119620,G,remplacant,espn
+2026-12-08T16:49:24+00:00,401915372,uefa.champions,,2026-12-08T17:45:00+00:00,Villarreal,Sabah FK,Villarreal,4-4-2,Carlos Macià,415438,M,remplacant,espn
+2026-12-08T16:49:24+00:00,401915372,uefa.champions,,2026-12-08T17:45:00+00:00,Villarreal,Sabah FK,Sabah FK,4-2-3-1,Stas Pokatilov,189045,G,titulaire,espn
+2026-12-08T16:49:24+00:00,401915372,uefa.champions,,2026-12-08T17:45:00+00:00,Villarreal,Sabah FK,Sabah FK,4-2-3-1,Steve Solvet,240479,D,titulaire,espn
+2026-12-08T16:49:24+00:00,401915372,uefa.champions,,2026-12-08T17:45:00+00:00,Villarreal,Sabah FK,Sabah FK,4-2-3-1,Júnior Almeida,304354,D,titulaire,espn
+2026-12-08T16:49:24+00:00,401915372,uefa.champions,,2026-12-08T17:45:00+00:00,Villarreal,Sabah FK,Sabah FK,4-2-3-1,Akim Zedadka,204778,D,titulaire,espn
+2026-12-08T16:49:24+00:00,401915372,uefa.champions,,2026-12-08T17:45:00+00:00,Villarreal,Sabah FK,Sabah FK,4-2-3-1,Tymoteusz Puchacz,258421,D,titulaire,espn
+2026-12-08T16:49:24+00:00,401915372,uefa.champions,,2026-12-08T17:45:00+00:00,Villarreal,Sabah FK,Sabah FK,4-2-3-1,Christian Nwachukwu,385377,M,titulaire,espn
+2026-12-08T16:49:24+00:00,401915372,uefa.champions,,2026-12-08T17:45:00+00:00,Villarreal,Sabah FK,Sabah FK,4-2-3-1,Veljko Simic,193291,M,titulaire,espn
+2026-12-08T16:49:24+00:00,401915372,uefa.champions,,2026-12-08T17:45:00+00:00,Villarreal,Sabah FK,Sabah FK,4-2-3-1,Ivan Lepinjica,260848,M,titulaire,espn
+2026-12-08T16:49:24+00:00,401915372,uefa.champions,,2026-12-08T17:45:00+00:00,Villarreal,Sabah FK,Sabah FK,4-2-3-1,Xander Severina,316614,M,titulaire,espn
+2026-12-08T16:49:24+00:00,401915372,uefa.champions,,2026-12-08T17:45:00+00:00,Villarreal,Sabah FK,Sabah FK,4-2-3-1,Umarali Rakhmonaliev,362336,M,titulaire,espn
+2026-12-08T16:49:24+00:00,401915372,uefa.champions,,2026-12-08T17:45:00+00:00,Villarreal,Sabah FK,Sabah FK,4-2-3-1,Joy-Lance Mickels,291791,F,titulaire,espn
+2026-12-08T16:49:24+00:00,401915372,uefa.champions,,2026-12-08T17:45:00+00:00,Villarreal,Sabah FK,Sabah FK,4-2-3-1,Ravan Mirzammadov,388497,G,remplacant,espn
+2026-12-08T16:49:24+00:00,401915372,uefa.champions,,2026-12-08T17:45:00+00:00,Villarreal,Sabah FK,Sabah FK,4-2-3-1,Amin Ramazanov,327995,G,remplacant,espn
+2026-12-08T16:49:24+00:00,401915372,uefa.champions,,2026-12-08T17:45:00+00:00,Villarreal,Sabah FK,Sabah FK,4-2-3-1,Rodrigo Fernandes,274346,M,remplacant,espn
+2026-12-08T16:49:24+00:00,401915372,uefa.champions,,2026-12-08T17:45:00+00:00,Villarreal,Sabah FK,Sabah FK,4-2-3-1,Rauf Rustamli,342959,M,remplacant,espn
+2026-12-08T16:49:24+00:00,401915372,uefa.champions,,2026-12-08T17:45:00+00:00,Villarreal,Sabah FK,Sabah FK,4-2-3-1,Rahman Dashdamirov,290642,D,remplacant,espn
+2026-12-08T16:49:24+00:00,401915372,uefa.champions,,2026-12-08T17:45:00+00:00,Villarreal,Sabah FK,Sabah FK,4-2-3-1,Tellur Mutallimov,237718,D,remplacant,espn
+2026-12-08T16:49:24+00:00,401915372,uefa.champions,,2026-12-08T17:45:00+00:00,Villarreal,Sabah FK,Sabah FK,4-2-3-1,Khayal Aliyev,374108,M,remplacant,espn
+2026-12-08T16:49:24+00:00,401915372,uefa.champions,,2026-12-08T17:45:00+00:00,Villarreal,Sabah FK,Sabah FK,4-2-3-1,Abdulakh Khaybulaev,338216,M,remplacant,espn
+2026-12-08T16:49:24+00:00,401915372,uefa.champions,,2026-12-08T17:45:00+00:00,Villarreal,Sabah FK,Sabah FK,4-2-3-1,Du Queiroz,321356,M,remplacant,espn
+2026-12-08T16:49:24+00:00,401915372,uefa.champions,,2026-12-08T17:45:00+00:00,Villarreal,Sabah FK,Sabah FK,4-2-3-1,Kaheem Parris,268529,M,remplacant,espn
+2026-12-08T16:49:24+00:00,401915372,uefa.champions,,2026-12-08T17:45:00+00:00,Villarreal,Sabah FK,Sabah FK,4-2-3-1,Orphé Mbina,308907,F,remplacant,espn
+2026-12-08T16:49:24+00:00,401915372,uefa.champions,,2026-12-08T17:45:00+00:00,Villarreal,Sabah FK,Sabah FK,4-2-3-1,Aleksey Isayev,274878,M,remplacant,espn
