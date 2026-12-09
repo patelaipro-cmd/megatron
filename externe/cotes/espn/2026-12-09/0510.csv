@@ -1,0 +1,3 @@
+collecte_le,source,bookmaker,type_ligne,division,coup_envoi,domicile,exterieur,evenement_id,cote_H,cote_D,cote_A,minutes_avant,horizon,url,sha256_brut,marche
+2026-12-09T05:10:00+00:00,espn,DraftKings,courante,SP1,2026-12-09T19:00+00:00,Rayo Vallecano,Athletic Club,401882849,3.05,3.25,2.4,830.0,hors_fenetre,https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261209,064caf1ccde3e8205ed95e266f1868adbc6b102d09f0eaa5081e0e23a0d2ca8e,1X2
+2026-12-09T05:10:00+00:00,espn,DraftKings,ouverture,SP1,2026-12-09T19:00+00:00,Rayo Vallecano,Athletic Club,401882849,3.0,3.35,2.3,830.0,ouverture,https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261209,064caf1ccde3e8205ed95e266f1868adbc6b102d09f0eaa5081e0e23a0d2ca8e,1X2
