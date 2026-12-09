@@ -1,0 +1,91 @@
+collecte_le,event_id,ligue,division,coup_envoi,domicile,exterieur,equipe,formation,joueur,joueur_id,poste,statut,source
+2026-12-09T16:54:59+00:00,401915283,uefa.champions,,2026-12-09T17:45:00+00:00,Real Betis,Como,Real Betis,4-2-3-1,Álvaro Valles,283892,G,titulaire,espn
+2026-12-09T16:54:59+00:00,401915283,uefa.champions,,2026-12-09T17:45:00+00:00,Real Betis,Como,Real Betis,4-2-3-1,Diego Llorente,181530,D,titulaire,espn
+2026-12-09T16:54:59+00:00,401915283,uefa.champions,,2026-12-09T17:45:00+00:00,Real Betis,Como,Real Betis,4-2-3-1,Natan,301526,D,titulaire,espn
+2026-12-09T16:54:59+00:00,401915283,uefa.champions,,2026-12-09T17:45:00+00:00,Real Betis,Como,Real Betis,4-2-3-1,Fran García,213050,D,titulaire,espn
+2026-12-09T16:54:59+00:00,401915283,uefa.champions,,2026-12-09T17:45:00+00:00,Real Betis,Como,Real Betis,4-2-3-1,Aitor Ruibal,268601,D,titulaire,espn
+2026-12-09T16:54:59+00:00,401915283,uefa.champions,,2026-12-09T17:45:00+00:00,Real Betis,Como,Real Betis,4-2-3-1,Isco,143564,M,titulaire,espn
+2026-12-09T16:54:59+00:00,401915283,uefa.champions,,2026-12-09T17:45:00+00:00,Real Betis,Como,Real Betis,4-2-3-1,Dani Ceballos,202717,M,titulaire,espn
+2026-12-09T16:54:59+00:00,401915283,uefa.champions,,2026-12-09T17:45:00+00:00,Real Betis,Como,Real Betis,4-2-3-1,Antony,281558,M,titulaire,espn
+2026-12-09T16:54:59+00:00,401915283,uefa.champions,,2026-12-09T17:45:00+00:00,Real Betis,Como,Real Betis,4-2-3-1,Facundo Bernal,359912,M,titulaire,espn
+2026-12-09T16:54:59+00:00,401915283,uefa.champions,,2026-12-09T17:45:00+00:00,Real Betis,Como,Real Betis,4-2-3-1,Abde Ezzalzouli,300912,M,titulaire,espn
+2026-12-09T16:54:59+00:00,401915283,uefa.champions,,2026-12-09T17:45:00+00:00,Real Betis,Como,Real Betis,4-2-3-1,Troy Parrott,279790,F,titulaire,espn
+2026-12-09T16:54:59+00:00,401915283,uefa.champions,,2026-12-09T17:45:00+00:00,Real Betis,Como,Real Betis,4-2-3-1,Marc Roca,242008,M,remplacant,espn
+2026-12-09T16:54:59+00:00,401915283,uefa.champions,,2026-12-09T17:45:00+00:00,Real Betis,Como,Real Betis,4-2-3-1,Ángel Ortiz,395941,D,remplacant,espn
+2026-12-09T16:54:59+00:00,401915283,uefa.champions,,2026-12-09T17:45:00+00:00,Real Betis,Como,Real Betis,4-2-3-1,Pablo Fornals,227714,M,remplacant,espn
+2026-12-09T16:54:59+00:00,401915283,uefa.champions,,2026-12-09T17:45:00+00:00,Real Betis,Como,Real Betis,4-2-3-1,José Morante,411284,F,remplacant,espn
+2026-12-09T16:54:59+00:00,401915283,uefa.champions,,2026-12-09T17:45:00+00:00,Real Betis,Como,Real Betis,4-2-3-1,Nelson Deossa,322908,M,remplacant,espn
+2026-12-09T16:54:59+00:00,401915283,uefa.champions,,2026-12-09T17:45:00+00:00,Real Betis,Como,Real Betis,4-2-3-1,Rodrigo Riquelme,70224,M,remplacant,espn
+2026-12-09T16:54:59+00:00,401915283,uefa.champions,,2026-12-09T17:45:00+00:00,Real Betis,Como,Real Betis,4-2-3-1,Álvaro Fidalgo,283827,M,remplacant,espn
+2026-12-09T16:54:59+00:00,401915283,uefa.champions,,2026-12-09T17:45:00+00:00,Real Betis,Como,Real Betis,4-2-3-1,Cucho Hernández,336809,F,remplacant,espn
+2026-12-09T16:54:59+00:00,401915283,uefa.champions,,2026-12-09T17:45:00+00:00,Real Betis,Como,Real Betis,4-2-3-1,Marc Bartra,145078,D,remplacant,espn
+2026-12-09T16:54:59+00:00,401915283,uefa.champions,,2026-12-09T17:45:00+00:00,Real Betis,Como,Real Betis,4-2-3-1,Valentín Gómez,336480,D,remplacant,espn
+2026-12-09T16:54:59+00:00,401915283,uefa.champions,,2026-12-09T17:45:00+00:00,Real Betis,Como,Real Betis,4-2-3-1,Diego Conde,279660,G,remplacant,espn
+2026-12-09T16:54:59+00:00,401915283,uefa.champions,,2026-12-09T17:45:00+00:00,Real Betis,Como,Real Betis,4-2-3-1,Junior Firpo,269655,D,remplacant,espn
+2026-12-09T16:54:59+00:00,401915283,uefa.champions,,2026-12-09T17:45:00+00:00,Real Betis,Como,Como,4-2-3-1,Jean Butez,214740,G,titulaire,espn
+2026-12-09T16:54:59+00:00,401915283,uefa.champions,,2026-12-09T17:45:00+00:00,Real Betis,Como,Como,4-2-3-1,Marc-Oliver Kempf,175887,D,titulaire,espn
+2026-12-09T16:54:59+00:00,401915283,uefa.champions,,2026-12-09T17:45:00+00:00,Real Betis,Como,Como,4-2-3-1,Jacobo Ramón,380318,D,titulaire,espn
+2026-12-09T16:54:59+00:00,401915283,uefa.champions,,2026-12-09T17:45:00+00:00,Real Betis,Como,Como,4-2-3-1,Álex Valle,192146,D,titulaire,espn
+2026-12-09T16:54:59+00:00,401915283,uefa.champions,,2026-12-09T17:45:00+00:00,Real Betis,Como,Como,4-2-3-1,Yan Couto,297084,D,titulaire,espn
+2026-12-09T16:54:59+00:00,401915283,uefa.champions,,2026-12-09T17:45:00+00:00,Real Betis,Como,Como,4-2-3-1,Lucas Da Cunha,291285,M,titulaire,espn
+2026-12-09T16:54:59+00:00,401915283,uefa.champions,,2026-12-09T17:45:00+00:00,Real Betis,Como,Como,4-2-3-1,Trevoh Chalobah,227784,M,titulaire,espn
+2026-12-09T16:54:59+00:00,401915283,uefa.champions,,2026-12-09T17:45:00+00:00,Real Betis,Como,Como,4-2-3-1,Maxence Caqueret,265912,M,titulaire,espn
+2026-12-09T16:54:59+00:00,401915283,uefa.champions,,2026-12-09T17:45:00+00:00,Real Betis,Como,Como,4-2-3-1,Máximo Perrone,309241,M,titulaire,espn
+2026-12-09T16:54:59+00:00,401915283,uefa.champions,,2026-12-09T17:45:00+00:00,Real Betis,Como,Como,4-2-3-1,Nico Paz,337970,M,titulaire,espn
+2026-12-09T16:54:59+00:00,401915283,uefa.champions,,2026-12-09T17:45:00+00:00,Real Betis,Como,Como,4-2-3-1,Assane Diao,364742,F,titulaire,espn
+2026-12-09T16:54:59+00:00,401915283,uefa.champions,,2026-12-09T17:45:00+00:00,Real Betis,Como,Como,4-2-3-1,Lorenzo Luigi Ginelli,3140451,G,remplacant,espn
+2026-12-09T16:54:59+00:00,401915283,uefa.champions,,2026-12-09T17:45:00+00:00,Real Betis,Como,Como,4-2-3-1,Mattia Liberali,387723,M,remplacant,espn
+2026-12-09T16:54:59+00:00,401915283,uefa.champions,,2026-12-09T17:45:00+00:00,Real Betis,Como,Como,4-2-3-1,Ivan Smolcic,323273,D,remplacant,espn
+2026-12-09T16:54:59+00:00,401915283,uefa.champions,,2026-12-09T17:45:00+00:00,Real Betis,Como,Como,4-2-3-1,Samuele Ricci,276822,M,remplacant,espn
+2026-12-09T16:54:59+00:00,401915283,uefa.champions,,2026-12-09T17:45:00+00:00,Real Betis,Como,Como,4-2-3-1,Tasos Douvikas,262071,F,remplacant,espn
+2026-12-09T16:54:59+00:00,401915283,uefa.champions,,2026-12-09T17:45:00+00:00,Real Betis,Como,Como,4-2-3-1,Matteo Papaccioli,411276,M,remplacant,espn
+2026-12-09T16:54:59+00:00,401915283,uefa.champions,,2026-12-09T17:45:00+00:00,Real Betis,Como,Como,4-2-3-1,Kaiki,317233,D,remplacant,espn
+2026-12-09T16:54:59+00:00,401915283,uefa.champions,,2026-12-09T17:45:00+00:00,Real Betis,Como,Como,4-2-3-1,Martin Baturina,311475,M,remplacant,espn
+2026-12-09T16:54:59+00:00,401915283,uefa.champions,,2026-12-09T17:45:00+00:00,Real Betis,Como,Como,4-2-3-1,Alberto Dossena,252372,D,remplacant,espn
+2026-12-09T16:54:59+00:00,401915283,uefa.champions,,2026-12-09T17:45:00+00:00,Real Betis,Como,Como,4-2-3-1,Robert Sánchez,108662,G,remplacant,espn
+2026-12-09T16:54:59+00:00,401915282,uefa.champions,,2026-12-09T17:45:00+00:00,Slovan Bratislava,Shakhtar Donetsk,Slovan Bratislava,4-3-3,Aleksander Popovic,140813,G,titulaire,espn
+2026-12-09T16:54:59+00:00,401915282,uefa.champions,,2026-12-09T17:45:00+00:00,Slovan Bratislava,Shakhtar Donetsk,Slovan Bratislava,4-3-3,Sandro Cruz,340556,D,titulaire,espn
+2026-12-09T16:54:59+00:00,401915282,uefa.champions,,2026-12-09T17:45:00+00:00,Slovan Bratislava,Shakhtar Donetsk,Slovan Bratislava,4-3-3,Daiki Matsuoka,286533,D,titulaire,espn
+2026-12-09T16:54:59+00:00,401915282,uefa.champions,,2026-12-09T17:45:00+00:00,Slovan Bratislava,Shakhtar Donetsk,Slovan Bratislava,4-3-3,Kenan Bajric,238958,D,titulaire,espn
+2026-12-09T16:54:59+00:00,401915282,uefa.champions,,2026-12-09T17:45:00+00:00,Slovan Bratislava,Shakhtar Donetsk,Slovan Bratislava,4-3-3,Svetozar Markovic,260751,D,titulaire,espn
+2026-12-09T16:54:59+00:00,401915282,uefa.champions,,2026-12-09T17:45:00+00:00,Slovan Bratislava,Shakhtar Donetsk,Slovan Bratislava,4-3-3,Rahim Ibrahim,386509,M,titulaire,espn
+2026-12-09T16:54:59+00:00,401915282,uefa.champions,,2026-12-09T17:45:00+00:00,Slovan Bratislava,Shakhtar Donetsk,Slovan Bratislava,4-3-3,Artur Gajdos,340723,M,titulaire,espn
+2026-12-09T16:54:59+00:00,401915282,uefa.champions,,2026-12-09T17:45:00+00:00,Slovan Bratislava,Shakhtar Donetsk,Slovan Bratislava,4-3-3,Peter Pokorny,307484,M,titulaire,espn
+2026-12-09T16:54:59+00:00,401915282,uefa.champions,,2026-12-09T17:45:00+00:00,Slovan Bratislava,Shakhtar Donetsk,Slovan Bratislava,4-3-3,Suleiman Camara,310419,F,titulaire,espn
+2026-12-09T16:54:59+00:00,401915282,uefa.champions,,2026-12-09T17:45:00+00:00,Slovan Bratislava,Shakhtar Donetsk,Slovan Bratislava,4-3-3,Adam Griger,312584,F,titulaire,espn
+2026-12-09T16:54:59+00:00,401915282,uefa.champions,,2026-12-09T17:45:00+00:00,Slovan Bratislava,Shakhtar Donetsk,Slovan Bratislava,4-3-3,Nino Marcelli,360153,F,titulaire,espn
+2026-12-09T16:54:59+00:00,401915282,uefa.champions,,2026-12-09T17:45:00+00:00,Slovan Bratislava,Shakhtar Donetsk,Slovan Bratislava,4-3-3,Dominik Takac,275486,G,remplacant,espn
+2026-12-09T16:54:59+00:00,401915282,uefa.champions,,2026-12-09T17:45:00+00:00,Slovan Bratislava,Shakhtar Donetsk,Slovan Bratislava,4-3-3,Matus Macik,258736,G,remplacant,espn
+2026-12-09T16:54:59+00:00,401915282,uefa.champions,,2026-12-09T17:45:00+00:00,Slovan Bratislava,Shakhtar Donetsk,Slovan Bratislava,4-3-3,Kevin Wimmer,174526,D,remplacant,espn
+2026-12-09T16:54:59+00:00,401915282,uefa.champions,,2026-12-09T17:45:00+00:00,Slovan Bratislava,Shakhtar Donetsk,Slovan Bratislava,4-3-3,Róbert Tománek,3107812,D,remplacant,espn
+2026-12-09T16:54:59+00:00,401915282,uefa.champions,,2026-12-09T17:45:00+00:00,Slovan Bratislava,Shakhtar Donetsk,Slovan Bratislava,4-3-3,Alexej Maros,395638,F,remplacant,espn
+2026-12-09T16:54:59+00:00,401915282,uefa.champions,,2026-12-09T17:45:00+00:00,Slovan Bratislava,Shakhtar Donetsk,Slovan Bratislava,4-3-3,Cristian Martínez,176145,M,remplacant,espn
+2026-12-09T16:54:59+00:00,401915282,uefa.champions,,2026-12-09T17:45:00+00:00,Slovan Bratislava,Shakhtar Donetsk,Slovan Bratislava,4-3-3,Roman Cerepkai,335914,F,remplacant,espn
+2026-12-09T16:54:59+00:00,401915282,uefa.champions,,2026-12-09T17:45:00+00:00,Slovan Bratislava,Shakhtar Donetsk,Slovan Bratislava,4-3-3,César Blackman,260346,D,remplacant,espn
+2026-12-09T16:54:59+00:00,401915282,uefa.champions,,2026-12-09T17:45:00+00:00,Slovan Bratislava,Shakhtar Donetsk,Slovan Bratislava,4-3-3,Sahmkou Camara,356479,D,remplacant,espn
+2026-12-09T16:54:59+00:00,401915282,uefa.champions,,2026-12-09T17:45:00+00:00,Slovan Bratislava,Shakhtar Donetsk,Slovan Bratislava,4-3-3,Leo Hofstädter,3099044,M,remplacant,espn
+2026-12-09T16:54:59+00:00,401915282,uefa.champions,,2026-12-09T17:45:00+00:00,Slovan Bratislava,Shakhtar Donetsk,Slovan Bratislava,4-3-3,Samuel Kozlovsky,321179,D,remplacant,espn
+2026-12-09T16:54:59+00:00,401915282,uefa.champions,,2026-12-09T17:45:00+00:00,Slovan Bratislava,Shakhtar Donetsk,Slovan Bratislava,4-3-3,Tigran Barseghyan,235045,M,remplacant,espn
+2026-12-09T16:54:59+00:00,401915282,uefa.champions,,2026-12-09T17:45:00+00:00,Slovan Bratislava,Shakhtar Donetsk,Shakhtar Donetsk,4-1-4-1,Dmytro Riznyk,276081,G,titulaire,espn
+2026-12-09T16:54:59+00:00,401915282,uefa.champions,,2026-12-09T17:45:00+00:00,Slovan Bratislava,Shakhtar Donetsk,Shakhtar Donetsk,4-1-4-1,Pedrinho,313078,D,titulaire,espn
+2026-12-09T16:54:59+00:00,401915282,uefa.champions,,2026-12-09T17:45:00+00:00,Slovan Bratislava,Shakhtar Donetsk,Shakhtar Donetsk,4-1-4-1,Vinícius Tobias,307928,D,titulaire,espn
+2026-12-09T16:54:59+00:00,401915282,uefa.champions,,2026-12-09T17:45:00+00:00,Slovan Bratislava,Shakhtar Donetsk,Shakhtar Donetsk,4-1-4-1,Alaa Ghram,314433,D,titulaire,espn
+2026-12-09T16:54:59+00:00,401915282,uefa.champions,,2026-12-09T17:45:00+00:00,Slovan Bratislava,Shakhtar Donetsk,Shakhtar Donetsk,4-1-4-1,Mykola Matviyenko,226181,D,titulaire,espn
+2026-12-09T16:54:59+00:00,401915282,uefa.champions,,2026-12-09T17:45:00+00:00,Slovan Bratislava,Shakhtar Donetsk,Shakhtar Donetsk,4-1-4-1,Yehor Nazaryna,235680,M,titulaire,espn
+2026-12-09T16:54:59+00:00,401915282,uefa.champions,,2026-12-09T17:45:00+00:00,Slovan Bratislava,Shakhtar Donetsk,Shakhtar Donetsk,4-1-4-1,Alisson Santana,359420,M,titulaire,espn
+2026-12-09T16:54:59+00:00,401915282,uefa.champions,,2026-12-09T17:45:00+00:00,Slovan Bratislava,Shakhtar Donetsk,Shakhtar Donetsk,4-1-4-1,Marlon Gomes,314851,M,titulaire,espn
+2026-12-09T16:54:59+00:00,401915282,uefa.champions,,2026-12-09T17:45:00+00:00,Slovan Bratislava,Shakhtar Donetsk,Shakhtar Donetsk,4-1-4-1,Oleh Ocheretko,338311,M,titulaire,espn
+2026-12-09T16:54:59+00:00,401915282,uefa.champions,,2026-12-09T17:45:00+00:00,Slovan Bratislava,Shakhtar Donetsk,Shakhtar Donetsk,4-1-4-1,Gleiker Mendoza,382379,M,titulaire,espn
+2026-12-09T16:54:59+00:00,401915282,uefa.champions,,2026-12-09T17:45:00+00:00,Slovan Bratislava,Shakhtar Donetsk,Shakhtar Donetsk,4-1-4-1,Luca Meirelles,396504,F,titulaire,espn
+2026-12-09T16:54:59+00:00,401915282,uefa.champions,,2026-12-09T17:45:00+00:00,Slovan Bratislava,Shakhtar Donetsk,Shakhtar Donetsk,4-1-4-1,Kiril Fesiun,323228,G,remplacant,espn
+2026-12-09T16:54:59+00:00,401915282,uefa.champions,,2026-12-09T17:45:00+00:00,Slovan Bratislava,Shakhtar Donetsk,Shakhtar Donetsk,4-1-4-1,Lucas Ferreira,383068,M,remplacant,espn
+2026-12-09T16:54:59+00:00,401915282,uefa.champions,,2026-12-09T17:45:00+00:00,Slovan Bratislava,Shakhtar Donetsk,Shakhtar Donetsk,4-1-4-1,Lassina Traoré,268019,D,remplacant,espn
+2026-12-09T16:54:59+00:00,401915282,uefa.champions,,2026-12-09T17:45:00+00:00,Slovan Bratislava,Shakhtar Donetsk,Shakhtar Donetsk,4-1-4-1,Oleksandr Karavaev,208788,M,remplacant,espn
+2026-12-09T16:54:59+00:00,401915282,uefa.champions,,2026-12-09T17:45:00+00:00,Slovan Bratislava,Shakhtar Donetsk,Shakhtar Donetsk,4-1-4-1,Newertton,361629,M,remplacant,espn
+2026-12-09T16:54:59+00:00,401915282,uefa.champions,,2026-12-09T17:45:00+00:00,Slovan Bratislava,Shakhtar Donetsk,Shakhtar Donetsk,4-1-4-1,Dmytro Kryskiv,326670,M,remplacant,espn
+2026-12-09T16:54:59+00:00,401915282,uefa.champions,,2026-12-09T17:45:00+00:00,Slovan Bratislava,Shakhtar Donetsk,Shakhtar Donetsk,4-1-4-1,Valeriy Bondar,276070,D,remplacant,espn
+2026-12-09T16:54:59+00:00,401915282,uefa.champions,,2026-12-09T17:45:00+00:00,Slovan Bratislava,Shakhtar Donetsk,Shakhtar Donetsk,4-1-4-1,Marlon,200651,D,remplacant,espn
+2026-12-09T16:54:59+00:00,401915282,uefa.champions,,2026-12-09T17:45:00+00:00,Slovan Bratislava,Shakhtar Donetsk,Shakhtar Donetsk,4-1-4-1,Prosper Obah,365817,M,remplacant,espn
+2026-12-09T16:54:59+00:00,401915282,uefa.champions,,2026-12-09T17:45:00+00:00,Slovan Bratislava,Shakhtar Donetsk,Shakhtar Donetsk,4-1-4-1,Gabriel Teixeira,361399,F,remplacant,espn
+2026-12-09T16:54:59+00:00,401915282,uefa.champions,,2026-12-09T17:45:00+00:00,Slovan Bratislava,Shakhtar Donetsk,Shakhtar Donetsk,4-1-4-1,Isaque,382970,M,remplacant,espn
+2026-12-09T16:54:59+00:00,401915282,uefa.champions,,2026-12-09T17:45:00+00:00,Slovan Bratislava,Shakhtar Donetsk,Shakhtar Donetsk,4-1-4-1,Irakli Azarovi,289554,D,remplacant,espn
