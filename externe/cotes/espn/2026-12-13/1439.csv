@@ -1,0 +1,2 @@
+collecte_le,source,bookmaker,type_ligne,division,coup_envoi,domicile,exterieur,evenement_id,cote_H,cote_D,cote_A,minutes_avant,horizon,url,sha256_brut,marche
+2026-12-13T14:39:00+00:00,espn,DraftKings,courante,SP1,2026-12-13T15:15+00:00,Deportivo,Athletic Club,401882774,3.55,3.4,2.1,36.0,T-30,https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261213,0217657ff49cca34aeda5e1ed408d16edfd6571641a9b78c626fc1c7861d026e,1X2
