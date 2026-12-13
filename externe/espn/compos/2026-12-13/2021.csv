@@ -1,0 +1,46 @@
+collecte_le,event_id,ligue,division,coup_envoi,domicile,exterieur,equipe,formation,joueur,joueur_id,poste,statut,source
+2026-12-13T20:21:15+00:00,401885369,por.1,P1,2026-12-13T20:30:00+00:00,FC Porto,Estrela,FC Porto,4-3-3,Diogo Costa,238903,G,titulaire,espn
+2026-12-13T20:21:15+00:00,401885369,por.1,P1,2026-12-13T20:30:00+00:00,FC Porto,Estrela,FC Porto,4-3-3,Jan Bednarek,221788,D,titulaire,espn
+2026-12-13T20:21:15+00:00,401885369,por.1,P1,2026-12-13T20:30:00+00:00,FC Porto,Estrela,FC Porto,4-3-3,Jakub Kiwior,304965,D,titulaire,espn
+2026-12-13T20:21:15+00:00,401885369,por.1,P1,2026-12-13T20:30:00+00:00,FC Porto,Estrela,FC Porto,4-3-3,Hwang In-Beom,280061,M,remplacant,espn
+2026-12-13T20:21:15+00:00,401885369,por.1,P1,2026-12-13T20:30:00+00:00,FC Porto,Estrela,FC Porto,4-3-3,Cláudio Ramos,142670,G,remplacant,espn
+2026-12-13T20:21:15+00:00,401885369,por.1,P1,2026-12-13T20:30:00+00:00,FC Porto,Estrela,FC Porto,4-3-3,Alan Varela,307601,M,titulaire,espn
+2026-12-13T20:21:15+00:00,401885369,por.1,P1,2026-12-13T20:30:00+00:00,FC Porto,Estrela,FC Porto,4-3-3,Pablo Rosario,223776,M,remplacant,espn
+2026-12-13T20:21:15+00:00,401885369,por.1,P1,2026-12-13T20:30:00+00:00,FC Porto,Estrela,FC Porto,4-3-3,Seko Fofana,184118,M,remplacant,espn
+2026-12-13T20:21:15+00:00,401885369,por.1,P1,2026-12-13T20:30:00+00:00,FC Porto,Estrela,FC Porto,4-3-3,Oskar Pietuszewski,375383,F,titulaire,espn
+2026-12-13T20:21:15+00:00,401885369,por.1,P1,2026-12-13T20:30:00+00:00,FC Porto,Estrela,FC Porto,4-3-3,Zaidu Sanusi,289513,D,remplacant,espn
+2026-12-13T20:21:15+00:00,401885369,por.1,P1,2026-12-13T20:30:00+00:00,FC Porto,Estrela,FC Porto,4-3-3,Chris Smalling,123605,D,remplacant,espn
+2026-12-13T20:21:15+00:00,401885369,por.1,P1,2026-12-13T20:30:00+00:00,FC Porto,Estrela,FC Porto,4-3-3,Victor Froholdt,373520,M,titulaire,espn
+2026-12-13T20:21:15+00:00,401885369,por.1,P1,2026-12-13T20:30:00+00:00,FC Porto,Estrela,FC Porto,4-3-3,Samu Aghehowa,364815,F,remplacant,espn
+2026-12-13T20:21:15+00:00,401885369,por.1,P1,2026-12-13T20:30:00+00:00,FC Porto,Estrela,FC Porto,4-3-3,Moura,274289,D,remplacant,espn
+2026-12-13T20:21:15+00:00,401885369,por.1,P1,2026-12-13T20:30:00+00:00,FC Porto,Estrela,FC Porto,4-3-3,Nehuén Pérez,268437,D,remplacant,espn
+2026-12-13T20:21:15+00:00,401885369,por.1,P1,2026-12-13T20:30:00+00:00,FC Porto,Estrela,FC Porto,4-3-3,William Gomes,376664,F,remplacant,espn
+2026-12-13T20:21:15+00:00,401885369,por.1,P1,2026-12-13T20:30:00+00:00,FC Porto,Estrela,FC Porto,4-3-3,Souza,371532,D,remplacant,espn
+2026-12-13T20:21:15+00:00,401885369,por.1,P1,2026-12-13T20:30:00+00:00,FC Porto,Estrela,FC Porto,4-3-3,Pepê,256909,F,titulaire,espn
+2026-12-13T20:21:15+00:00,401885369,por.1,P1,2026-12-13T20:30:00+00:00,FC Porto,Estrela,FC Porto,4-3-3,Martim Fernandes,364657,D,titulaire,espn
+2026-12-13T20:21:15+00:00,401885369,por.1,P1,2026-12-13T20:30:00+00:00,FC Porto,Estrela,FC Porto,4-3-3,Gabri Veiga,307381,M,titulaire,espn
+2026-12-13T20:21:15+00:00,401885369,por.1,P1,2026-12-13T20:30:00+00:00,FC Porto,Estrela,FC Porto,4-3-3,André Silva,3368,F,titulaire,espn
+2026-12-13T20:21:15+00:00,401885369,por.1,P1,2026-12-13T20:30:00+00:00,FC Porto,Estrela,FC Porto,4-3-3,Alberto Costa,346111,D,titulaire,espn
+2026-12-13T20:21:15+00:00,401885369,por.1,P1,2026-12-13T20:30:00+00:00,FC Porto,Estrela,FC Porto,4-3-3,Borja Sainz,292268,F,remplacant,espn
+2026-12-13T20:21:15+00:00,401885369,por.1,P1,2026-12-13T20:30:00+00:00,FC Porto,Estrela,Estrela,4-2-3-1,Leo Linck,310822,G,titulaire,espn
+2026-12-13T20:21:15+00:00,401885369,por.1,P1,2026-12-13T20:30:00+00:00,FC Porto,Estrela,Estrela,4-2-3-1,Bernardo Schappo,303631,D,titulaire,espn
+2026-12-13T20:21:15+00:00,401885369,por.1,P1,2026-12-13T20:30:00+00:00,FC Porto,Estrela,Estrela,4-2-3-1,Stefan Lekovic,342146,D,titulaire,espn
+2026-12-13T20:21:15+00:00,401885369,por.1,P1,2026-12-13T20:30:00+00:00,FC Porto,Estrela,Estrela,4-2-3-1,Luan Patrick,297764,D,titulaire,espn
+2026-12-13T20:21:15+00:00,401885369,por.1,P1,2026-12-13T20:30:00+00:00,FC Porto,Estrela,Estrela,4-2-3-1,Lucas Mincarelli,367924,D,titulaire,espn
+2026-12-13T20:21:15+00:00,401885369,por.1,P1,2026-12-13T20:30:00+00:00,FC Porto,Estrela,Estrela,4-2-3-1,Kevin Höög Jansson,364988,M,titulaire,espn
+2026-12-13T20:21:15+00:00,401885369,por.1,P1,2026-12-13T20:30:00+00:00,FC Porto,Estrela,Estrela,4-2-3-1,Alisson Souza,399173,M,titulaire,espn
+2026-12-13T20:21:15+00:00,401885369,por.1,P1,2026-12-13T20:30:00+00:00,FC Porto,Estrela,Estrela,4-2-3-1,Lovro Zvonarek,346760,M,titulaire,espn
+2026-12-13T20:21:15+00:00,401885369,por.1,P1,2026-12-13T20:30:00+00:00,FC Porto,Estrela,Estrela,4-2-3-1,Joan Jordán,208850,M,titulaire,espn
+2026-12-13T20:21:15+00:00,401885369,por.1,P1,2026-12-13T20:30:00+00:00,FC Porto,Estrela,Estrela,4-2-3-1,Ianis Stoica,267578,M,titulaire,espn
+2026-12-13T20:21:15+00:00,401885369,por.1,P1,2026-12-13T20:30:00+00:00,FC Porto,Estrela,Estrela,4-2-3-1,Leandro Antonetti,332252,F,titulaire,espn
+2026-12-13T20:21:15+00:00,401885369,por.1,P1,2026-12-13T20:30:00+00:00,FC Porto,Estrela,Estrela,4-2-3-1,Henrique Poniewas,418460,F,remplacant,espn
+2026-12-13T20:21:15+00:00,401885369,por.1,P1,2026-12-13T20:30:00+00:00,FC Porto,Estrela,Estrela,4-2-3-1,René Mitongo,403318,F,remplacant,espn
+2026-12-13T20:21:15+00:00,401885369,por.1,P1,2026-12-13T20:30:00+00:00,FC Porto,Estrela,Estrela,4-2-3-1,Eddy Doué,418107,M,remplacant,espn
+2026-12-13T20:21:15+00:00,401885369,por.1,P1,2026-12-13T20:30:00+00:00,FC Porto,Estrela,Estrela,4-2-3-1,Tom Moustier,340086,M,remplacant,espn
+2026-12-13T20:21:15+00:00,401885369,por.1,P1,2026-12-13T20:30:00+00:00,FC Porto,Estrela,Estrela,4-2-3-1,Bénito,3100742,M,remplacant,espn
+2026-12-13T20:21:15+00:00,401885369,por.1,P1,2026-12-13T20:30:00+00:00,FC Porto,Estrela,Estrela,4-2-3-1,Emerson Vanga,409905,M,remplacant,espn
+2026-12-13T20:21:15+00:00,401885369,por.1,P1,2026-12-13T20:30:00+00:00,FC Porto,Estrela,Estrela,4-2-3-1,Santiago Serra,403376,M,remplacant,espn
+2026-12-13T20:21:15+00:00,401885369,por.1,P1,2026-12-13T20:30:00+00:00,FC Porto,Estrela,Estrela,4-2-3-1,Diogo Pinto,362113,G,remplacant,espn
+2026-12-13T20:21:15+00:00,401885369,por.1,P1,2026-12-13T20:30:00+00:00,FC Porto,Estrela,Estrela,4-2-3-1,Rafa Soares,219663,D,remplacant,espn
+2026-12-13T20:21:15+00:00,401885369,por.1,P1,2026-12-13T20:30:00+00:00,FC Porto,Estrela,Estrela,4-2-3-1,Atanas Chernev,338229,D,remplacant,espn
+2026-12-13T20:21:15+00:00,401885369,por.1,P1,2026-12-13T20:30:00+00:00,FC Porto,Estrela,Estrela,4-2-3-1,David Grilo,373606,G,remplacant,espn
