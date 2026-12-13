@@ -1,0 +1,3 @@
+collecte_le,source,bookmaker,type_ligne,division,coup_envoi,domicile,exterieur,evenement_id,cote_H,cote_D,cote_A,minutes_avant,horizon,url,sha256_brut,marche
+2026-12-13T14:09:00+00:00,espn,DraftKings,courante,D1,2026-12-13T14:30+00:00,Mainz,SC Freiburg,401884706,2.45,3.2,2.75,21.0,T-30,https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261213,a8930d61ec2f9be4645de017d834bf2202d9fcaef8dc179063857f4e9b2a28ff,1X2
+2026-12-13T14:09:00+00:00,espn,DraftKings,courante,SP1,2026-12-13T15:15+00:00,Deportivo,Athletic Club,401882774,3.45,3.45,2.15,66.0,T-60,https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261213,b4059e45edb0a8767cf0d1b168d5eee29823a7cc0d2ca764cf8d041199d9e93a,1X2
