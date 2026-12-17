@@ -1,0 +1,816 @@
+collecte_le,event_id,ligue,division,coup_envoi,domicile,exterieur,equipe,formation,joueur,joueur_id,poste,statut,source
+2026-12-17T19:46:33+00:00,401881214,eng.4,E3,2026-12-17T20:00:00+00:00,Crewe Alexandra,Salford City,Crewe Alexandra,4-2-3-1,Ian Lawlor,172531,G,titulaire,espn
+2026-12-17T19:46:33+00:00,401881214,eng.4,E3,2026-12-17T20:00:00+00:00,Crewe Alexandra,Salford City,Crewe Alexandra,4-2-3-1,Joshua Stephenson,408469,CD-L,titulaire,espn
+2026-12-17T19:46:33+00:00,401881214,eng.4,E3,2026-12-17T20:00:00+00:00,Crewe Alexandra,Salford City,Crewe Alexandra,4-2-3-1,Luke Offord,268425,CD-R,titulaire,espn
+2026-12-17T19:46:33+00:00,401881214,eng.4,E3,2026-12-17T20:00:00+00:00,Crewe Alexandra,Salford City,Crewe Alexandra,4-2-3-1,Reece Hutchinson,272606,LB,titulaire,espn
+2026-12-17T19:46:33+00:00,401881214,eng.4,E3,2026-12-17T20:00:00+00:00,Crewe Alexandra,Salford City,Crewe Alexandra,4-2-3-1,Lewis Billington,339182,RB,titulaire,espn
+2026-12-17T19:46:33+00:00,401881214,eng.4,E3,2026-12-17T20:00:00+00:00,Crewe Alexandra,Salford City,Crewe Alexandra,4-2-3-1,Joel Tabiner,324685,AM,titulaire,espn
+2026-12-17T19:46:33+00:00,401881214,eng.4,E3,2026-12-17T20:00:00+00:00,Crewe Alexandra,Salford City,Crewe Alexandra,4-2-3-1,Joe White,126027,LM,titulaire,espn
+2026-12-17T19:46:33+00:00,401881214,eng.4,E3,2026-12-17T20:00:00+00:00,Crewe Alexandra,Salford City,Crewe Alexandra,4-2-3-1,Owen Lunt,346448,RM,titulaire,espn
+2026-12-17T19:46:33+00:00,401881214,eng.4,E3,2026-12-17T20:00:00+00:00,Crewe Alexandra,Salford City,Crewe Alexandra,4-2-3-1,Josh March,301286,F,titulaire,espn
+2026-12-17T19:46:33+00:00,401881214,eng.4,E3,2026-12-17T20:00:00+00:00,Crewe Alexandra,Salford City,Crewe Alexandra,4-2-3-1,Matús Holícek,345113,AM-L,titulaire,espn
+2026-12-17T19:46:33+00:00,401881214,eng.4,E3,2026-12-17T20:00:00+00:00,Crewe Alexandra,Salford City,Crewe Alexandra,4-2-3-1,Charlie McNeill,325548,AM-R,titulaire,espn
+2026-12-17T19:46:33+00:00,401881214,eng.4,E3,2026-12-17T20:00:00+00:00,Crewe Alexandra,Salford City,Crewe Alexandra,4-2-3-1,Mickey Demetriou,155750,D,remplacant,espn
+2026-12-17T19:46:33+00:00,401881214,eng.4,E3,2026-12-17T20:00:00+00:00,Crewe Alexandra,Salford City,Crewe Alexandra,4-2-3-1,James Jones,207511,M,remplacant,espn
+2026-12-17T19:46:33+00:00,401881214,eng.4,E3,2026-12-17T20:00:00+00:00,Crewe Alexandra,Salford City,Crewe Alexandra,4-2-3-1,Calum Agius,369485,F,remplacant,espn
+2026-12-17T19:46:33+00:00,401881214,eng.4,E3,2026-12-17T20:00:00+00:00,Crewe Alexandra,Salford City,Crewe Alexandra,4-2-3-1,Adrien Thibaut,390399,F,remplacant,espn
+2026-12-17T19:46:33+00:00,401881214,eng.4,E3,2026-12-17T20:00:00+00:00,Crewe Alexandra,Salford City,Crewe Alexandra,4-2-3-1,Jack Lankester,281534,M,remplacant,espn
+2026-12-17T19:46:33+00:00,401881214,eng.4,E3,2026-12-17T20:00:00+00:00,Crewe Alexandra,Salford City,Crewe Alexandra,4-2-3-1,Jordan Gibson,128917,M,remplacant,espn
+2026-12-17T19:46:33+00:00,401881214,eng.4,E3,2026-12-17T20:00:00+00:00,Crewe Alexandra,Salford City,Crewe Alexandra,4-2-3-1,Tom Booth,345854,G,remplacant,espn
+2026-12-17T19:46:33+00:00,401881214,eng.4,E3,2026-12-17T20:00:00+00:00,Crewe Alexandra,Salford City,Salford City,3-4-2-1,Will Norris,175239,G,titulaire,espn
+2026-12-17T19:46:33+00:00,401881214,eng.4,E3,2026-12-17T20:00:00+00:00,Crewe Alexandra,Salford City,Salford City,3-4-2-1,Dan Scarr,229801,CD,titulaire,espn
+2026-12-17T19:46:33+00:00,401881214,eng.4,E3,2026-12-17T20:00:00+00:00,Crewe Alexandra,Salford City,Salford City,3-4-2-1,Taylor Allen,290859,CD-L,titulaire,espn
+2026-12-17T19:46:33+00:00,401881214,eng.4,E3,2026-12-17T20:00:00+00:00,Crewe Alexandra,Salford City,Salford City,3-4-2-1,Will Aimson,201151,CD-R,titulaire,espn
+2026-12-17T19:46:33+00:00,401881214,eng.4,E3,2026-12-17T20:00:00+00:00,Crewe Alexandra,Salford City,Salford City,3-4-2-1,Joe Powell,243430,CM-L,titulaire,espn
+2026-12-17T19:46:33+00:00,401881214,eng.4,E3,2026-12-17T20:00:00+00:00,Crewe Alexandra,Salford City,Salford City,3-4-2-1,Elliott Bonds,271148,CM-R,titulaire,espn
+2026-12-17T19:46:33+00:00,401881214,eng.4,E3,2026-12-17T20:00:00+00:00,Crewe Alexandra,Salford City,Salford City,3-4-2-1,Abraham Odoh,301271,LM,titulaire,espn
+2026-12-17T19:46:33+00:00,401881214,eng.4,E3,2026-12-17T20:00:00+00:00,Crewe Alexandra,Salford City,Salford City,3-4-2-1,Nathan Asilmwe,362488,RM,titulaire,espn
+2026-12-17T19:46:33+00:00,401881214,eng.4,E3,2026-12-17T20:00:00+00:00,Crewe Alexandra,Salford City,Salford City,3-4-2-1,Macaulay Langstaff,252773,F,titulaire,espn
+2026-12-17T19:46:33+00:00,401881214,eng.4,E3,2026-12-17T20:00:00+00:00,Crewe Alexandra,Salford City,Salford City,3-4-2-1,Kelly N'Mai,324670,CF-L,titulaire,espn
+2026-12-17T19:46:33+00:00,401881214,eng.4,E3,2026-12-17T20:00:00+00:00,Crewe Alexandra,Salford City,Salford City,3-4-2-1,Ryan Graydon,280212,CF-R,titulaire,espn
+2026-12-17T19:46:33+00:00,401881214,eng.4,E3,2026-12-17T20:00:00+00:00,Crewe Alexandra,Salford City,Salford City,3-4-2-1,Luke Molyneux,243510,M,remplacant,espn
+2026-12-17T19:46:33+00:00,401881214,eng.4,E3,2026-12-17T20:00:00+00:00,Crewe Alexandra,Salford City,Salford City,3-4-2-1,Matt Butcher,225422,M,remplacant,espn
+2026-12-17T19:46:33+00:00,401881214,eng.4,E3,2026-12-17T20:00:00+00:00,Crewe Alexandra,Salford City,Salford City,3-4-2-1,Luke Garbutt,143535,D,remplacant,espn
+2026-12-17T19:46:33+00:00,401881214,eng.4,E3,2026-12-17T20:00:00+00:00,Crewe Alexandra,Salford City,Salford City,3-4-2-1,Daniel Udoh,235287,F,remplacant,espn
+2026-12-17T19:46:33+00:00,401881214,eng.4,E3,2026-12-17T20:00:00+00:00,Crewe Alexandra,Salford City,Salford City,3-4-2-1,Jorge Grant,190876,M,remplacant,espn
+2026-12-17T19:46:33+00:00,401881214,eng.4,E3,2026-12-17T20:00:00+00:00,Crewe Alexandra,Salford City,Salford City,3-4-2-1,Lee Burge,156887,G,remplacant,espn
+2026-12-17T19:46:33+00:00,401881214,eng.4,E3,2026-12-17T20:00:00+00:00,Crewe Alexandra,Salford City,Salford City,3-4-2-1,Adebola Oluwo,352899,D,remplacant,espn
+2026-12-17T19:46:33+00:00,401915731,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Ajax Amsterdam,Getafe,Ajax Amsterdam,4-3-3,Marc-André ter Stegen,140740,G,titulaire,espn
+2026-12-17T19:46:33+00:00,401915731,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Ajax Amsterdam,Getafe,Ajax Amsterdam,4-3-3,Aaron Bouwman,384127,CD-L,titulaire,espn
+2026-12-17T19:46:33+00:00,401915731,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Ajax Amsterdam,Getafe,Ajax Amsterdam,4-3-3,Thilo Kehrer,214401,CD-R,titulaire,espn
+2026-12-17T19:46:33+00:00,401915731,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Ajax Amsterdam,Getafe,Ajax Amsterdam,4-3-3,Youri Baas,305590,LB,titulaire,espn
+2026-12-17T19:46:33+00:00,401915731,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Ajax Amsterdam,Getafe,Ajax Amsterdam,4-3-3,Lucas Rosa,351281,RB,titulaire,espn
+2026-12-17T19:46:33+00:00,401915731,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Ajax Amsterdam,Getafe,Ajax Amsterdam,4-3-3,Sofyan Amrabat,195226,CM,titulaire,espn
+2026-12-17T19:46:33+00:00,401915731,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Ajax Amsterdam,Getafe,Ajax Amsterdam,4-3-3,Julian Brandt,197628,LM,titulaire,espn
+2026-12-17T19:46:33+00:00,401915731,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Ajax Amsterdam,Getafe,Ajax Amsterdam,4-3-3,Rayane Bounida,397492,RM,titulaire,espn
+2026-12-17T19:46:33+00:00,401915731,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Ajax Amsterdam,Getafe,Ajax Amsterdam,4-3-3,Tolu Arokodare,305372,F,titulaire,espn
+2026-12-17T19:46:33+00:00,401915731,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Ajax Amsterdam,Getafe,Ajax Amsterdam,4-3-3,Oscar Gloukh,325609,LF,titulaire,espn
+2026-12-17T19:46:33+00:00,401915731,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Ajax Amsterdam,Getafe,Ajax Amsterdam,4-3-3,Viktor Tsygankov,212231,RF,titulaire,espn
+2026-12-17T19:46:33+00:00,401915731,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Ajax Amsterdam,Getafe,Ajax Amsterdam,4-3-3,Dies Janse,368818,D,remplacant,espn
+2026-12-17T19:46:33+00:00,401915731,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Ajax Amsterdam,Getafe,Ajax Amsterdam,4-3-3,Maarten Paes,238919,G,remplacant,espn
+2026-12-17T19:46:33+00:00,401915731,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Ajax Amsterdam,Getafe,Ajax Amsterdam,4-3-3,Mohamed Abdalla,417684,M,remplacant,espn
+2026-12-17T19:46:33+00:00,401915731,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Ajax Amsterdam,Getafe,Ajax Amsterdam,4-3-3,Diego Pugno,397257,F,remplacant,espn
+2026-12-17T19:46:33+00:00,401915731,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Ajax Amsterdam,Getafe,Ajax Amsterdam,4-3-3,Abdellah Ouazane,403927,M,remplacant,espn
+2026-12-17T19:46:33+00:00,401915731,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Ajax Amsterdam,Getafe,Ajax Amsterdam,4-3-3,Joeri Heerkens,396040,G,remplacant,espn
+2026-12-17T19:46:33+00:00,401915731,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Ajax Amsterdam,Getafe,Ajax Amsterdam,4-3-3,Simon Adingra,317404,F,remplacant,espn
+2026-12-17T19:46:33+00:00,401915731,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Ajax Amsterdam,Getafe,Ajax Amsterdam,4-3-3,Anton Gaaei,333312,D,remplacant,espn
+2026-12-17T19:46:33+00:00,401915731,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Ajax Amsterdam,Getafe,Ajax Amsterdam,4-3-3,Caio Henrique,240353,D,remplacant,espn
+2026-12-17T19:46:33+00:00,401915731,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Ajax Amsterdam,Getafe,Ajax Amsterdam,4-3-3,Jofre Torrents,403588,D,remplacant,espn
+2026-12-17T19:46:33+00:00,401915731,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Ajax Amsterdam,Getafe,Ajax Amsterdam,4-3-3,Marcos Leonardo,304571,F,remplacant,espn
+2026-12-17T19:46:33+00:00,401915731,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Ajax Amsterdam,Getafe,Ajax Amsterdam,4-3-3,Davy Klaassen,168993,M,remplacant,espn
+2026-12-17T19:46:33+00:00,401915731,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Ajax Amsterdam,Getafe,Getafe,4-4-2,David Soria,196339,G,titulaire,espn
+2026-12-17T19:46:33+00:00,401915731,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Ajax Amsterdam,Getafe,Getafe,4-4-2,Zaid Romero,300111,CD-L,titulaire,espn
+2026-12-17T19:46:33+00:00,401915731,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Ajax Amsterdam,Getafe,Getafe,4-4-2,Sebastián Boselli,359826,CD-R,titulaire,espn
+2026-12-17T19:46:33+00:00,401915731,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Ajax Amsterdam,Getafe,Getafe,4-4-2,Davinchi,406832,LB,titulaire,espn
+2026-12-17T19:46:33+00:00,401915731,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Ajax Amsterdam,Getafe,Getafe,4-4-2,Abdel Abqar,277876,RB,titulaire,espn
+2026-12-17T19:46:33+00:00,401915731,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Ajax Amsterdam,Getafe,Getafe,4-4-2,Mario Martín,357147,CM-L,titulaire,espn
+2026-12-17T19:46:33+00:00,401915731,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Ajax Amsterdam,Getafe,Getafe,4-4-2,Francho Serrano,307186,CM-R,titulaire,espn
+2026-12-17T19:46:33+00:00,401915731,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Ajax Amsterdam,Getafe,Getafe,4-4-2,Nemanja Gudelj,136673,LM,titulaire,espn
+2026-12-17T19:46:33+00:00,401915731,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Ajax Amsterdam,Getafe,Getafe,4-4-2,Andrés García,356080,RM,titulaire,espn
+2026-12-17T19:46:33+00:00,401915731,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Ajax Amsterdam,Getafe,Getafe,4-4-2,Ivan Azón,310259,CF-L,titulaire,espn
+2026-12-17T19:46:33+00:00,401915731,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Ajax Amsterdam,Getafe,Getafe,4-4-2,Enes Ünal,218122,CF-R,titulaire,espn
+2026-12-17T19:46:33+00:00,401915731,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Ajax Amsterdam,Getafe,Getafe,4-4-2,Sebastián Salazar Trujillo,3101327,F,remplacant,espn
+2026-12-17T19:46:33+00:00,401915731,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Ajax Amsterdam,Getafe,Getafe,4-4-2,Diego Ferrer,388898,G,remplacant,espn
+2026-12-17T19:46:33+00:00,401915731,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Ajax Amsterdam,Getafe,Getafe,4-4-2,Johan Mojica,173247,D,remplacant,espn
+2026-12-17T19:46:33+00:00,401915731,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Ajax Amsterdam,Getafe,Getafe,4-4-2,Adrián Riquelme,417541,M,remplacant,espn
+2026-12-17T19:46:33+00:00,401915731,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Ajax Amsterdam,Getafe,Getafe,4-4-2,Alberto Risco,383912,M,remplacant,espn
+2026-12-17T19:46:33+00:00,401915731,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Ajax Amsterdam,Getafe,Getafe,4-4-2,Jirí Letácek,344245,G,remplacant,espn
+2026-12-17T19:46:33+00:00,401915731,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Ajax Amsterdam,Getafe,Getafe,4-4-2,Saba Sazonov,314403,D,remplacant,espn
+2026-12-17T19:46:33+00:00,401915731,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Ajax Amsterdam,Getafe,Getafe,4-4-2,Martín Satriano,284854,F,remplacant,espn
+2026-12-17T19:46:33+00:00,401915731,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Ajax Amsterdam,Getafe,Getafe,4-4-2,Jean Ives Valou,395479,D,remplacant,espn
+2026-12-17T19:46:33+00:00,401915731,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Ajax Amsterdam,Getafe,Getafe,4-4-2,Borja Mayoral,218793,F,remplacant,espn
+2026-12-17T19:46:33+00:00,401915731,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Ajax Amsterdam,Getafe,Getafe,4-4-2,Marcos Pachón Sánchez,3121757,F,remplacant,espn
+2026-12-17T19:46:33+00:00,401915627,uefa.europa.conf,,2026-12-17T20:00:00+00:00,AS Monaco,Lincoln Red Imps,AS Monaco,4-4-2,Lukas Hradecky,134169,G,titulaire,espn
+2026-12-17T19:46:33+00:00,401915627,uefa.europa.conf,,2026-12-17T20:00:00+00:00,AS Monaco,Lincoln Red Imps,AS Monaco,4-4-2,Christian Mawissa,350525,D,titulaire,espn
+2026-12-17T19:46:33+00:00,401915627,uefa.europa.conf,,2026-12-17T20:00:00+00:00,AS Monaco,Lincoln Red Imps,AS Monaco,4-4-2,Jordan Teze,240660,D,titulaire,espn
+2026-12-17T19:46:33+00:00,401915627,uefa.europa.conf,,2026-12-17T20:00:00+00:00,AS Monaco,Lincoln Red Imps,AS Monaco,4-4-2,Denis Zakaria,222628,D,titulaire,espn
+2026-12-17T19:46:33+00:00,401915627,uefa.europa.conf,,2026-12-17T20:00:00+00:00,AS Monaco,Lincoln Red Imps,AS Monaco,4-4-2,Eric Dier,155532,D,titulaire,espn
+2026-12-17T19:46:33+00:00,401915627,uefa.europa.conf,,2026-12-17T20:00:00+00:00,AS Monaco,Lincoln Red Imps,AS Monaco,4-4-2,Mathys Detourbet,397994,M,titulaire,espn
+2026-12-17T19:46:33+00:00,401915627,uefa.europa.conf,,2026-12-17T20:00:00+00:00,AS Monaco,Lincoln Red Imps,AS Monaco,4-4-2,Ilies Belmokhtar,5334104,M,titulaire,espn
+2026-12-17T19:46:33+00:00,401915627,uefa.europa.conf,,2026-12-17T20:00:00+00:00,AS Monaco,Lincoln Red Imps,AS Monaco,4-4-2,Edan Diop,345645,M,titulaire,espn
+2026-12-17T19:46:33+00:00,401915627,uefa.europa.conf,,2026-12-17T20:00:00+00:00,AS Monaco,Lincoln Red Imps,AS Monaco,4-4-2,Lamine Camara,38721,M,titulaire,espn
+2026-12-17T19:46:33+00:00,401915627,uefa.europa.conf,,2026-12-17T20:00:00+00:00,AS Monaco,Lincoln Red Imps,AS Monaco,4-4-2,Folarin Balogun,282643,F,titulaire,espn
+2026-12-17T19:46:33+00:00,401915627,uefa.europa.conf,,2026-12-17T20:00:00+00:00,AS Monaco,Lincoln Red Imps,AS Monaco,4-4-2,Matthis Abline,318389,F,titulaire,espn
+2026-12-17T19:46:33+00:00,401915627,uefa.europa.conf,,2026-12-17T20:00:00+00:00,AS Monaco,Lincoln Red Imps,AS Monaco,4-4-2,Melvin Gomes Da Veiga,5334547,D,remplacant,espn
+2026-12-17T19:46:33+00:00,401915627,uefa.europa.conf,,2026-12-17T20:00:00+00:00,AS Monaco,Lincoln Red Imps,AS Monaco,4-4-2,Ilane Touré,411027,M,remplacant,espn
+2026-12-17T19:46:33+00:00,401915627,uefa.europa.conf,,2026-12-17T20:00:00+00:00,AS Monaco,Lincoln Red Imps,AS Monaco,4-4-2,Sadibou Sané,362288,D,remplacant,espn
+2026-12-17T19:46:33+00:00,401915627,uefa.europa.conf,,2026-12-17T20:00:00+00:00,AS Monaco,Lincoln Red Imps,AS Monaco,4-4-2,Stanis Idumbo,356925,M,remplacant,espn
+2026-12-17T19:46:33+00:00,401915627,uefa.europa.conf,,2026-12-17T20:00:00+00:00,AS Monaco,Lincoln Red Imps,AS Monaco,4-4-2,Safouane Benzahra,3124794,M,remplacant,espn
+2026-12-17T19:46:33+00:00,401915627,uefa.europa.conf,,2026-12-17T20:00:00+00:00,AS Monaco,Lincoln Red Imps,AS Monaco,4-4-2,Mamadou Coulibaly,208518,M,remplacant,espn
+2026-12-17T19:46:33+00:00,401915627,uefa.europa.conf,,2026-12-17T20:00:00+00:00,AS Monaco,Lincoln Red Imps,AS Monaco,4-4-2,Anis Soubeir,3124795,M,remplacant,espn
+2026-12-17T19:46:33+00:00,401915627,uefa.europa.conf,,2026-12-17T20:00:00+00:00,AS Monaco,Lincoln Red Imps,AS Monaco,4-4-2,Jules Stawiecki,388329,G,remplacant,espn
+2026-12-17T19:46:33+00:00,401915627,uefa.europa.conf,,2026-12-17T20:00:00+00:00,AS Monaco,Lincoln Red Imps,AS Monaco,4-4-2,Názinho,316559,D,remplacant,espn
+2026-12-17T19:46:33+00:00,401915627,uefa.europa.conf,,2026-12-17T20:00:00+00:00,AS Monaco,Lincoln Red Imps,AS Monaco,4-4-2,Philipp Köhn,258875,G,remplacant,espn
+2026-12-17T19:46:33+00:00,401915627,uefa.europa.conf,,2026-12-17T20:00:00+00:00,AS Monaco,Lincoln Red Imps,AS Monaco,4-4-2,Takumi Minamino,159348,M,remplacant,espn
+2026-12-17T19:46:33+00:00,401915627,uefa.europa.conf,,2026-12-17T20:00:00+00:00,AS Monaco,Lincoln Red Imps,AS Monaco,4-4-2,Mika Biereth,308552,F,remplacant,espn
+2026-12-17T19:46:33+00:00,401915627,uefa.europa.conf,,2026-12-17T20:00:00+00:00,AS Monaco,Lincoln Red Imps,Lincoln Red Imps,4-5-1,Nauzet Santana,194917,G,titulaire,espn
+2026-12-17T19:46:33+00:00,401915627,uefa.europa.conf,,2026-12-17T20:00:00+00:00,AS Monaco,Lincoln Red Imps,Lincoln Red Imps,4-5-1,Nano González,140295,D,titulaire,espn
+2026-12-17T19:46:33+00:00,401915627,uefa.europa.conf,,2026-12-17T20:00:00+00:00,AS Monaco,Lincoln Red Imps,Lincoln Red Imps,4-5-1,Gabri Cardozo,303810,D,titulaire,espn
+2026-12-17T19:46:33+00:00,401915627,uefa.europa.conf,,2026-12-17T20:00:00+00:00,AS Monaco,Lincoln Red Imps,Lincoln Red Imps,4-5-1,Bernardo Lopes,214567,D,titulaire,espn
+2026-12-17T19:46:33+00:00,401915627,uefa.europa.conf,,2026-12-17T20:00:00+00:00,AS Monaco,Lincoln Red Imps,Lincoln Red Imps,4-5-1,Christian Rutjens,250760,D,titulaire,espn
+2026-12-17T19:46:33+00:00,401915627,uefa.europa.conf,,2026-12-17T20:00:00+00:00,AS Monaco,Lincoln Red Imps,Lincoln Red Imps,4-5-1,Mandi,158254,M,titulaire,espn
+2026-12-17T19:46:33+00:00,401915627,uefa.europa.conf,,2026-12-17T20:00:00+00:00,AS Monaco,Lincoln Red Imps,Lincoln Red Imps,4-5-1,Yussef Flalhi Idrissi,418398,M,titulaire,espn
+2026-12-17T19:46:33+00:00,401915627,uefa.europa.conf,,2026-12-17T20:00:00+00:00,AS Monaco,Lincoln Red Imps,Lincoln Red Imps,4-5-1,Alejandro Mula,250756,M,titulaire,espn
+2026-12-17T19:46:33+00:00,401915627,uefa.europa.conf,,2026-12-17T20:00:00+00:00,AS Monaco,Lincoln Red Imps,Lincoln Red Imps,4-5-1,Toni,237643,M,titulaire,espn
+2026-12-17T19:46:33+00:00,401915627,uefa.europa.conf,,2026-12-17T20:00:00+00:00,AS Monaco,Lincoln Red Imps,Lincoln Red Imps,4-5-1,Joe,231228,M,titulaire,espn
+2026-12-17T19:46:33+00:00,401915627,uefa.europa.conf,,2026-12-17T20:00:00+00:00,AS Monaco,Lincoln Red Imps,Lincoln Red Imps,4-5-1,Enrique Gómez,257871,F,titulaire,espn
+2026-12-17T19:46:33+00:00,401915627,uefa.europa.conf,,2026-12-17T20:00:00+00:00,AS Monaco,Lincoln Red Imps,Lincoln Red Imps,4-5-1,Ethan Britto,238953,D,remplacant,espn
+2026-12-17T19:46:33+00:00,401915627,uefa.europa.conf,,2026-12-17T20:00:00+00:00,AS Monaco,Lincoln Red Imps,Lincoln Red Imps,4-5-1,Lee Casciaro,201100,F,remplacant,espn
+2026-12-17T19:46:33+00:00,401915627,uefa.europa.conf,,2026-12-17T20:00:00+00:00,AS Monaco,Lincoln Red Imps,Lincoln Red Imps,4-5-1,Facundo Álvarez,376028,M,remplacant,espn
+2026-12-17T19:46:33+00:00,401915627,uefa.europa.conf,,2026-12-17T20:00:00+00:00,AS Monaco,Lincoln Red Imps,Lincoln Red Imps,4-5-1,Álvaro Romero,194630,M,remplacant,espn
+2026-12-17T19:46:33+00:00,401915627,uefa.europa.conf,,2026-12-17T20:00:00+00:00,AS Monaco,Lincoln Red Imps,Lincoln Red Imps,4-5-1,Jaylan Hankins,238955,G,remplacant,espn
+2026-12-17T19:46:33+00:00,401915627,uefa.europa.conf,,2026-12-17T20:00:00+00:00,AS Monaco,Lincoln Red Imps,Lincoln Red Imps,4-5-1,Graeme Torrilla,255549,M,remplacant,espn
+2026-12-17T19:46:33+00:00,401915627,uefa.europa.conf,,2026-12-17T20:00:00+00:00,AS Monaco,Lincoln Red Imps,Lincoln Red Imps,4-5-1,Ethan Jolley,218248,D,remplacant,espn
+2026-12-17T19:46:33+00:00,401915627,uefa.europa.conf,,2026-12-17T20:00:00+00:00,AS Monaco,Lincoln Red Imps,Lincoln Red Imps,4-5-1,Mark Hamm,3102141,G,remplacant,espn
+2026-12-17T19:46:33+00:00,401915627,uefa.europa.conf,,2026-12-17T20:00:00+00:00,AS Monaco,Lincoln Red Imps,Lincoln Red Imps,4-5-1,Julliani Eersteling,304636,D,remplacant,espn
+2026-12-17T19:46:33+00:00,401915627,uefa.europa.conf,,2026-12-17T20:00:00+00:00,AS Monaco,Lincoln Red Imps,Lincoln Red Imps,4-5-1,Manu Toledano,3102140,F,remplacant,espn
+2026-12-17T19:46:33+00:00,401915627,uefa.europa.conf,,2026-12-17T20:00:00+00:00,AS Monaco,Lincoln Red Imps,Lincoln Red Imps,4-5-1,Nico Pinto,409625,M,remplacant,espn
+2026-12-17T19:46:33+00:00,401915626,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Atalanta,Mjällby AIF,Atalanta,4-2-3-1,Marco Sportiello,174915,G,titulaire,espn
+2026-12-17T19:46:33+00:00,401915626,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Atalanta,Mjällby AIF,Atalanta,4-2-3-1,Sead Kolasinac,170553,D,titulaire,espn
+2026-12-17T19:46:33+00:00,401915626,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Atalanta,Mjällby AIF,Atalanta,4-2-3-1,Lorenzo Bernasconi,303988,D,titulaire,espn
+2026-12-17T19:46:33+00:00,401915626,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Atalanta,Mjällby AIF,Atalanta,4-2-3-1,Giorgio Scalvini,309812,D,titulaire,espn
+2026-12-17T19:46:33+00:00,401915626,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Atalanta,Mjällby AIF,Atalanta,4-2-3-1,Davide Zappacosta,182627,D,titulaire,espn
+2026-12-17T19:46:33+00:00,401915626,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Atalanta,Mjällby AIF,Atalanta,4-2-3-1,Lazar Samardzic,303296,M,titulaire,espn
+2026-12-17T19:46:33+00:00,401915626,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Atalanta,Mjällby AIF,Atalanta,4-2-3-1,Nicola Zalewski,288488,M,titulaire,espn
+2026-12-17T19:46:33+00:00,401915626,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Atalanta,Mjällby AIF,Atalanta,4-2-3-1,Gianluca Gaetano,276692,M,titulaire,espn
+2026-12-17T19:46:33+00:00,401915626,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Atalanta,Mjällby AIF,Atalanta,4-2-3-1,Éderson,278210,M,titulaire,espn
+2026-12-17T19:46:33+00:00,401915626,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Atalanta,Mjällby AIF,Atalanta,4-2-3-1,Jon Rowe,118279,M,titulaire,espn
+2026-12-17T19:46:33+00:00,401915626,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Atalanta,Mjällby AIF,Atalanta,4-2-3-1,Gianluca Scamacca,233140,F,titulaire,espn
+2026-12-17T19:46:33+00:00,401915626,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Atalanta,Mjällby AIF,Atalanta,4-2-3-1,Nikola Krstovic,258158,F,remplacant,espn
+2026-12-17T19:46:33+00:00,401915626,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Atalanta,Mjällby AIF,Atalanta,4-2-3-1,Raoul Bellanova,268452,D,remplacant,espn
+2026-12-17T19:46:33+00:00,401915626,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Atalanta,Mjällby AIF,Atalanta,4-2-3-1,Franck Kessié,194711,M,remplacant,espn
+2026-12-17T19:46:33+00:00,401915626,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Atalanta,Mjällby AIF,Atalanta,4-2-3-1,Piotr Pardel,421471,G,remplacant,espn
+2026-12-17T19:46:33+00:00,401915626,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Atalanta,Mjällby AIF,Atalanta,4-2-3-1,Odilon Kossounou,284822,D,remplacant,espn
+2026-12-17T19:46:33+00:00,401915626,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Atalanta,Mjällby AIF,Atalanta,4-2-3-1,Eljif Elmas,237435,M,remplacant,espn
+2026-12-17T19:46:33+00:00,401915626,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Atalanta,Mjällby AIF,Atalanta,4-2-3-1,Mario Pasalic,189668,M,remplacant,espn
+2026-12-17T19:46:33+00:00,401915626,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Atalanta,Mjällby AIF,Atalanta,4-2-3-1,Relja Obric,399540,D,remplacant,espn
+2026-12-17T19:46:33+00:00,401915626,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Atalanta,Mjällby AIF,Atalanta,4-2-3-1,Thomas Kristensen,99909,D,remplacant,espn
+2026-12-17T19:46:33+00:00,401915626,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Atalanta,Mjällby AIF,Atalanta,4-2-3-1,Charles De Ketelaere,296319,F,remplacant,espn
+2026-12-17T19:46:33+00:00,401915626,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Atalanta,Mjällby AIF,Atalanta,4-2-3-1,Mattia Sonzogni,3130628,G,remplacant,espn
+2026-12-17T19:46:33+00:00,401915626,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Atalanta,Mjällby AIF,Atalanta,4-2-3-1,Kamaldeen Sulemana,303115,F,remplacant,espn
+2026-12-17T19:46:33+00:00,401915626,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Atalanta,Mjällby AIF,Mjällby AIF,5-3-2,Alexander Lundin,151931,G,titulaire,espn
+2026-12-17T19:46:33+00:00,401915626,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Atalanta,Mjällby AIF,Mjällby AIF,5-3-2,Martin Agnarsson,305080,D,titulaire,espn
+2026-12-17T19:46:33+00:00,401915626,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Atalanta,Mjällby AIF,Mjällby AIF,5-3-2,Tom Pettersson,172917,D,titulaire,espn
+2026-12-17T19:46:33+00:00,401915626,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Atalanta,Mjällby AIF,Mjällby AIF,5-3-2,Villiam Granath,357140,D,titulaire,espn
+2026-12-17T19:46:33+00:00,401915626,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Atalanta,Mjällby AIF,Mjällby AIF,5-3-2,Abdullah Iqbal,356281,D,titulaire,espn
+2026-12-17T19:46:33+00:00,401915626,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Atalanta,Mjällby AIF,Mjällby AIF,5-3-2,Axel Norén,306289,D,titulaire,espn
+2026-12-17T19:46:33+00:00,401915626,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Atalanta,Mjällby AIF,Mjällby AIF,5-3-2,Viktor Gustafson,303651,M,titulaire,espn
+2026-12-17T19:46:33+00:00,401915626,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Atalanta,Mjällby AIF,Mjällby AIF,5-3-2,Jesper Gustavsson,192793,M,titulaire,espn
+2026-12-17T19:46:33+00:00,401915626,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Atalanta,Mjällby AIF,Mjällby AIF,5-3-2,Mads Enggård,315621,M,titulaire,espn
+2026-12-17T19:46:33+00:00,401915626,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Atalanta,Mjällby AIF,Mjällby AIF,5-3-2,Jacob Bergstrom,293925,F,titulaire,espn
+2026-12-17T19:46:33+00:00,401915626,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Atalanta,Mjällby AIF,Mjällby AIF,5-3-2,Jeppe Kjaer Jensen,305758,F,titulaire,espn
+2026-12-17T19:46:33+00:00,401915626,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Atalanta,Mjällby AIF,Mjällby AIF,5-3-2,Teo Helge,419211,M,remplacant,espn
+2026-12-17T19:46:33+00:00,401915626,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Atalanta,Mjällby AIF,Mjällby AIF,5-3-2,Max Nielsen,416646,D,remplacant,espn
+2026-12-17T19:46:33+00:00,401915626,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Atalanta,Mjällby AIF,Mjällby AIF,5-3-2,Ali Youssef,282562,F,remplacant,espn
+2026-12-17T19:46:33+00:00,401915626,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Atalanta,Mjällby AIF,Mjällby AIF,5-3-2,Ludvig Tidstrand,346501,M,remplacant,espn
+2026-12-17T19:46:33+00:00,401915626,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Atalanta,Mjällby AIF,Mjällby AIF,5-3-2,Ludvig Svanberg,317238,D,remplacant,espn
+2026-12-17T19:46:33+00:00,401915626,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Atalanta,Mjällby AIF,Mjällby AIF,5-3-2,Måns Isaksson,399510,M,remplacant,espn
+2026-12-17T19:46:33+00:00,401915626,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Atalanta,Mjällby AIF,Mjällby AIF,5-3-2,Sebastian Hansen,284209,G,remplacant,espn
+2026-12-17T19:46:33+00:00,401915626,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Atalanta,Mjällby AIF,Mjällby AIF,5-3-2,Robin Wallinder,400366,G,remplacant,espn
+2026-12-17T19:46:33+00:00,401915626,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Atalanta,Mjällby AIF,Mjällby AIF,5-3-2,Olle Lindberg,403153,M,remplacant,espn
+2026-12-17T19:46:33+00:00,401915626,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Atalanta,Mjällby AIF,Mjällby AIF,5-3-2,Romeo Leandersson,389637,M,remplacant,espn
+2026-12-17T19:46:33+00:00,401915626,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Atalanta,Mjällby AIF,Mjällby AIF,5-3-2,Ian Hoffman,306519,D,remplacant,espn
+2026-12-17T19:46:33+00:00,401915626,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Atalanta,Mjällby AIF,Mjällby AIF,5-3-2,Áki Debes Samuelsen,305836,F,remplacant,espn
+2026-12-17T19:46:33+00:00,401915623,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Borac Banja Luka,Riga FC,Borac Banja Luka,4-3-3,Mladen Jurkas,401246,G,titulaire,espn
+2026-12-17T19:46:33+00:00,401915623,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Borac Banja Luka,Riga FC,Borac Banja Luka,4-3-3,Abel Pascual,299225,CD-L,titulaire,espn
+2026-12-17T19:46:33+00:00,401915623,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Borac Banja Luka,Riga FC,Borac Banja Luka,4-3-3,Sinisa Sanicanin,306809,CD-R,titulaire,espn
+2026-12-17T19:46:33+00:00,401915623,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Borac Banja Luka,Riga FC,Borac Banja Luka,4-3-3,Branimir Cipetic,289600,LB,titulaire,espn
+2026-12-17T19:46:33+00:00,401915623,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Borac Banja Luka,Riga FC,Borac Banja Luka,4-3-3,Erik Riđan,3098715,RB,titulaire,espn
+2026-12-17T19:46:33+00:00,401915623,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Borac Banja Luka,Riga FC,Borac Banja Luka,4-3-3,Ante Roguljic,194772,CM,titulaire,espn
+2026-12-17T19:46:33+00:00,401915623,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Borac Banja Luka,Riga FC,Borac Banja Luka,4-3-3,Amer Hiros,222967,LM,titulaire,espn
+2026-12-17T19:46:33+00:00,401915623,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Borac Banja Luka,Riga FC,Borac Banja Luka,4-3-3,Milos Jojic,178607,RM,titulaire,espn
+2026-12-17T19:46:33+00:00,401915623,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Borac Banja Luka,Riga FC,Borac Banja Luka,4-3-3,Matej Deket,420872,F,titulaire,espn
+2026-12-17T19:46:33+00:00,401915623,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Borac Banja Luka,Riga FC,Borac Banja Luka,4-3-3,David Vukovic,344608,LF,titulaire,espn
+2026-12-17T19:46:33+00:00,401915623,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Borac Banja Luka,Riga FC,Borac Banja Luka,4-3-3,Omar Sijaric,321249,RF,titulaire,espn
+2026-12-17T19:46:33+00:00,401915623,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Borac Banja Luka,Riga FC,Borac Banja Luka,4-3-3,Amar Milak,386962,F,remplacant,espn
+2026-12-17T19:46:33+00:00,401915623,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Borac Banja Luka,Riga FC,Borac Banja Luka,4-3-3,Sandi Ogrinec,239710,M,remplacant,espn
+2026-12-17T19:46:33+00:00,401915623,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Borac Banja Luka,Riga FC,Borac Banja Luka,4-3-3,Daniel Romera,196702,F,remplacant,espn
+2026-12-17T19:46:33+00:00,401915623,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Borac Banja Luka,Riga FC,Borac Banja Luka,4-3-3,Bart Meijers,226123,D,remplacant,espn
+2026-12-17T19:46:33+00:00,401915623,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Borac Banja Luka,Riga FC,Borac Banja Luka,4-3-3,Viktor Rogan,322066,D,remplacant,espn
+2026-12-17T19:46:33+00:00,401915623,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Borac Banja Luka,Riga FC,Borac Banja Luka,4-3-3,Nikola Cetkovic,321152,G,remplacant,espn
+2026-12-17T19:46:33+00:00,401915623,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Borac Banja Luka,Riga FC,Borac Banja Luka,4-3-3,Damjan Siskovski,165340,G,remplacant,espn
+2026-12-17T19:46:33+00:00,401915623,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Borac Banja Luka,Riga FC,Borac Banja Luka,4-3-3,Srdjan Grahovac,175048,M,remplacant,espn
+2026-12-17T19:46:33+00:00,401915623,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Borac Banja Luka,Riga FC,Borac Banja Luka,4-3-3,Stojan Vranjes,173663,M,remplacant,espn
+2026-12-17T19:46:33+00:00,401915623,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Borac Banja Luka,Riga FC,Borac Banja Luka,4-3-3,Ivan Kukavica,3114284,D,remplacant,espn
+2026-12-17T19:46:33+00:00,401915623,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Borac Banja Luka,Riga FC,Riga FC,4-1-4-1,Kenan Piric,236466,G,titulaire,espn
+2026-12-17T19:46:33+00:00,401915623,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Borac Banja Luka,Riga FC,Riga FC,4-1-4-1,Paulo,302122,D,titulaire,espn
+2026-12-17T19:46:33+00:00,401915623,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Borac Banja Luka,Riga FC,Riga FC,4-1-4-1,Karl Wassom,405965,D,titulaire,espn
+2026-12-17T19:46:33+00:00,401915623,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Borac Banja Luka,Riga FC,Riga FC,4-1-4-1,Maksims Tonisevs,305058,D,titulaire,espn
+2026-12-17T19:46:33+00:00,401915623,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Borac Banja Luka,Riga FC,Riga FC,4-1-4-1,Andrés Salazar,341726,D,titulaire,espn
+2026-12-17T19:46:33+00:00,401915623,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Borac Banja Luka,Riga FC,Riga FC,4-1-4-1,Samuel Pedro,291708,M,titulaire,espn
+2026-12-17T19:46:33+00:00,401915623,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Borac Banja Luka,Riga FC,Riga FC,4-1-4-1,Ahmed Ankrah,332082,M,titulaire,espn
+2026-12-17T19:46:33+00:00,401915623,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Borac Banja Luka,Riga FC,Riga FC,4-1-4-1,Orlando Galo,286468,M,titulaire,espn
+2026-12-17T19:46:33+00:00,401915623,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Borac Banja Luka,Riga FC,Riga FC,4-1-4-1,Iago Siqueira,405885,M,titulaire,espn
+2026-12-17T19:46:33+00:00,401915623,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Borac Banja Luka,Riga FC,Riga FC,4-1-4-1,Meissa Diop,322489,M,titulaire,espn
+2026-12-17T19:46:33+00:00,401915623,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Borac Banja Luka,Riga FC,Riga FC,4-1-4-1,Muhammed Badamosi,284131,F,titulaire,espn
+2026-12-17T19:46:33+00:00,401915623,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Borac Banja Luka,Riga FC,Riga FC,4-1-4-1,Caio Martins,406405,M,remplacant,espn
+2026-12-17T19:46:33+00:00,401915623,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Borac Banja Luka,Riga FC,Riga FC,4-1-4-1,Baba Musah,342563,D,remplacant,espn
+2026-12-17T19:46:33+00:00,401915623,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Borac Banja Luka,Riga FC,Riga FC,4-1-4-1,Marcis Kazainis,406013,G,remplacant,espn
+2026-12-17T19:46:33+00:00,401915623,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Borac Banja Luka,Riga FC,Riga FC,4-1-4-1,Frenks Orols,326504,G,remplacant,espn
+2026-12-17T19:46:33+00:00,401915623,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Borac Banja Luka,Riga FC,Riga FC,4-1-4-1,Salah-Eddine Oulad,307172,M,remplacant,espn
+2026-12-17T19:46:33+00:00,401915623,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Borac Banja Luka,Riga FC,Riga FC,4-1-4-1,Raivis Andris Jurkovskis,258259,D,remplacant,espn
+2026-12-17T19:46:33+00:00,401915623,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Borac Banja Luka,Riga FC,Riga FC,4-1-4-1,Coli Saco,368077,M,remplacant,espn
+2026-12-17T19:46:33+00:00,401915623,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Borac Banja Luka,Riga FC,Riga FC,4-1-4-1,Raki Aouani,362691,M,remplacant,espn
+2026-12-17T19:46:33+00:00,401915623,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Borac Banja Luka,Riga FC,Riga FC,4-1-4-1,Reginaldo Ramires,320258,F,remplacant,espn
+2026-12-17T19:46:33+00:00,401915614,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Braga,Egnatia,Braga,4-2-3-1,Bernardo,340560,G,titulaire,espn
+2026-12-17T19:46:33+00:00,401915614,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Braga,Egnatia,Braga,4-2-3-1,Tiago Sá,151272,G,remplacant,espn
+2026-12-17T19:46:33+00:00,401915614,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Braga,Egnatia,Braga,4-2-3-1,Víctor Gómez,265984,D,titulaire,espn
+2026-12-17T19:46:33+00:00,401915614,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Braga,Egnatia,Braga,4-2-3-1,João Carvalho,370134,G,remplacant,espn
+2026-12-17T19:46:33+00:00,401915614,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Braga,Egnatia,Braga,4-2-3-1,Jovan Milosevic,364204,F,titulaire,espn
+2026-12-17T19:46:33+00:00,401915614,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Braga,Egnatia,Braga,4-2-3-1,Pau Víctor,303808,F,titulaire,espn
+2026-12-17T19:46:33+00:00,401915614,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Braga,Egnatia,Braga,4-2-3-1,João Moutinho,50959,M,titulaire,espn
+2026-12-17T19:46:33+00:00,401915614,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Braga,Egnatia,Braga,4-2-3-1,Gorby,326029,M,titulaire,espn
+2026-12-17T19:46:33+00:00,401915614,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Braga,Egnatia,Braga,4-2-3-1,Gabri Martínez,98573,F,titulaire,espn
+2026-12-17T19:46:33+00:00,401915614,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Braga,Egnatia,Braga,4-2-3-1,Bright Arrey-Mbi,301417,D,titulaire,espn
+2026-12-17T19:46:33+00:00,401915614,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Braga,Egnatia,Braga,4-2-3-1,Fran Navarro,285434,F,remplacant,espn
+2026-12-17T19:46:33+00:00,401915614,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Braga,Egnatia,Braga,4-2-3-1,Ricardo Horta,184423,F,titulaire,espn
+2026-12-17T19:46:33+00:00,401915614,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Braga,Egnatia,Braga,4-2-3-1,Afonso Sousa,422037,D,remplacant,espn
+2026-12-17T19:46:33+00:00,401915614,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Braga,Egnatia,Braga,4-2-3-1,Denis Huseinbasic,343969,M,remplacant,espn
+2026-12-17T19:46:33+00:00,401915614,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Braga,Egnatia,Braga,4-2-3-1,Sergio Barcia,310231,D,titulaire,espn
+2026-12-17T19:46:33+00:00,401915614,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Braga,Egnatia,Braga,4-2-3-1,Gabriel Silva,297080,F,remplacant,espn
+2026-12-17T19:46:33+00:00,401915614,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Braga,Egnatia,Braga,4-2-3-1,Flinto Augusto Patrão Da Costa,3113464,F,remplacant,espn
+2026-12-17T19:46:33+00:00,401915614,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Braga,Egnatia,Braga,4-2-3-1,Adrian Bajrami,338057,D,remplacant,espn
+2026-12-17T19:46:33+00:00,401915614,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Braga,Egnatia,Braga,4-2-3-1,Vítor Carvalho,250906,M,remplacant,espn
+2026-12-17T19:46:33+00:00,401915614,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Braga,Egnatia,Braga,4-2-3-1,Mario Dorgeles,347459,M,remplacant,espn
+2026-12-17T19:46:33+00:00,401915614,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Braga,Egnatia,Braga,4-2-3-1,Diego Rodrigues,398386,M,remplacant,espn
+2026-12-17T19:46:33+00:00,401915614,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Braga,Egnatia,Braga,4-2-3-1,Demir Ege Tiknaz,328795,M,remplacant,espn
+2026-12-17T19:46:33+00:00,401915614,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Braga,Egnatia,Braga,4-2-3-1,Diogo Travassos,352651,D,titulaire,espn
+2026-12-17T19:46:33+00:00,401915614,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Braga,Egnatia,Egnatia,4-3-3,Mario Dajsinani,241783,G,titulaire,espn
+2026-12-17T19:46:33+00:00,401915614,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Braga,Egnatia,Egnatia,4-3-3,Numan Ajetovikj,406976,D,titulaire,espn
+2026-12-17T19:46:33+00:00,401915614,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Braga,Egnatia,Egnatia,4-3-3,Enea Bitri,275672,D,titulaire,espn
+2026-12-17T19:46:33+00:00,401915614,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Braga,Egnatia,Egnatia,4-3-3,Andrey Yago,363993,D,titulaire,espn
+2026-12-17T19:46:33+00:00,401915614,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Braga,Egnatia,Egnatia,4-3-3,Guillem Jaime,283819,D,titulaire,espn
+2026-12-17T19:46:33+00:00,401915614,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Braga,Egnatia,Egnatia,4-3-3,Karim Loukili,239360,M,titulaire,espn
+2026-12-17T19:46:33+00:00,401915614,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Braga,Egnatia,Egnatia,4-3-3,Albano Aleksi,271044,M,titulaire,espn
+2026-12-17T19:46:33+00:00,401915614,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Braga,Egnatia,Egnatia,4-3-3,Fernando Medeiros,231325,M,titulaire,espn
+2026-12-17T19:46:33+00:00,401915614,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Braga,Egnatia,Egnatia,4-3-3,Daniel Claude Junior Adjessa,3099337,F,titulaire,espn
+2026-12-17T19:46:33+00:00,401915614,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Braga,Egnatia,Egnatia,4-3-3,Ildi Gruda,305350,F,titulaire,espn
+2026-12-17T19:46:33+00:00,401915614,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Braga,Egnatia,Egnatia,4-3-3,Alessandro Albanese,304768,F,titulaire,espn
+2026-12-17T19:46:33+00:00,401915614,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Braga,Egnatia,Egnatia,4-3-3,Geralb Smajli,322513,D,remplacant,espn
+2026-12-17T19:46:33+00:00,401915614,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Braga,Egnatia,Egnatia,4-3-3,Ibrahim Diabaté,419920,M,remplacant,espn
+2026-12-17T19:46:33+00:00,401915614,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Braga,Egnatia,Egnatia,4-3-3,Levan Tandilashvili,360706,G,remplacant,espn
+2026-12-17T19:46:33+00:00,401915614,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Braga,Egnatia,Egnatia,4-3-3,Alessandro Kacbufi,363891,D,remplacant,espn
+2026-12-17T19:46:33+00:00,401915614,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Braga,Egnatia,Egnatia,4-3-3,Bruno Puja,338208,G,remplacant,espn
+2026-12-17T19:46:33+00:00,401915614,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Braga,Egnatia,Egnatia,4-3-3,Jurguens Montenegro,310828,F,remplacant,espn
+2026-12-17T19:46:33+00:00,401915614,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Braga,Egnatia,Egnatia,4-3-3,Zamiq Aliyev,307687,D,remplacant,espn
+2026-12-17T19:46:33+00:00,401915614,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Braga,Egnatia,Egnatia,4-3-3,Ledio Beqja,306340,M,remplacant,espn
+2026-12-17T19:46:33+00:00,401915614,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Braga,Egnatia,Egnatia,4-3-3,Altin Kryeziu,298407,M,remplacant,espn
+2026-12-17T19:46:33+00:00,401915614,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Braga,Egnatia,Egnatia,4-3-3,Edison Ndreca,220904,D,remplacant,espn
+2026-12-17T19:46:33+00:00,401915615,uefa.europa.conf,,2026-12-17T20:00:00+00:00,CSKA Sofia,FC Thun,CSKA Sofia,4-1-3-2,Vasil Stanislavov Kaymakanov,3098686,F,remplacant,espn
+2026-12-17T19:46:33+00:00,401915615,uefa.europa.conf,,2026-12-17T20:00:00+00:00,CSKA Sofia,FC Thun,CSKA Sofia,4-1-3-2,Aleks Aleksandrov Tunchev,3098680,D,remplacant,espn
+2026-12-17T19:46:33+00:00,401915615,uefa.europa.conf,,2026-12-17T20:00:00+00:00,CSKA Sofia,FC Thun,CSKA Sofia,4-1-3-2,Dimitar Evtimov,177293,G,remplacant,espn
+2026-12-17T19:46:33+00:00,401915615,uefa.europa.conf,,2026-12-17T20:00:00+00:00,CSKA Sofia,FC Thun,CSKA Sofia,4-1-3-2,Isaac Solet,376797,M,remplacant,espn
+2026-12-17T19:46:33+00:00,401915615,uefa.europa.conf,,2026-12-17T20:00:00+00:00,CSKA Sofia,FC Thun,CSKA Sofia,4-1-3-2,Andrey Yordanov,382456,D,remplacant,espn
+2026-12-17T19:46:33+00:00,401915615,uefa.europa.conf,,2026-12-17T20:00:00+00:00,CSKA Sofia,FC Thun,CSKA Sofia,4-1-3-2,James Eto'o,315217,M,remplacant,espn
+2026-12-17T19:46:33+00:00,401915615,uefa.europa.conf,,2026-12-17T20:00:00+00:00,CSKA Sofia,FC Thun,CSKA Sofia,4-1-3-2,Pastor,314648,D,remplacant,espn
+2026-12-17T19:46:33+00:00,401915615,uefa.europa.conf,,2026-12-17T20:00:00+00:00,CSKA Sofia,FC Thun,CSKA Sofia,4-1-3-2,Joël Zwarts,272030,F,remplacant,espn
+2026-12-17T19:46:33+00:00,401915615,uefa.europa.conf,,2026-12-17T20:00:00+00:00,CSKA Sofia,FC Thun,CSKA Sofia,4-1-3-2,Petko Panayotov,410382,M,remplacant,espn
+2026-12-17T19:46:33+00:00,401915615,uefa.europa.conf,,2026-12-17T20:00:00+00:00,CSKA Sofia,FC Thun,CSKA Sofia,4-1-3-2,Teodor Ivanov,387642,D,remplacant,espn
+2026-12-17T19:46:33+00:00,401915615,uefa.europa.conf,,2026-12-17T20:00:00+00:00,CSKA Sofia,FC Thun,CSKA Sofia,4-1-3-2,Mohamed Amine Brahimi,342970,M,remplacant,espn
+2026-12-17T19:46:33+00:00,401915615,uefa.europa.conf,,2026-12-17T20:00:00+00:00,CSKA Sofia,FC Thun,CSKA Sofia,4-1-3-2,Catalin Itu,287328,M,remplacant,espn
+2026-12-17T19:46:33+00:00,401915615,uefa.europa.conf,,2026-12-17T20:00:00+00:00,CSKA Sofia,FC Thun,CSKA Sofia,4-1-3-2,Fedor Lapoukhov,343364,G,titulaire,espn
+2026-12-17T19:46:33+00:00,401915615,uefa.europa.conf,,2026-12-17T20:00:00+00:00,CSKA Sofia,FC Thun,CSKA Sofia,4-1-3-2,Facundo Rodríguez,118680,CD-L,titulaire,espn
+2026-12-17T19:46:33+00:00,401915615,uefa.europa.conf,,2026-12-17T20:00:00+00:00,CSKA Sofia,FC Thun,CSKA Sofia,4-1-3-2,Dinis Almeida,219280,CD-R,titulaire,espn
+2026-12-17T19:46:33+00:00,401915615,uefa.europa.conf,,2026-12-17T20:00:00+00:00,CSKA Sofia,FC Thun,CSKA Sofia,4-1-3-2,Jean-Philippe Gbamin,186151,SW,titulaire,espn
+2026-12-17T19:46:33+00:00,401915615,uefa.europa.conf,,2026-12-17T20:00:00+00:00,CSKA Sofia,FC Thun,CSKA Sofia,4-1-3-2,Ángelo Martino,249304,LB,titulaire,espn
+2026-12-17T19:46:33+00:00,401915615,uefa.europa.conf,,2026-12-17T20:00:00+00:00,CSKA Sofia,FC Thun,CSKA Sofia,4-1-3-2,Tamimou Ouorou,370502,RB,titulaire,espn
+2026-12-17T19:46:33+00:00,401915615,uefa.europa.conf,,2026-12-17T20:00:00+00:00,CSKA Sofia,FC Thun,CSKA Sofia,4-1-3-2,Bruno Jordão,258439,CM,titulaire,espn
+2026-12-17T19:46:33+00:00,401915615,uefa.europa.conf,,2026-12-17T20:00:00+00:00,CSKA Sofia,FC Thun,CSKA Sofia,4-1-3-2,Stefano Sensi,180927,LM,titulaire,espn
+2026-12-17T19:46:33+00:00,401915615,uefa.europa.conf,,2026-12-17T20:00:00+00:00,CSKA Sofia,FC Thun,CSKA Sofia,4-1-3-2,Max Ebong,274583,RM,titulaire,espn
+2026-12-17T19:46:33+00:00,401915615,uefa.europa.conf,,2026-12-17T20:00:00+00:00,CSKA Sofia,FC Thun,CSKA Sofia,4-1-3-2,Ioannis Pittas,221149,CF-L,titulaire,espn
+2026-12-17T19:46:33+00:00,401915615,uefa.europa.conf,,2026-12-17T20:00:00+00:00,CSKA Sofia,FC Thun,CSKA Sofia,4-1-3-2,Santiago Godoy,147012,CF-R,titulaire,espn
+2026-12-17T19:46:33+00:00,401915615,uefa.europa.conf,,2026-12-17T20:00:00+00:00,CSKA Sofia,FC Thun,FC Thun,4-4-2,Tim Spycher,323778,G,titulaire,espn
+2026-12-17T19:46:33+00:00,401915615,uefa.europa.conf,,2026-12-17T20:00:00+00:00,CSKA Sofia,FC Thun,FC Thun,4-4-2,Marco Bürki,199382,CD-L,titulaire,espn
+2026-12-17T19:46:33+00:00,401915615,uefa.europa.conf,,2026-12-17T20:00:00+00:00,CSKA Sofia,FC Thun,FC Thun,4-4-2,Nicolas Bürgy,214527,CD-R,titulaire,espn
+2026-12-17T19:46:33+00:00,401915615,uefa.europa.conf,,2026-12-17T20:00:00+00:00,CSKA Sofia,FC Thun,FC Thun,4-4-2,Tom Strannegard,298020,LB,titulaire,espn
+2026-12-17T19:46:33+00:00,401915615,uefa.europa.conf,,2026-12-17T20:00:00+00:00,CSKA Sofia,FC Thun,FC Thun,4-4-2,Fabio Fehr,320852,RB,titulaire,espn
+2026-12-17T19:46:33+00:00,401915615,uefa.europa.conf,,2026-12-17T20:00:00+00:00,CSKA Sofia,FC Thun,FC Thun,4-4-2,Nassim Zoukit,334167,CM-L,titulaire,espn
+2026-12-17T19:46:33+00:00,401915615,uefa.europa.conf,,2026-12-17T20:00:00+00:00,CSKA Sofia,FC Thun,FC Thun,4-4-2,Justin Roth,271429,CM-R,titulaire,espn
+2026-12-17T19:46:33+00:00,401915615,uefa.europa.conf,,2026-12-17T20:00:00+00:00,CSKA Sofia,FC Thun,FC Thun,4-4-2,Nico Mai,305610,LM,titulaire,espn
+2026-12-17T19:46:33+00:00,401915615,uefa.europa.conf,,2026-12-17T20:00:00+00:00,CSKA Sofia,FC Thun,FC Thun,4-4-2,Patrik Kristal,343261,RM,titulaire,espn
+2026-12-17T19:46:33+00:00,401915615,uefa.europa.conf,,2026-12-17T20:00:00+00:00,CSKA Sofia,FC Thun,FC Thun,4-4-2,Furkan Dursun,380351,CF-L,titulaire,espn
+2026-12-17T19:46:33+00:00,401915615,uefa.europa.conf,,2026-12-17T20:00:00+00:00,CSKA Sofia,FC Thun,FC Thun,4-4-2,Riccardo Braschi,408385,CF-R,titulaire,espn
+2026-12-17T19:46:33+00:00,401915615,uefa.europa.conf,,2026-12-17T20:00:00+00:00,CSKA Sofia,FC Thun,FC Thun,4-4-2,Ashvin Balaruban,302108,D,remplacant,espn
+2026-12-17T19:46:33+00:00,401915615,uefa.europa.conf,,2026-12-17T20:00:00+00:00,CSKA Sofia,FC Thun,FC Thun,4-4-2,Brighton Labeau,259023,F,remplacant,espn
+2026-12-17T19:46:33+00:00,401915615,uefa.europa.conf,,2026-12-17T20:00:00+00:00,CSKA Sofia,FC Thun,FC Thun,4-4-2,Nils Reichmuth,304225,M,remplacant,espn
+2026-12-17T19:46:33+00:00,401915615,uefa.europa.conf,,2026-12-17T20:00:00+00:00,CSKA Sofia,FC Thun,FC Thun,4-4-2,Niklas Steffen,275853,G,remplacant,espn
+2026-12-17T19:46:33+00:00,401915615,uefa.europa.conf,,2026-12-17T20:00:00+00:00,CSKA Sofia,FC Thun,FC Thun,4-4-2,Olivier Mambwa,403832,D,remplacant,espn
+2026-12-17T19:46:33+00:00,401915615,uefa.europa.conf,,2026-12-17T20:00:00+00:00,CSKA Sofia,FC Thun,FC Thun,4-4-2,Amir Maaroufi,3109222,M,remplacant,espn
+2026-12-17T19:46:33+00:00,401915615,uefa.europa.conf,,2026-12-17T20:00:00+00:00,CSKA Sofia,FC Thun,FC Thun,4-4-2,Adam Ilic,3099324,M,remplacant,espn
+2026-12-17T19:46:33+00:00,401915615,uefa.europa.conf,,2026-12-17T20:00:00+00:00,CSKA Sofia,FC Thun,FC Thun,4-4-2,Dorian Derbaci,403675,M,remplacant,espn
+2026-12-17T19:46:33+00:00,401915615,uefa.europa.conf,,2026-12-17T20:00:00+00:00,CSKA Sofia,FC Thun,FC Thun,4-4-2,Simon Lengen,3100692,F,remplacant,espn
+2026-12-17T19:46:33+00:00,401915615,uefa.europa.conf,,2026-12-17T20:00:00+00:00,CSKA Sofia,FC Thun,FC Thun,4-4-2,Mats Seiler,379417,D,remplacant,espn
+2026-12-17T19:46:33+00:00,401915615,uefa.europa.conf,,2026-12-17T20:00:00+00:00,CSKA Sofia,FC Thun,FC Thun,4-4-2,Marc Gutbub,384571,F,remplacant,espn
+2026-12-17T19:46:33+00:00,401915615,uefa.europa.conf,,2026-12-17T20:00:00+00:00,CSKA Sofia,FC Thun,FC Thun,4-4-2,Louis Immanuel Passavant,3103155,D,remplacant,espn
+2026-12-17T19:46:33+00:00,401915625,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Lugano,Sint-Truidense,FC Lugano,3-5-2,David Von Ballmoos,199378,G,titulaire,espn
+2026-12-17T19:46:33+00:00,401915625,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Lugano,Sint-Truidense,FC Lugano,3-5-2,Antonios Papadopoulos,291966,D,titulaire,espn
+2026-12-17T19:46:33+00:00,401915625,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Lugano,Sint-Truidense,FC Lugano,3-5-2,Lukas Mai,259126,D,titulaire,espn
+2026-12-17T19:46:33+00:00,401915625,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Lugano,Sint-Truidense,FC Lugano,3-5-2,Joel Bichsel,360185,D,titulaire,espn
+2026-12-17T19:46:33+00:00,401915625,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Lugano,Sint-Truidense,FC Lugano,3-5-2,Uran Bislimi,341382,M,titulaire,espn
+2026-12-17T19:46:33+00:00,401915625,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Lugano,Sint-Truidense,FC Lugano,3-5-2,Behruzjon Karimov,376370,M,titulaire,espn
+2026-12-17T19:46:33+00:00,401915625,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Lugano,Sint-Truidense,FC Lugano,3-5-2,Mattia Zanotti,323117,M,titulaire,espn
+2026-12-17T19:46:33+00:00,401915625,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Lugano,Sint-Truidense,FC Lugano,3-5-2,Martim Marques,364127,M,titulaire,espn
+2026-12-17T19:46:33+00:00,401915625,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Lugano,Sint-Truidense,FC Lugano,3-5-2,Daniel Correia,319631,M,titulaire,espn
+2026-12-17T19:46:33+00:00,401915625,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Lugano,Sint-Truidense,FC Lugano,3-5-2,Renato Steffen,193462,F,titulaire,espn
+2026-12-17T19:46:33+00:00,401915625,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Lugano,Sint-Truidense,FC Lugano,3-5-2,Dereck Moncada,406463,F,titulaire,espn
+2026-12-17T19:46:33+00:00,401915625,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Lugano,Sint-Truidense,FC Lugano,3-5-2,Damian Kelvin,406347,D,remplacant,espn
+2026-12-17T19:46:33+00:00,401915625,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Lugano,Sint-Truidense,FC Lugano,3-5-2,Ahmed Kendouci,315387,M,remplacant,espn
+2026-12-17T19:46:33+00:00,401915625,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Lugano,Sint-Truidense,FC Lugano,3-5-2,Diego Mina,200759,G,remplacant,espn
+2026-12-17T19:46:33+00:00,401915625,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Lugano,Sint-Truidense,FC Lugano,3-5-2,Elias Pihlström,398192,F,remplacant,espn
+2026-12-17T19:46:33+00:00,401915625,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Lugano,Sint-Truidense,FC Lugano,3-5-2,Yanis Cimignani,305659,M,remplacant,espn
+2026-12-17T19:46:33+00:00,401915625,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Lugano,Sint-Truidense,FC Lugano,3-5-2,Felix Gebhardt,304227,G,remplacant,espn
+2026-12-17T19:46:33+00:00,401915625,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Lugano,Sint-Truidense,FC Lugano,3-5-2,Christian Raffa,3099078,M,remplacant,espn
+2026-12-17T19:46:33+00:00,401915625,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Lugano,Sint-Truidense,FC Lugano,3-5-2,Albian Ajeti,202100,F,remplacant,espn
+2026-12-17T19:46:33+00:00,401915625,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Lugano,Sint-Truidense,FC Lugano,3-5-2,Ezgjan Alioski,194800,D,remplacant,espn
+2026-12-17T19:46:33+00:00,401915625,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Lugano,Sint-Truidense,FC Lugano,3-5-2,Beckham Castro,334103,F,remplacant,espn
+2026-12-17T19:46:33+00:00,401915625,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Lugano,Sint-Truidense,Sint-Truidense,4-2-3-1,Leo Brian Kokubo,327161,G,titulaire,espn
+2026-12-17T19:46:33+00:00,401915625,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Lugano,Sint-Truidense,Sint-Truidense,4-2-3-1,Visar Musliu,222063,D,titulaire,espn
+2026-12-17T19:46:33+00:00,401915625,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Lugano,Sint-Truidense,Sint-Truidense,4-2-3-1,Kota Takai,328492,D,titulaire,espn
+2026-12-17T19:46:33+00:00,401915625,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Lugano,Sint-Truidense,Sint-Truidense,4-2-3-1,Robert-Jan Vanwesemael,363541,D,titulaire,espn
+2026-12-17T19:46:33+00:00,401915625,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Lugano,Sint-Truidense,Sint-Truidense,4-2-3-1,Taiga Hata,297569,D,titulaire,espn
+2026-12-17T19:46:33+00:00,401915625,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Lugano,Sint-Truidense,Sint-Truidense,4-2-3-1,Nelson Ishiwatari,336494,M,titulaire,espn
+2026-12-17T19:46:33+00:00,401915625,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Lugano,Sint-Truidense,Sint-Truidense,4-2-3-1,Ryan Merlen,406299,M,titulaire,espn
+2026-12-17T19:46:33+00:00,401915625,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Lugano,Sint-Truidense,Sint-Truidense,4-2-3-1,Shion Shinkawa,417984,M,titulaire,espn
+2026-12-17T19:46:33+00:00,401915625,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Lugano,Sint-Truidense,Sint-Truidense,4-2-3-1,Ilias Sebaoui,330042,M,titulaire,espn
+2026-12-17T19:46:33+00:00,401915625,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Lugano,Sint-Truidense,Sint-Truidense,4-2-3-1,Arbnor Muja,257897,M,titulaire,espn
+2026-12-17T19:46:33+00:00,401915625,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Lugano,Sint-Truidense,Sint-Truidense,4-2-3-1,Samed Bazdar,322244,F,titulaire,espn
+2026-12-17T19:46:33+00:00,401915625,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Lugano,Sint-Truidense,Sint-Truidense,4-2-3-1,Matice Vandegaer,5337617,-,remplacant,espn
+2026-12-17T19:46:33+00:00,401915625,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Lugano,Sint-Truidense,Sint-Truidense,4-2-3-1,Abdoulage Sissako,241304,M,remplacant,espn
+2026-12-17T19:46:33+00:00,401915625,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Lugano,Sint-Truidense,Sint-Truidense,4-2-3-1,Wolke Janssens,240551,D,remplacant,espn
+2026-12-17T19:46:33+00:00,401915625,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Lugano,Sint-Truidense,Sint-Truidense,4-2-3-1,Ryotaro Araki,297239,M,remplacant,espn
+2026-12-17T19:46:33+00:00,401915625,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Lugano,Sint-Truidense,Sint-Truidense,4-2-3-1,Nathanaël Mbuku,291750,F,remplacant,espn
+2026-12-17T19:46:33+00:00,401915625,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Lugano,Sint-Truidense,Sint-Truidense,4-2-3-1,Matt Lendfers,346680,G,remplacant,espn
+2026-12-17T19:46:33+00:00,401915625,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Lugano,Sint-Truidense,Sint-Truidense,4-2-3-1,Kaito Matsuzawa,406998,F,remplacant,espn
+2026-12-17T19:46:33+00:00,401915625,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Lugano,Sint-Truidense,Sint-Truidense,4-2-3-1,Ben Achour Ilyes,372094,M,remplacant,espn
+2026-12-17T19:46:33+00:00,401915625,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Lugano,Sint-Truidense,Sint-Truidense,4-2-3-1,Shogo Taniguchi,202728,D,remplacant,espn
+2026-12-17T19:46:33+00:00,401915625,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Lugano,Sint-Truidense,Sint-Truidense,4-2-3-1,Joederik Pupe,251089,D,remplacant,espn
+2026-12-17T19:46:33+00:00,401915625,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Lugano,Sint-Truidense,Sint-Truidense,4-2-3-1,Nkima Yanis Ngoy,3131084,G,remplacant,espn
+2026-12-17T19:46:33+00:00,401915730,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Midtjylland,Hajduk Split,FC Midtjylland,3-4-1-2,Rasmus Kristensen,234787,D,titulaire,espn
+2026-12-17T19:46:33+00:00,401915730,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Midtjylland,Hajduk Split,FC Midtjylland,3-4-1-2,Nordin Bakker,277224,G,remplacant,espn
+2026-12-17T19:46:33+00:00,401915730,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Midtjylland,Hajduk Split,FC Midtjylland,3-4-1-2,Denil Castillo,328742,M,remplacant,espn
+2026-12-17T19:46:33+00:00,401915730,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Midtjylland,Hajduk Split,FC Midtjylland,3-4-1-2,Viktor Bak,320879,D,titulaire,espn
+2026-12-17T19:46:33+00:00,401915730,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Midtjylland,Hajduk Split,FC Midtjylland,3-4-1-2,Cho Gue-Sung,303464,F,titulaire,espn
+2026-12-17T19:46:33+00:00,401915730,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Midtjylland,Hajduk Split,FC Midtjylland,3-4-1-2,Mads Bech Sørensen,239004,D,titulaire,espn
+2026-12-17T19:46:33+00:00,401915730,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Midtjylland,Hajduk Split,FC Midtjylland,3-4-1-2,Sofus Johannesen,392978,M,remplacant,espn
+2026-12-17T19:46:33+00:00,401915730,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Midtjylland,Hajduk Split,FC Midtjylland,3-4-1-2,Stanley Iheanacho,370490,F,remplacant,espn
+2026-12-17T19:46:33+00:00,401915730,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Midtjylland,Hajduk Split,FC Midtjylland,3-4-1-2,Mileta Rajovic,357141,F,remplacant,espn
+2026-12-17T19:46:33+00:00,401915730,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Midtjylland,Hajduk Split,FC Midtjylland,3-4-1-2,Philip Billing,192660,M,titulaire,espn
+2026-12-17T19:46:33+00:00,401915730,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Midtjylland,Hajduk Split,FC Midtjylland,3-4-1-2,Abdou Ndiaye,393751,D,remplacant,espn
+2026-12-17T19:46:33+00:00,401915730,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Midtjylland,Hajduk Split,FC Midtjylland,3-4-1-2,Djé Beni,379260,D,remplacant,espn
+2026-12-17T19:46:33+00:00,401915730,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Midtjylland,Hajduk Split,FC Midtjylland,3-4-1-2,Martin Erlic,216579,D,titulaire,espn
+2026-12-17T19:46:33+00:00,401915730,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Midtjylland,Hajduk Split,FC Midtjylland,3-4-1-2,Friday Etim,333739,F,titulaire,espn
+2026-12-17T19:46:33+00:00,401915730,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Midtjylland,Hajduk Split,FC Midtjylland,3-4-1-2,Ovie Ejeheri,310290,G,remplacant,espn
+2026-12-17T19:46:33+00:00,401915730,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Midtjylland,Hajduk Split,FC Midtjylland,3-4-1-2,Pedro Bravo,316526,M,remplacant,espn
+2026-12-17T19:46:33+00:00,401915730,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Midtjylland,Hajduk Split,FC Midtjylland,3-4-1-2,Mikkel Uhre,203926,F,remplacant,espn
+2026-12-17T19:46:33+00:00,401915730,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Midtjylland,Hajduk Split,FC Midtjylland,3-4-1-2,Julius Emefile,418783,M,remplacant,espn
+2026-12-17T19:46:33+00:00,401915730,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Midtjylland,Hajduk Split,FC Midtjylland,3-4-1-2,Mikel Gogorza,368628,F,titulaire,espn
+2026-12-17T19:46:33+00:00,401915730,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Midtjylland,Hajduk Split,FC Midtjylland,3-4-1-2,Kjell-Arik Wätjen,365788,M,titulaire,espn
+2026-12-17T19:46:33+00:00,401915730,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Midtjylland,Hajduk Split,FC Midtjylland,3-4-1-2,Ousmane Diao,357804,D,remplacant,espn
+2026-12-17T19:46:33+00:00,401915730,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Midtjylland,Hajduk Split,FC Midtjylland,3-4-1-2,Magnus Jensen,301297,D,titulaire,espn
+2026-12-17T19:46:33+00:00,401915730,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Midtjylland,Hajduk Split,FC Midtjylland,3-4-1-2,Elias Ólafsson,260843,G,titulaire,espn
+2026-12-17T19:46:33+00:00,401915730,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Midtjylland,Hajduk Split,Hajduk Split,4-2-3-1,Toni Silic,322096,G,titulaire,espn
+2026-12-17T19:46:33+00:00,401915730,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Midtjylland,Hajduk Split,Hajduk Split,4-2-3-1,Ron Raqi,405682,D,titulaire,espn
+2026-12-17T19:46:33+00:00,401915730,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Midtjylland,Hajduk Split,Hajduk Split,4-2-3-1,Dario Maresic,238294,D,titulaire,espn
+2026-12-17T19:46:33+00:00,401915730,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Midtjylland,Hajduk Split,Hajduk Split,4-2-3-1,Simun Hrgovic,363661,D,titulaire,espn
+2026-12-17T19:46:33+00:00,401915730,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Midtjylland,Hajduk Split,Hajduk Split,4-2-3-1,Dario Melnjak,217374,D,titulaire,espn
+2026-12-17T19:46:33+00:00,401915730,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Midtjylland,Hajduk Split,Hajduk Split,4-2-3-1,Leander Dendoncker,182680,M,titulaire,espn
+2026-12-17T19:46:33+00:00,401915730,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Midtjylland,Hajduk Split,Hajduk Split,4-2-3-1,Adrion Pajaziti,307163,M,titulaire,espn
+2026-12-17T19:46:33+00:00,401915730,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Midtjylland,Hajduk Split,Hajduk Split,4-2-3-1,Khalil Fayad,344231,M,titulaire,espn
+2026-12-17T19:46:33+00:00,401915730,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Midtjylland,Hajduk Split,Hajduk Split,4-2-3-1,Carlos Martín,324192,M,titulaire,espn
+2026-12-17T19:46:33+00:00,401915730,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Midtjylland,Hajduk Split,Hajduk Split,4-2-3-1,Alberto Del Moral,299212,M,titulaire,espn
+2026-12-17T19:46:33+00:00,401915730,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Midtjylland,Hajduk Split,Hajduk Split,4-2-3-1,Michele Sego,274574,F,titulaire,espn
+2026-12-17T19:46:33+00:00,401915730,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Midtjylland,Hajduk Split,Hajduk Split,4-2-3-1,Mathieu Acapandié,358699,D,remplacant,espn
+2026-12-17T19:46:33+00:00,401915730,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Midtjylland,Hajduk Split,Hajduk Split,4-2-3-1,Roko Gabric,3098581,D,remplacant,espn
+2026-12-17T19:46:33+00:00,401915730,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Midtjylland,Hajduk Split,Hajduk Split,4-2-3-1,Luka Hodak,385890,D,remplacant,espn
+2026-12-17T19:46:33+00:00,401915730,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Midtjylland,Hajduk Split,Hajduk Split,4-2-3-1,Etnik Brruti,363572,M,remplacant,espn
+2026-12-17T19:46:33+00:00,401915730,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Midtjylland,Hajduk Split,Hajduk Split,4-2-3-1,Alec Van Hoorenbeeck,289363,D,remplacant,espn
+2026-12-17T19:46:33+00:00,401915730,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Midtjylland,Hajduk Split,Hajduk Split,4-2-3-1,Dali,300713,M,remplacant,espn
+2026-12-17T19:46:33+00:00,401915730,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Midtjylland,Hajduk Split,Hajduk Split,4-2-3-1,Adam Abdelilah Guram,3098720,M,remplacant,espn
+2026-12-17T19:46:33+00:00,401915730,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Midtjylland,Hajduk Split,Hajduk Split,4-2-3-1,Peter Nnaemeka Ugwuodo,3098721,F,remplacant,espn
+2026-12-17T19:46:33+00:00,401915730,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Midtjylland,Hajduk Split,Hajduk Split,4-2-3-1,Anđelo Šutalo,3098582,M,remplacant,espn
+2026-12-17T19:46:33+00:00,401915730,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Midtjylland,Hajduk Split,Hajduk Split,4-2-3-1,Dante Stipica,191253,G,remplacant,espn
+2026-12-17T19:46:33+00:00,401915730,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Midtjylland,Hajduk Split,Hajduk Split,4-2-3-1,Davyd Fesyuk,346678,G,remplacant,espn
+2026-12-17T19:46:33+00:00,401915729,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Nordsjælland,KuPS Kuopio,FC Nordsjælland,3-4-3,Andreas Hansen,145645,G,titulaire,espn
+2026-12-17T19:46:33+00:00,401915729,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Nordsjælland,KuPS Kuopio,FC Nordsjælland,3-4-3,Tobias Salquist,238412,D,titulaire,espn
+2026-12-17T19:46:33+00:00,401915729,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Nordsjælland,KuPS Kuopio,FC Nordsjælland,3-4-3,Victor Nelsson,241138,D,titulaire,espn
+2026-12-17T19:46:33+00:00,401915729,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Nordsjælland,KuPS Kuopio,FC Nordsjælland,3-4-3,Peter Ankersen,146803,D,titulaire,espn
+2026-12-17T19:46:33+00:00,401915729,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Nordsjælland,KuPS Kuopio,FC Nordsjælland,3-4-3,Justin Janssen,387494,M,titulaire,espn
+2026-12-17T19:46:33+00:00,401915729,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Nordsjælland,KuPS Kuopio,FC Nordsjælland,3-4-3,Juho Lähteenmäki,372632,M,titulaire,espn
+2026-12-17T19:46:33+00:00,401915729,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Nordsjælland,KuPS Kuopio,FC Nordsjælland,3-4-3,Runar Norheim,312960,M,titulaire,espn
+2026-12-17T19:46:33+00:00,401915729,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Nordsjælland,KuPS Kuopio,FC Nordsjælland,3-4-3,Mark Brink Christensen,238401,M,titulaire,espn
+2026-12-17T19:46:33+00:00,401915729,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Nordsjælland,KuPS Kuopio,FC Nordsjælland,3-4-3,Ibrahim Adel,299619,F,titulaire,espn
+2026-12-17T19:46:33+00:00,401915729,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Nordsjælland,KuPS Kuopio,FC Nordsjælland,3-4-3,Hjalte Boe Rasmussen,402527,F,titulaire,espn
+2026-12-17T19:46:33+00:00,401915729,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Nordsjælland,KuPS Kuopio,FC Nordsjælland,3-4-3,Prince Amoako,362789,F,titulaire,espn
+2026-12-17T19:46:33+00:00,401915729,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Nordsjælland,KuPS Kuopio,FC Nordsjælland,3-4-3,Markus Walker,400779,D,remplacant,espn
+2026-12-17T19:46:33+00:00,401915729,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Nordsjælland,KuPS Kuopio,FC Nordsjælland,3-4-3,Villads Rutkjær,411357,D,remplacant,espn
+2026-12-17T19:46:33+00:00,401915729,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Nordsjælland,KuPS Kuopio,FC Nordsjælland,3-4-3,Andreas Søndenbroe,415466,G,remplacant,espn
+2026-12-17T19:46:33+00:00,401915729,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Nordsjælland,KuPS Kuopio,FC Nordsjælland,3-4-3,Victor Gustafsen,411356,D,remplacant,espn
+2026-12-17T19:46:33+00:00,401915729,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Nordsjælland,KuPS Kuopio,FC Nordsjælland,3-4-3,William Suljemani Faber,3107702,F,remplacant,espn
+2026-12-17T19:46:33+00:00,401915729,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Nordsjælland,KuPS Kuopio,FC Nordsjælland,3-4-3,Matej Tuka,420445,D,remplacant,espn
+2026-12-17T19:46:33+00:00,401915729,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Nordsjælland,KuPS Kuopio,FC Nordsjælland,3-4-3,Villum Berthelsen,401465,M,remplacant,espn
+2026-12-17T19:46:33+00:00,401915729,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Nordsjælland,KuPS Kuopio,FC Nordsjælland,3-4-3,Carljohan Eriksson,206030,G,remplacant,espn
+2026-12-17T19:46:33+00:00,401915729,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Nordsjælland,KuPS Kuopio,FC Nordsjælland,3-4-3,Malte Heyde,406537,M,remplacant,espn
+2026-12-17T19:46:33+00:00,401915729,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Nordsjælland,KuPS Kuopio,KuPS Kuopio,4-2-3-1,Johannes Kreidl,219318,G,titulaire,espn
+2026-12-17T19:46:33+00:00,401915729,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Nordsjælland,KuPS Kuopio,KuPS Kuopio,4-2-3-1,Saku Savolainen,275714,D,titulaire,espn
+2026-12-17T19:46:33+00:00,401915729,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Nordsjælland,KuPS Kuopio,KuPS Kuopio,4-2-3-1,Kasim Nuhu,212534,D,titulaire,espn
+2026-12-17T19:46:33+00:00,401915729,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Nordsjælland,KuPS Kuopio,KuPS Kuopio,4-2-3-1,Ricardo Araujo,308238,D,titulaire,espn
+2026-12-17T19:46:33+00:00,401915729,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Nordsjælland,KuPS Kuopio,KuPS Kuopio,4-2-3-1,Arttu Lotjonen,363064,D,titulaire,espn
+2026-12-17T19:46:33+00:00,401915729,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Nordsjælland,KuPS Kuopio,KuPS Kuopio,4-2-3-1,Tommi Jyry,289683,M,titulaire,espn
+2026-12-17T19:46:33+00:00,401915729,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Nordsjælland,KuPS Kuopio,KuPS Kuopio,4-2-3-1,Valentín Gasc,345797,M,titulaire,espn
+2026-12-17T19:46:33+00:00,401915729,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Nordsjælland,KuPS Kuopio,KuPS Kuopio,4-2-3-1,Joslyn Luyeye-Lutumba,385662,M,titulaire,espn
+2026-12-17T19:46:33+00:00,401915729,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Nordsjælland,KuPS Kuopio,KuPS Kuopio,4-2-3-1,Ayman Aiki,346564,M,titulaire,espn
+2026-12-17T19:46:33+00:00,401915729,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Nordsjælland,KuPS Kuopio,KuPS Kuopio,4-2-3-1,Julius Eskesen,259165,M,titulaire,espn
+2026-12-17T19:46:33+00:00,401915729,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Nordsjælland,KuPS Kuopio,KuPS Kuopio,4-2-3-1,Piotr Parzyszek,150441,F,titulaire,espn
+2026-12-17T19:46:33+00:00,401915729,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Nordsjælland,KuPS Kuopio,KuPS Kuopio,4-2-3-1,Clinton Antwi,274974,D,remplacant,espn
+2026-12-17T19:46:33+00:00,401915729,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Nordsjælland,KuPS Kuopio,KuPS Kuopio,4-2-3-1,Akseli Puukko,414673,D,remplacant,espn
+2026-12-17T19:46:33+00:00,401915729,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Nordsjælland,KuPS Kuopio,KuPS Kuopio,4-2-3-1,Hemmo Riihimäki,305906,G,remplacant,espn
+2026-12-17T19:46:33+00:00,401915729,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Nordsjælland,KuPS Kuopio,KuPS Kuopio,4-2-3-1,Arttu Heinonen,305907,M,remplacant,espn
+2026-12-17T19:46:33+00:00,401915729,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Nordsjælland,KuPS Kuopio,KuPS Kuopio,4-2-3-1,Saikou Touray,304949,M,remplacant,espn
+2026-12-17T19:46:33+00:00,401915729,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Nordsjælland,KuPS Kuopio,KuPS Kuopio,4-2-3-1,Jaime Moreno,199030,F,remplacant,espn
+2026-12-17T19:46:33+00:00,401915729,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Nordsjælland,KuPS Kuopio,KuPS Kuopio,4-2-3-1,Niilo Kujasalo,360348,M,remplacant,espn
+2026-12-17T19:46:33+00:00,401915729,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Nordsjælland,KuPS Kuopio,KuPS Kuopio,4-2-3-1,Taneli Hämäläinen,305480,D,remplacant,espn
+2026-12-17T19:46:33+00:00,401915729,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Nordsjælland,KuPS Kuopio,KuPS Kuopio,4-2-3-1,Gustav Engvall,186483,F,remplacant,espn
+2026-12-17T19:46:33+00:00,401915729,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Nordsjælland,KuPS Kuopio,KuPS Kuopio,4-2-3-1,Saku Heiskanen,364040,M,remplacant,espn
+2026-12-17T19:46:33+00:00,401915624,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Twente,Kairat Almaty,FC Twente,4-2-3-1,Joel Drommel,207780,G,titulaire,espn
+2026-12-17T19:46:33+00:00,401915624,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Twente,Kairat Almaty,FC Twente,4-2-3-1,Sondre Ørjasaeter,379956,F,titulaire,espn
+2026-12-17T19:46:33+00:00,401915624,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Twente,Kairat Almaty,FC Twente,4-2-3-1,Nigel Groenewald,418588,M,remplacant,espn
+2026-12-17T19:46:33+00:00,401915624,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Twente,Kairat Almaty,FC Twente,4-2-3-1,Lucas Vennegoor Of Hesselink,379839,F,titulaire,espn
+2026-12-17T19:46:33+00:00,401915624,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Twente,Kairat Almaty,FC Twente,4-2-3-1,Krzysztof Kurowski,371984,D,titulaire,espn
+2026-12-17T19:46:33+00:00,401915624,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Twente,Kairat Almaty,FC Twente,4-2-3-1,Michal Rosiak,358436,D,titulaire,espn
+2026-12-17T19:46:33+00:00,401915624,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Twente,Kairat Almaty,FC Twente,4-2-3-1,Stav Lemkin,340691,D,titulaire,espn
+2026-12-17T19:46:33+00:00,401915624,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Twente,Kairat Almaty,FC Twente,4-2-3-1,Kristian Hlynsson,311168,M,remplacant,espn
+2026-12-17T19:46:33+00:00,401915624,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Twente,Kairat Almaty,FC Twente,4-2-3-1,Younes Taha,324583,F,titulaire,espn
+2026-12-17T19:46:33+00:00,401915624,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Twente,Kairat Almaty,FC Twente,4-2-3-1,Gijs Besselink,359745,M,remplacant,espn
+2026-12-17T19:46:33+00:00,401915624,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Twente,Kairat Almaty,FC Twente,4-2-3-1,Remko Pasveer,83802,G,remplacant,espn
+2026-12-17T19:46:33+00:00,401915624,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Twente,Kairat Almaty,FC Twente,4-2-3-1,Jordy Bawuah,371409,M,remplacant,espn
+2026-12-17T19:46:33+00:00,401915624,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Twente,Kairat Almaty,FC Twente,4-2-3-1,Yannick Gerritsen,402998,G,remplacant,espn
+2026-12-17T19:46:33+00:00,401915624,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Twente,Kairat Almaty,FC Twente,4-2-3-1,Daouda Weidmann,345579,M,titulaire,espn
+2026-12-17T19:46:33+00:00,401915624,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Twente,Kairat Almaty,FC Twente,4-2-3-1,Ramiz Zerrouki,290517,M,titulaire,espn
+2026-12-17T19:46:33+00:00,401915624,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Twente,Kairat Almaty,FC Twente,4-2-3-1,Marko Pjaca,187956,F,titulaire,espn
+2026-12-17T19:46:33+00:00,401915624,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Twente,Kairat Almaty,FC Twente,4-2-3-1,Robin Pröpper,169050,D,titulaire,espn
+2026-12-17T19:46:33+00:00,401915624,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Twente,Kairat Almaty,FC Twente,4-2-3-1,Jip Meilink,3134323,D,remplacant,espn
+2026-12-17T19:46:33+00:00,401915624,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Twente,Kairat Almaty,FC Twente,4-2-3-1,Bjorn Titulaer,415042,D,remplacant,espn
+2026-12-17T19:46:33+00:00,401915624,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Twente,Kairat Almaty,FC Twente,4-2-3-1,Filip Thorvaldsen,359797,F,remplacant,espn
+2026-12-17T19:46:33+00:00,401915624,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Twente,Kairat Almaty,FC Twente,4-2-3-1,Benjamin Nagel,411096,M,remplacant,espn
+2026-12-17T19:46:33+00:00,401915624,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Twente,Kairat Almaty,Kairat Almaty,5-3-2,Temirlan Anarbekov,306134,G,titulaire,espn
+2026-12-17T19:46:33+00:00,401915624,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Twente,Kairat Almaty,Kairat Almaty,5-3-2,Luis Mata,227259,D,titulaire,espn
+2026-12-17T19:46:33+00:00,401915624,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Twente,Kairat Almaty,Kairat Almaty,5-3-2,Damir Kasabulat,336780,D,titulaire,espn
+2026-12-17T19:46:33+00:00,401915624,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Twente,Kairat Almaty,Kairat Almaty,5-3-2,Alyaksandr Martynovich,140152,D,titulaire,espn
+2026-12-17T19:46:33+00:00,401915624,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Twente,Kairat Almaty,Kairat Almaty,5-3-2,Aleksandr Mrynskiy,326288,D,titulaire,espn
+2026-12-17T19:46:33+00:00,401915624,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Twente,Kairat Almaty,Kairat Almaty,5-3-2,Aleksandr Shirobokov,306131,D,titulaire,espn
+2026-12-17T19:46:33+00:00,401915624,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Twente,Kairat Almaty,Kairat Almaty,5-3-2,Jaakko Oksanen,275994,M,titulaire,espn
+2026-12-17T19:46:33+00:00,401915624,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Twente,Kairat Almaty,Kairat Almaty,5-3-2,Azamat Tuyakbayev,406968,M,titulaire,espn
+2026-12-17T19:46:33+00:00,401915624,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Twente,Kairat Almaty,Kairat Almaty,5-3-2,Gustavo Mendonça,352200,M,titulaire,espn
+2026-12-17T19:46:33+00:00,401915624,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Twente,Kairat Almaty,Kairat Almaty,5-3-2,Oiva Jukkola,385789,F,titulaire,espn
+2026-12-17T19:46:33+00:00,401915624,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Twente,Kairat Almaty,Kairat Almaty,5-3-2,Edmilson,352291,F,titulaire,espn
+2026-12-17T19:46:33+00:00,401915624,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Twente,Kairat Almaty,Kairat Almaty,5-3-2,Mansur Birkurmanov,418000,F,remplacant,espn
+2026-12-17T19:46:33+00:00,401915624,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Twente,Kairat Almaty,Kairat Almaty,5-3-2,Daniyar Tashpulatov,405644,D,remplacant,espn
+2026-12-17T19:46:33+00:00,401915624,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Twente,Kairat Almaty,Kairat Almaty,5-3-2,Adlan Nurgaliev,422059,D,remplacant,espn
+2026-12-17T19:46:33+00:00,401915624,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Twente,Kairat Almaty,Kairat Almaty,5-3-2,Akezhan Kalikulov,422051,D,remplacant,espn
+2026-12-17T19:46:33+00:00,401915624,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Twente,Kairat Almaty,Kairat Almaty,5-3-2,Sherkhan Kalmurza,406973,G,remplacant,espn
+2026-12-17T19:46:33+00:00,401915624,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Twente,Kairat Almaty,Kairat Almaty,5-3-2,Adilet Sadybekov,322548,M,remplacant,espn
+2026-12-17T19:46:33+00:00,401915624,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Twente,Kairat Almaty,Kairat Almaty,5-3-2,Ismail Bekbolat,405661,F,remplacant,espn
+2026-12-17T19:46:33+00:00,401915624,uefa.europa.conf,,2026-12-17T20:00:00+00:00,FC Twente,Kairat Almaty,Kairat Almaty,5-3-2,Olzhas Baybek,345109,M,remplacant,espn
+2026-12-17T19:46:33+00:00,401915619,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Inter D'Escaldes,AGF,Inter D'Escaldes,4-3-3,Javier Díaz,96595,G,titulaire,espn
+2026-12-17T19:46:33+00:00,401915619,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Inter D'Escaldes,AGF,Inter D'Escaldes,4-3-3,Anwar Hernández,411685,CD-L,titulaire,espn
+2026-12-17T19:46:33+00:00,401915619,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Inter D'Escaldes,AGF,Inter D'Escaldes,4-3-3,Álex Sánchez,112048,CD-R,titulaire,espn
+2026-12-17T19:46:33+00:00,401915619,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Inter D'Escaldes,AGF,Inter D'Escaldes,4-3-3,Jilmar Torres,196982,LB,titulaire,espn
+2026-12-17T19:46:33+00:00,401915619,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Inter D'Escaldes,AGF,Inter D'Escaldes,4-3-3,Maurizio Pochettino,296885,RB,titulaire,espn
+2026-12-17T19:46:33+00:00,401915619,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Inter D'Escaldes,AGF,Inter D'Escaldes,4-3-3,Mamadou Diaby,413048,CM,titulaire,espn
+2026-12-17T19:46:33+00:00,401915619,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Inter D'Escaldes,AGF,Inter D'Escaldes,4-3-3,David López,354456,LM,titulaire,espn
+2026-12-17T19:46:33+00:00,401915619,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Inter D'Escaldes,AGF,Inter D'Escaldes,4-3-3,Pablo Molina,385442,RM,titulaire,espn
+2026-12-17T19:46:33+00:00,401915619,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Inter D'Escaldes,AGF,Inter D'Escaldes,4-3-3,Faysal Choaib,344576,F,titulaire,espn
+2026-12-17T19:46:33+00:00,401915619,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Inter D'Escaldes,AGF,Inter D'Escaldes,4-3-3,Rafinha,387041,LF,titulaire,espn
+2026-12-17T19:46:33+00:00,401915619,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Inter D'Escaldes,AGF,Inter D'Escaldes,4-3-3,Domi Berlanga,363935,RF,titulaire,espn
+2026-12-17T19:46:33+00:00,401915619,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Inter D'Escaldes,AGF,Inter D'Escaldes,4-3-3,Robin Lafarge,210415,D,remplacant,espn
+2026-12-17T19:46:33+00:00,401915619,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Inter D'Escaldes,AGF,Inter D'Escaldes,4-3-3,Pol,166785,G,remplacant,espn
+2026-12-17T19:46:33+00:00,401915619,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Inter D'Escaldes,AGF,Inter D'Escaldes,4-3-3,Borja Arellano Monedero,3099342,F,remplacant,espn
+2026-12-17T19:46:33+00:00,401915619,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Inter D'Escaldes,AGF,Inter D'Escaldes,4-3-3,Victor Alonso,75689,M,remplacant,espn
+2026-12-17T19:46:33+00:00,401915619,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Inter D'Escaldes,AGF,Inter D'Escaldes,4-3-3,Alex Prelado Leitao,3099332,F,remplacant,espn
+2026-12-17T19:46:33+00:00,401915619,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Inter D'Escaldes,AGF,Inter D'Escaldes,4-3-3,Rodrigo Rosária Fernandes,3102253,G,remplacant,espn
+2026-12-17T19:46:33+00:00,401915619,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Inter D'Escaldes,AGF,Inter D'Escaldes,4-3-3,Marc Rodríguez,360927,D,remplacant,espn
+2026-12-17T19:46:33+00:00,401915619,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Inter D'Escaldes,AGF,AGF,3-4-3,Mads Hedenstad Christiansen,257639,G,titulaire,espn
+2026-12-17T19:46:33+00:00,401915619,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Inter D'Escaldes,AGF,AGF,3-4-3,Tobias Henriksen,274979,D,titulaire,espn
+2026-12-17T19:46:33+00:00,401915619,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Inter D'Escaldes,AGF,AGF,3-4-3,Eric Kahl,296461,D,titulaire,espn
+2026-12-17T19:46:33+00:00,401915619,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Inter D'Escaldes,AGF,AGF,3-4-3,Colin Rösler,279135,D,titulaire,espn
+2026-12-17T19:46:33+00:00,401915619,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Inter D'Escaldes,AGF,AGF,3-4-3,Frederik Emmery,384470,M,titulaire,espn
+2026-12-17T19:46:33+00:00,401915619,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Inter D'Escaldes,AGF,AGF,3-4-3,Jacob Andersen,214373,M,titulaire,espn
+2026-12-17T19:46:33+00:00,401915619,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Inter D'Escaldes,AGF,AGF,3-4-3,Magnus Knudsen,287274,M,titulaire,espn
+2026-12-17T19:46:33+00:00,401915619,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Inter D'Escaldes,AGF,AGF,3-4-3,Kristian Malt Arnstad,307481,M,titulaire,espn
+2026-12-17T19:46:33+00:00,401915619,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Inter D'Escaldes,AGF,AGF,3-4-3,Callum McCowatt,228279,F,titulaire,espn
+2026-12-17T19:46:33+00:00,401915619,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Inter D'Escaldes,AGF,AGF,3-4-3,Tobias Bech,288813,F,titulaire,espn
+2026-12-17T19:46:33+00:00,401915619,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Inter D'Escaldes,AGF,AGF,3-4-3,James Bogere,398701,F,titulaire,espn
+2026-12-17T19:46:33+00:00,401915619,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Inter D'Escaldes,AGF,AGF,3-4-3,Jens Jonsson,182466,M,remplacant,espn
+2026-12-17T19:46:33+00:00,401915619,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Inter D'Escaldes,AGF,AGF,3-4-3,Otto Andreas Neergaard Lyhne,3115812,G,remplacant,espn
+2026-12-17T19:46:33+00:00,401915619,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Inter D'Escaldes,AGF,AGF,3-4-3,Marius Van Der Raad,403046,G,remplacant,espn
+2026-12-17T19:46:33+00:00,401915619,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Inter D'Escaldes,AGF,AGF,3-4-3,Mouhammade Camara,3102991,D,remplacant,espn
+2026-12-17T19:46:33+00:00,401915619,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Inter D'Escaldes,AGF,AGF,3-4-3,Tómas Kristjánsson,403523,F,remplacant,espn
+2026-12-17T19:46:33+00:00,401915619,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Inter D'Escaldes,AGF,AGF,3-4-3,Mikkel Anderson,250697,M,remplacant,espn
+2026-12-17T19:46:33+00:00,401915619,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Inter D'Escaldes,AGF,AGF,3-4-3,Stefen Tchamche,403062,F,remplacant,espn
+2026-12-17T19:46:33+00:00,401915619,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Inter D'Escaldes,AGF,AGF,3-4-3,Luka Callo,383942,D,remplacant,espn
+2026-12-17T19:46:33+00:00,401915619,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Inter D'Escaldes,AGF,AGF,3-4-3,Markus Solbakken,290107,M,remplacant,espn
+2026-12-17T19:46:33+00:00,401915619,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Inter D'Escaldes,AGF,AGF,3-4-3,Gift Links,265366,M,remplacant,espn
+2026-12-17T19:46:33+00:00,401915619,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Inter D'Escaldes,AGF,AGF,3-4-3,Sebastian Jorgensen,290034,M,remplacant,espn
+2026-12-17T19:46:33+00:00,401915619,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Inter D'Escaldes,AGF,AGF,3-4-3,Rasmus Carstensen,290035,D,remplacant,espn
+2026-12-17T19:46:33+00:00,401915621,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Jablonec,Iberia 1999,Jablonec,4-2-3-1,Klemen Mihelak,276091,G,titulaire,espn
+2026-12-17T19:46:33+00:00,401915621,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Jablonec,Iberia 1999,Jablonec,4-2-3-1,Dusan Pavlovic,26853,CD-L,titulaire,espn
+2026-12-17T19:46:33+00:00,401915621,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Jablonec,Iberia 1999,Jablonec,4-2-3-1,Nemanja Tekijaski,275765,CD-R,titulaire,espn
+2026-12-17T19:46:33+00:00,401915621,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Jablonec,Iberia 1999,Jablonec,4-2-3-1,Jiri Sláma,276602,LB,titulaire,espn
+2026-12-17T19:46:33+00:00,401915621,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Jablonec,Iberia 1999,Jablonec,4-2-3-1,Vakhtang Chanturishvili,221129,RB,titulaire,espn
+2026-12-17T19:46:33+00:00,401915621,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Jablonec,Iberia 1999,Jablonec,4-2-3-1,Sebastian Nebyla,280810,AM,titulaire,espn
+2026-12-17T19:46:33+00:00,401915621,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Jablonec,Iberia 1999,Jablonec,4-2-3-1,Nelson Okeke,324434,LM,titulaire,espn
+2026-12-17T19:46:33+00:00,401915621,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Jablonec,Iberia 1999,Jablonec,4-2-3-1,Richard Sedlacek,277226,RM,titulaire,espn
+2026-12-17T19:46:33+00:00,401915621,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Jablonec,Iberia 1999,Jablonec,4-2-3-1,Antonin Rusek,257078,F,titulaire,espn
+2026-12-17T19:46:33+00:00,401915621,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Jablonec,Iberia 1999,Jablonec,4-2-3-1,Garang Kuol,332947,AM-L,titulaire,espn
+2026-12-17T19:46:33+00:00,401915621,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Jablonec,Iberia 1999,Jablonec,4-2-3-1,Saidou Alioum Moubarak,297099,AM-R,titulaire,espn
+2026-12-17T19:46:33+00:00,401915621,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Jablonec,Iberia 1999,Jablonec,4-2-3-1,Jan Suchan,240254,M,remplacant,espn
+2026-12-17T19:46:33+00:00,401915621,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Jablonec,Iberia 1999,Jablonec,4-2-3-1,Matej Polidar,308366,M,remplacant,espn
+2026-12-17T19:46:33+00:00,401915621,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Jablonec,Iberia 1999,Jablonec,4-2-3-1,Lamin Jawo,241404,F,remplacant,espn
+2026-12-17T19:46:33+00:00,401915621,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Jablonec,Iberia 1999,Jablonec,4-2-3-1,Jan Chramosta,141472,F,remplacant,espn
+2026-12-17T19:46:33+00:00,401915621,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Jablonec,Iberia 1999,Jablonec,4-2-3-1,Martin Cedidla,338238,D,remplacant,espn
+2026-12-17T19:46:33+00:00,401915621,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Jablonec,Iberia 1999,Jablonec,4-2-3-1,Daniel Soucek,257343,D,remplacant,espn
+2026-12-17T19:46:33+00:00,401915621,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Jablonec,Iberia 1999,Jablonec,4-2-3-1,Filip Novak,167559,D,remplacant,espn
+2026-12-17T19:46:33+00:00,401915621,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Jablonec,Iberia 1999,Jablonec,4-2-3-1,Filip Zorvan,344182,M,remplacant,espn
+2026-12-17T19:46:33+00:00,401915621,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Jablonec,Iberia 1999,Jablonec,4-2-3-1,Dominik Holly,340709,M,remplacant,espn
+2026-12-17T19:46:33+00:00,401915621,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Jablonec,Iberia 1999,Jablonec,4-2-3-1,David Nykrin,335276,D,remplacant,espn
+2026-12-17T19:46:33+00:00,401915621,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Jablonec,Iberia 1999,Jablonec,4-2-3-1,Jan Hanus,141978,G,remplacant,espn
+2026-12-17T19:46:33+00:00,401915621,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Jablonec,Iberia 1999,Iberia 1999,4-3-3,Georgi Makaridze,136682,G,titulaire,espn
+2026-12-17T19:46:33+00:00,401915621,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Jablonec,Iberia 1999,Iberia 1999,4-3-3,Vahid Selimovic,239915,CD-L,titulaire,espn
+2026-12-17T19:46:33+00:00,401915621,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Jablonec,Iberia 1999,Iberia 1999,4-3-3,Aleksandre Amisulashvili,405634,CD-R,titulaire,espn
+2026-12-17T19:46:33+00:00,401915621,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Jablonec,Iberia 1999,Iberia 1999,4-3-3,Jemali-Giorgi Jinjolava,289205,LB,titulaire,espn
+2026-12-17T19:46:33+00:00,401915621,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Jablonec,Iberia 1999,Iberia 1999,4-3-3,Giorgi Kobuladze,322014,RB,titulaire,espn
+2026-12-17T19:46:33+00:00,401915621,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Jablonec,Iberia 1999,Iberia 1999,4-3-3,Bakar Kardava,221189,CM,titulaire,espn
+2026-12-17T19:46:33+00:00,401915621,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Jablonec,Iberia 1999,Iberia 1999,4-3-3,Giorgi Kutsia,258932,LM,titulaire,espn
+2026-12-17T19:46:33+00:00,401915621,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Jablonec,Iberia 1999,Iberia 1999,4-3-3,Nikoloz Dadiani,385863,RM,titulaire,espn
+2026-12-17T19:46:33+00:00,401915621,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Jablonec,Iberia 1999,Iberia 1999,4-3-3,Amiran Dzagania,405633,F,titulaire,espn
+2026-12-17T19:46:33+00:00,401915621,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Jablonec,Iberia 1999,Iberia 1999,4-3-3,Zviad Natchkebia,3093406,LF,titulaire,espn
+2026-12-17T19:46:33+00:00,401915621,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Jablonec,Iberia 1999,Iberia 1999,4-3-3,Nika Sikharulashvili,382642,RF,titulaire,espn
+2026-12-17T19:46:33+00:00,401915621,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Jablonec,Iberia 1999,Iberia 1999,4-3-3,Eldar Kuliev,341501,M,remplacant,espn
+2026-12-17T19:46:33+00:00,401915621,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Jablonec,Iberia 1999,Iberia 1999,4-3-3,Giorgi Gogsadze,385846,D,remplacant,espn
+2026-12-17T19:46:33+00:00,401915621,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Jablonec,Iberia 1999,Iberia 1999,4-3-3,Abdullahi Alhassan,257251,M,remplacant,espn
+2026-12-17T19:46:33+00:00,401915621,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Jablonec,Iberia 1999,Iberia 1999,4-3-3,Tornike Megrelishvili,289203,G,remplacant,espn
+2026-12-17T19:46:33+00:00,401915621,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Jablonec,Iberia 1999,Iberia 1999,4-3-3,Lado Chikhradze,3102157,F,remplacant,espn
+2026-12-17T19:46:33+00:00,401915621,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Jablonec,Iberia 1999,Iberia 1999,4-3-3,Nikoloz Botchorishvili,3093483,D,remplacant,espn
+2026-12-17T19:46:33+00:00,401915621,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Jablonec,Iberia 1999,Iberia 1999,4-3-3,Daniel Kvartskhava,385845,F,remplacant,espn
+2026-12-17T19:46:33+00:00,401915621,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Jablonec,Iberia 1999,Iberia 1999,4-3-3,Lucas Brune,358181,F,remplacant,espn
+2026-12-17T19:46:33+00:00,401915621,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Jablonec,Iberia 1999,Iberia 1999,4-3-3,Philip Cancar,312147,D,remplacant,espn
+2026-12-17T19:46:33+00:00,401915621,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Jablonec,Iberia 1999,Iberia 1999,4-3-3,Revaz Kurtanidze,343237,G,remplacant,espn
+2026-12-17T19:46:33+00:00,401915621,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Jablonec,Iberia 1999,Iberia 1999,4-3-3,Giorgi Tchanturia,3102986,D,remplacant,espn
+2026-12-17T19:46:33+00:00,401915618,uefa.europa.conf,,2026-12-17T20:00:00+00:00,KAA Gent,SK Brann,KAA Gent,4-3-3,Davy Roef,178363,G,titulaire,espn
+2026-12-17T19:46:33+00:00,401915618,uefa.europa.conf,,2026-12-17T20:00:00+00:00,KAA Gent,SK Brann,KAA Gent,4-3-3,László Bénes,221047,M,remplacant,espn
+2026-12-17T19:46:33+00:00,401915618,uefa.europa.conf,,2026-12-17T20:00:00+00:00,KAA Gent,SK Brann,KAA Gent,4-3-3,Josué Yamir Vergara Ortega,3098895,F,remplacant,espn
+2026-12-17T19:46:33+00:00,401915618,uefa.europa.conf,,2026-12-17T20:00:00+00:00,KAA Gent,SK Brann,KAA Gent,4-3-3,El Hadji Seck,215077,F,remplacant,espn
+2026-12-17T19:46:33+00:00,401915618,uefa.europa.conf,,2026-12-17T20:00:00+00:00,KAA Gent,SK Brann,KAA Gent,4-3-3,Ibrahima Cisse,418988,F,titulaire,espn
+2026-12-17T19:46:33+00:00,401915618,uefa.europa.conf,,2026-12-17T20:00:00+00:00,KAA Gent,SK Brann,KAA Gent,4-3-3,Mohammed El Adfaoui,403618,M,remplacant,espn
+2026-12-17T19:46:33+00:00,401915618,uefa.europa.conf,,2026-12-17T20:00:00+00:00,KAA Gent,SK Brann,KAA Gent,4-3-3,Aime Omgba,356927,M,titulaire,espn
+2026-12-17T19:46:33+00:00,401915618,uefa.europa.conf,,2026-12-17T20:00:00+00:00,KAA Gent,SK Brann,KAA Gent,4-3-3,Kjell Peersman,318781,G,remplacant,espn
+2026-12-17T19:46:33+00:00,401915618,uefa.europa.conf,,2026-12-17T20:00:00+00:00,KAA Gent,SK Brann,KAA Gent,4-3-3,Matisse Samoise,308143,M,remplacant,espn
+2026-12-17T19:46:33+00:00,401915618,uefa.europa.conf,,2026-12-17T20:00:00+00:00,KAA Gent,SK Brann,KAA Gent,4-3-3,Abdelkahar Kadri,299294,M,remplacant,espn
+2026-12-17T19:46:33+00:00,401915618,uefa.europa.conf,,2026-12-17T20:00:00+00:00,KAA Gent,SK Brann,KAA Gent,4-3-3,Matties Volckaert,414540,D,titulaire,espn
+2026-12-17T19:46:33+00:00,401915618,uefa.europa.conf,,2026-12-17T20:00:00+00:00,KAA Gent,SK Brann,KAA Gent,4-3-3,Gilles De Meyer,395940,D,remplacant,espn
+2026-12-17T19:46:33+00:00,401915618,uefa.europa.conf,,2026-12-17T20:00:00+00:00,KAA Gent,SK Brann,KAA Gent,4-3-3,Siebe van der Heyden,240517,D,titulaire,espn
+2026-12-17T19:46:33+00:00,401915618,uefa.europa.conf,,2026-12-17T20:00:00+00:00,KAA Gent,SK Brann,KAA Gent,4-3-3,Preben Blondeel,410548,D,remplacant,espn
+2026-12-17T19:46:33+00:00,401915618,uefa.europa.conf,,2026-12-17T20:00:00+00:00,KAA Gent,SK Brann,KAA Gent,4-3-3,Hyllarion Goore,399631,F,titulaire,espn
+2026-12-17T19:46:33+00:00,401915618,uefa.europa.conf,,2026-12-17T20:00:00+00:00,KAA Gent,SK Brann,KAA Gent,4-3-3,Momodou Sonko,325338,F,titulaire,espn
+2026-12-17T19:46:33+00:00,401915618,uefa.europa.conf,,2026-12-17T20:00:00+00:00,KAA Gent,SK Brann,KAA Gent,4-3-3,Mathias Delorge-Knieper,313240,M,titulaire,espn
+2026-12-17T19:46:33+00:00,401915618,uefa.europa.conf,,2026-12-17T20:00:00+00:00,KAA Gent,SK Brann,KAA Gent,4-3-3,Maksim Paskotši,305459,D,titulaire,espn
+2026-12-17T19:46:33+00:00,401915618,uefa.europa.conf,,2026-12-17T20:00:00+00:00,KAA Gent,SK Brann,KAA Gent,4-3-3,Mamadou Diallo,371548,D,remplacant,espn
+2026-12-17T19:46:33+00:00,401915618,uefa.europa.conf,,2026-12-17T20:00:00+00:00,KAA Gent,SK Brann,KAA Gent,4-3-3,Leo Da Silva Lopes,214439,M,titulaire,espn
+2026-12-17T19:46:33+00:00,401915618,uefa.europa.conf,,2026-12-17T20:00:00+00:00,KAA Gent,SK Brann,KAA Gent,4-3-3,Abdul Ayinde,379423,D,remplacant,espn
+2026-12-17T19:46:33+00:00,401915618,uefa.europa.conf,,2026-12-17T20:00:00+00:00,KAA Gent,SK Brann,KAA Gent,4-3-3,Kyrell Wilson,376638,F,remplacant,espn
+2026-12-17T19:46:33+00:00,401915618,uefa.europa.conf,,2026-12-17T20:00:00+00:00,KAA Gent,SK Brann,KAA Gent,4-3-3,Tiago Araújo,310801,D,titulaire,espn
+2026-12-17T19:46:33+00:00,401915618,uefa.europa.conf,,2026-12-17T20:00:00+00:00,KAA Gent,SK Brann,SK Brann,4-3-3,Simen Vidtun Nilsen,301564,G,titulaire,espn
+2026-12-17T19:46:33+00:00,401915618,uefa.europa.conf,,2026-12-17T20:00:00+00:00,KAA Gent,SK Brann,SK Brann,4-3-3,Neraysho Kasanwirjo,292393,D,titulaire,espn
+2026-12-17T19:46:33+00:00,401915618,uefa.europa.conf,,2026-12-17T20:00:00+00:00,KAA Gent,SK Brann,SK Brann,4-3-3,Vetle Dragsnes,287240,D,titulaire,espn
+2026-12-17T19:46:33+00:00,401915618,uefa.europa.conf,,2026-12-17T20:00:00+00:00,KAA Gent,SK Brann,SK Brann,4-3-3,Leo Cornic,282397,D,titulaire,espn
+2026-12-17T19:46:33+00:00,401915618,uefa.europa.conf,,2026-12-17T20:00:00+00:00,KAA Gent,SK Brann,SK Brann,4-3-3,Fredrik Knudsen,214177,D,titulaire,espn
+2026-12-17T19:46:33+00:00,401915618,uefa.europa.conf,,2026-12-17T20:00:00+00:00,KAA Gent,SK Brann,SK Brann,4-3-3,Ulrick Mathisen,274042,M,titulaire,espn
+2026-12-17T19:46:33+00:00,401915618,uefa.europa.conf,,2026-12-17T20:00:00+00:00,KAA Gent,SK Brann,SK Brann,4-3-3,Eggert Aron Gudmundsson,321407,M,titulaire,espn
+2026-12-17T19:46:33+00:00,401915618,uefa.europa.conf,,2026-12-17T20:00:00+00:00,KAA Gent,SK Brann,SK Brann,4-3-3,Niklas Jensen,314371,M,titulaire,espn
+2026-12-17T19:46:33+00:00,401915618,uefa.europa.conf,,2026-12-17T20:00:00+00:00,KAA Gent,SK Brann,SK Brann,4-3-3,Noah Holm,277007,F,titulaire,espn
+2026-12-17T19:46:33+00:00,401915618,uefa.europa.conf,,2026-12-17T20:00:00+00:00,KAA Gent,SK Brann,SK Brann,4-3-3,Niklas Castro,234989,F,titulaire,espn
+2026-12-17T19:46:33+00:00,401915618,uefa.europa.conf,,2026-12-17T20:00:00+00:00,KAA Gent,SK Brann,SK Brann,4-3-3,Kristall Máni Ingason,305403,F,titulaire,espn
+2026-12-17T19:46:33+00:00,401915618,uefa.europa.conf,,2026-12-17T20:00:00+00:00,KAA Gent,SK Brann,SK Brann,4-3-3,Matias Dyngeland,234970,G,remplacant,espn
+2026-12-17T19:46:33+00:00,401915618,uefa.europa.conf,,2026-12-17T20:00:00+00:00,KAA Gent,SK Brann,SK Brann,4-3-3,Håkon Melås Hellesøy,422020,G,remplacant,espn
+2026-12-17T19:46:33+00:00,401915618,uefa.europa.conf,,2026-12-17T20:00:00+00:00,KAA Gent,SK Brann,SK Brann,4-3-3,Julian Laegreid,403145,F,remplacant,espn
+2026-12-17T19:46:33+00:00,401915618,uefa.europa.conf,,2026-12-17T20:00:00+00:00,KAA Gent,SK Brann,SK Brann,4-3-3,Bard Finne,173355,F,remplacant,espn
+2026-12-17T19:46:33+00:00,401915618,uefa.europa.conf,,2026-12-17T20:00:00+00:00,KAA Gent,SK Brann,SK Brann,4-3-3,Sondre Blumenfeldt Vindenes,3128979,M,remplacant,espn
+2026-12-17T19:46:33+00:00,401915618,uefa.europa.conf,,2026-12-17T20:00:00+00:00,KAA Gent,SK Brann,SK Brann,4-3-3,Jonas Torsvik,356390,D,remplacant,espn
+2026-12-17T19:46:33+00:00,401915618,uefa.europa.conf,,2026-12-17T20:00:00+00:00,KAA Gent,SK Brann,SK Brann,4-3-3,Saevar Atli Magnússon,326637,F,remplacant,espn
+2026-12-17T19:46:33+00:00,401915618,uefa.europa.conf,,2026-12-17T20:00:00+00:00,KAA Gent,SK Brann,SK Brann,4-3-3,Torjus Østervold Mellingen,5334152,D,remplacant,espn
+2026-12-17T19:46:33+00:00,401915618,uefa.europa.conf,,2026-12-17T20:00:00+00:00,KAA Gent,SK Brann,SK Brann,4-3-3,Joachim Soltvedt,205582,D,remplacant,espn
+2026-12-17T19:46:33+00:00,401915618,uefa.europa.conf,,2026-12-17T20:00:00+00:00,KAA Gent,SK Brann,SK Brann,4-3-3,Brage Berg Haugen,3107528,M,remplacant,espn
+2026-12-17T19:46:33+00:00,401915618,uefa.europa.conf,,2026-12-17T20:00:00+00:00,KAA Gent,SK Brann,SK Brann,4-3-3,Kristian Eriksen,333782,M,remplacant,espn
+2026-12-17T19:46:33+00:00,401915620,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Kauno Zalgiris,SC Freiburg,Kauno Zalgiris,4-1-4-1,Tomas Svedkauskas,175221,G,titulaire,espn
+2026-12-17T19:46:33+00:00,401915620,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Kauno Zalgiris,SC Freiburg,Kauno Zalgiris,4-1-4-1,Anton Tolordava,345172,D,titulaire,espn
+2026-12-17T19:46:33+00:00,401915620,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Kauno Zalgiris,SC Freiburg,Kauno Zalgiris,4-1-4-1,Aldayr Hernández,183003,D,titulaire,espn
+2026-12-17T19:46:33+00:00,401915620,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Kauno Zalgiris,SC Freiburg,Kauno Zalgiris,4-1-4-1,Rokas Lekiatas,363446,D,titulaire,espn
+2026-12-17T19:46:33+00:00,401915620,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Kauno Zalgiris,SC Freiburg,Kauno Zalgiris,4-1-4-1,Joris Moutachy,305774,D,titulaire,espn
+2026-12-17T19:46:33+00:00,401915620,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Kauno Zalgiris,SC Freiburg,Kauno Zalgiris,4-1-4-1,Motiejus Burba,306197,M,titulaire,espn
+2026-12-17T19:46:33+00:00,401915620,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Kauno Zalgiris,SC Freiburg,Kauno Zalgiris,4-1-4-1,Anthony Kalik,208767,M,titulaire,espn
+2026-12-17T19:46:33+00:00,401915620,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Kauno Zalgiris,SC Freiburg,Kauno Zalgiris,4-1-4-1,Vykintas Slivka,181777,M,titulaire,espn
+2026-12-17T19:46:33+00:00,401915620,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Kauno Zalgiris,SC Freiburg,Kauno Zalgiris,4-1-4-1,Yukiyoshi Karashima,359823,M,titulaire,espn
+2026-12-17T19:46:33+00:00,401915620,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Kauno Zalgiris,SC Freiburg,Kauno Zalgiris,4-1-4-1,Nosa Iyobosa Edokpolor,305581,M,titulaire,espn
+2026-12-17T19:46:33+00:00,401915620,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Kauno Zalgiris,SC Freiburg,Kauno Zalgiris,4-1-4-1,Gabriel Debeljuh,261131,F,titulaire,espn
+2026-12-17T19:46:33+00:00,401915620,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Kauno Zalgiris,SC Freiburg,Kauno Zalgiris,4-1-4-1,Ivan Fiolic,194779,M,remplacant,espn
+2026-12-17T19:46:33+00:00,401915620,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Kauno Zalgiris,SC Freiburg,Kauno Zalgiris,4-1-4-1,Renan Oliveira,308049,F,remplacant,espn
+2026-12-17T19:46:33+00:00,401915620,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Kauno Zalgiris,SC Freiburg,Kauno Zalgiris,4-1-4-1,Deividas Mikelionis,258030,G,remplacant,espn
+2026-12-17T19:46:33+00:00,401915620,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Kauno Zalgiris,SC Freiburg,Kauno Zalgiris,4-1-4-1,Leon Krekovic,276577,F,remplacant,espn
+2026-12-17T19:46:33+00:00,401915620,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Kauno Zalgiris,SC Freiburg,Kauno Zalgiris,4-1-4-1,Vėjas Pocius,3098632,M,remplacant,espn
+2026-12-17T19:46:33+00:00,401915620,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Kauno Zalgiris,SC Freiburg,Kauno Zalgiris,4-1-4-1,Gratas Sirgedas,193870,M,remplacant,espn
+2026-12-17T19:46:33+00:00,401915620,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Kauno Zalgiris,SC Freiburg,Kauno Zalgiris,4-1-4-1,Franco Baldassarra,285699,M,remplacant,espn
+2026-12-17T19:46:33+00:00,401915620,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Kauno Zalgiris,SC Freiburg,Kauno Zalgiris,4-1-4-1,Adomas Užkurnys,5325771,M,remplacant,espn
+2026-12-17T19:46:33+00:00,401915620,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Kauno Zalgiris,SC Freiburg,Kauno Zalgiris,4-1-4-1,Marko Konatar,386491,D,remplacant,espn
+2026-12-17T19:46:33+00:00,401915620,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Kauno Zalgiris,SC Freiburg,SC Freiburg,4-2-3-1,Mio Backhaus,338852,G,titulaire,espn
+2026-12-17T19:46:33+00:00,401915620,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Kauno Zalgiris,SC Freiburg,SC Freiburg,4-2-3-1,Max Rosenfelder,367557,D,titulaire,espn
+2026-12-17T19:46:33+00:00,401915620,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Kauno Zalgiris,SC Freiburg,SC Freiburg,4-2-3-1,Matthias Ginter,170209,D,titulaire,espn
+2026-12-17T19:46:33+00:00,401915620,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Kauno Zalgiris,SC Freiburg,SC Freiburg,4-2-3-1,Philipp Treu,364596,D,titulaire,espn
+2026-12-17T19:46:33+00:00,401915620,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Kauno Zalgiris,SC Freiburg,SC Freiburg,4-2-3-1,Jordy Makengo,367558,D,titulaire,espn
+2026-12-17T19:46:33+00:00,401915620,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Kauno Zalgiris,SC Freiburg,SC Freiburg,4-2-3-1,Maximilian Eggestein,214203,M,titulaire,espn
+2026-12-17T19:46:33+00:00,401915620,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Kauno Zalgiris,SC Freiburg,SC Freiburg,4-2-3-1,Vincenzo Grifo,179571,M,titulaire,espn
+2026-12-17T19:46:33+00:00,401915620,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Kauno Zalgiris,SC Freiburg,SC Freiburg,4-2-3-1,Yannick Engelhardt,337079,M,titulaire,espn
+2026-12-17T19:46:33+00:00,401915620,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Kauno Zalgiris,SC Freiburg,SC Freiburg,4-2-3-1,Yuito Suzuki,303031,M,titulaire,espn
+2026-12-17T19:46:33+00:00,401915620,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Kauno Zalgiris,SC Freiburg,SC Freiburg,4-2-3-1,Cyriaque Irié,390031,M,titulaire,espn
+2026-12-17T19:46:33+00:00,401915620,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Kauno Zalgiris,SC Freiburg,SC Freiburg,4-2-3-1,Lucas Höler,238525,F,titulaire,espn
+2026-12-17T19:46:33+00:00,401915620,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Kauno Zalgiris,SC Freiburg,SC Freiburg,4-2-3-1,Rihito Yamamoto,347980,M,remplacant,espn
+2026-12-17T19:46:33+00:00,401915620,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Kauno Zalgiris,SC Freiburg,SC Freiburg,4-2-3-1,Berkay Yilmaz,387472,D,remplacant,espn
+2026-12-17T19:46:33+00:00,401915620,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Kauno Zalgiris,SC Freiburg,SC Freiburg,4-2-3-1,Niklas Beste,231190,M,remplacant,espn
+2026-12-17T19:46:33+00:00,401915620,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Kauno Zalgiris,SC Freiburg,SC Freiburg,4-2-3-1,Jannik Huth,224246,G,remplacant,espn
+2026-12-17T19:46:33+00:00,401915620,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Kauno Zalgiris,SC Freiburg,SC Freiburg,4-2-3-1,Philipp Lienhart,219316,D,remplacant,espn
+2026-12-17T19:46:33+00:00,401915620,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Kauno Zalgiris,SC Freiburg,SC Freiburg,4-2-3-1,Lukas Kübler,171701,D,remplacant,espn
+2026-12-17T19:46:33+00:00,401915620,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Kauno Zalgiris,SC Freiburg,SC Freiburg,4-2-3-1,Keisuke Goto,346208,F,remplacant,espn
+2026-12-17T19:46:33+00:00,401915620,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Kauno Zalgiris,SC Freiburg,SC Freiburg,4-2-3-1,Christian Günter,174618,D,remplacant,espn
+2026-12-17T19:46:33+00:00,401915620,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Kauno Zalgiris,SC Freiburg,SC Freiburg,4-2-3-1,Patrick Osterhage,291203,M,remplacant,espn
+2026-12-17T19:46:33+00:00,401915620,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Kauno Zalgiris,SC Freiburg,SC Freiburg,4-2-3-1,Florian Müller,122292,G,remplacant,espn
+2026-12-17T19:46:33+00:00,401915620,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Kauno Zalgiris,SC Freiburg,SC Freiburg,4-2-3-1,Anthony Jung,169753,D,remplacant,espn
+2026-12-17T19:46:33+00:00,401915620,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Kauno Zalgiris,SC Freiburg,SC Freiburg,4-2-3-1,Mateo Zelic,3114681,F,remplacant,espn
+2026-12-17T19:46:33+00:00,401915617,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Pafos,Heart of Midlothian,Pafos,4-3-3,Radoslaw Majecki,238952,G,titulaire,espn
+2026-12-17T19:46:33+00:00,401915617,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Pafos,Heart of Midlothian,Pafos,4-3-3,David Luiz,98398,D,titulaire,espn
+2026-12-17T19:46:33+00:00,401915617,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Pafos,Heart of Midlothian,Pafos,4-3-3,Samy Mmaee,206782,D,titulaire,espn
+2026-12-17T19:46:33+00:00,401915617,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Pafos,Heart of Midlothian,Pafos,4-3-3,Ken Sema,186004,D,titulaire,espn
+2026-12-17T19:46:33+00:00,401915617,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Pafos,Heart of Midlothian,Pafos,4-3-3,David Goldar,202422,D,titulaire,espn
+2026-12-17T19:46:33+00:00,401915617,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Pafos,Heart of Midlothian,Pafos,4-3-3,Pêpê,155143,M,titulaire,espn
+2026-12-17T19:46:33+00:00,401915617,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Pafos,Heart of Midlothian,Pafos,4-3-3,Alexandre Brito,397119,M,titulaire,espn
+2026-12-17T19:46:33+00:00,401915617,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Pafos,Heart of Midlothian,Pafos,4-3-3,Domingos Quina,236708,M,titulaire,espn
+2026-12-17T19:46:33+00:00,401915617,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Pafos,Heart of Midlothian,Pafos,4-3-3,Lelê,333936,F,titulaire,espn
+2026-12-17T19:46:33+00:00,401915617,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Pafos,Heart of Midlothian,Pafos,4-3-3,Gabriel Teixeira,314835,F,titulaire,espn
+2026-12-17T19:46:33+00:00,401915617,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Pafos,Heart of Midlothian,Pafos,4-3-3,João Correia,107995,F,titulaire,espn
+2026-12-17T19:46:33+00:00,401915617,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Pafos,Heart of Midlothian,Pafos,4-3-3,Anderson Silva,36807,F,remplacant,espn
+2026-12-17T19:46:33+00:00,401915617,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Pafos,Heart of Midlothian,Pafos,4-3-3,Melinos Kais,3106891,D,remplacant,espn
+2026-12-17T19:46:33+00:00,401915617,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Pafos,Heart of Midlothian,Pafos,4-3-3,Charalambos Kyriakides,305499,G,remplacant,espn
+2026-12-17T19:46:33+00:00,401915617,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Pafos,Heart of Midlothian,Pafos,4-3-3,Murad Mammadov,410135,M,remplacant,espn
+2026-12-17T19:46:33+00:00,401915617,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Pafos,Heart of Midlothian,Pafos,4-3-3,Georgios Michael,417366,M,remplacant,espn
+2026-12-17T19:46:33+00:00,401915617,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Pafos,Heart of Midlothian,Pafos,4-3-3,Christos Efzona,385385,M,remplacant,espn
+2026-12-17T19:46:33+00:00,401915617,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Pafos,Heart of Midlothian,Pafos,4-3-3,Guga,238899,M,remplacant,espn
+2026-12-17T19:46:33+00:00,401915617,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Pafos,Heart of Midlothian,Pafos,4-3-3,Michalis Papastylianou,240871,G,remplacant,espn
+2026-12-17T19:46:33+00:00,401915617,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Pafos,Heart of Midlothian,Pafos,4-3-3,Kosmas Ioannou,3098711,D,remplacant,espn
+2026-12-17T19:46:33+00:00,401915617,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Pafos,Heart of Midlothian,Heart of Midlothian,4-3-3,Beau Reus,277882,G,titulaire,espn
+2026-12-17T19:46:33+00:00,401915617,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Pafos,Heart of Midlothian,Heart of Midlothian,4-3-3,Jamie McCart,225632,D,titulaire,espn
+2026-12-17T19:46:33+00:00,401915617,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Pafos,Heart of Midlothian,Heart of Midlothian,4-3-3,Christian Borchgrevink,252741,D,titulaire,espn
+2026-12-17T19:46:33+00:00,401915617,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Pafos,Heart of Midlothian,Heart of Midlothian,4-3-3,Jordi Altena,367663,D,titulaire,espn
+2026-12-17T19:46:33+00:00,401915617,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Pafos,Heart of Midlothian,Heart of Midlothian,4-3-3,Stuart Findlay,198906,D,titulaire,espn
+2026-12-17T19:46:33+00:00,401915617,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Pafos,Heart of Midlothian,Heart of Midlothian,4-3-3,Sabah Kerjota,407780,M,titulaire,espn
+2026-12-17T19:46:33+00:00,401915617,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Pafos,Heart of Midlothian,Heart of Midlothian,4-3-3,Laurent Mendy,408614,M,titulaire,espn
+2026-12-17T19:46:33+00:00,401915617,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Pafos,Heart of Midlothian,Heart of Midlothian,4-3-3,Tómas Magnússon,405748,M,titulaire,espn
+2026-12-17T19:46:33+00:00,401915617,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Pafos,Heart of Midlothian,Heart of Midlothian,4-3-3,Pierre Landry Kabore,315335,F,titulaire,espn
+2026-12-17T19:46:33+00:00,401915617,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Pafos,Heart of Midlothian,Heart of Midlothian,4-3-3,Joshua McPake,271194,F,titulaire,espn
+2026-12-17T19:46:33+00:00,401915617,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Pafos,Heart of Midlothian,Heart of Midlothian,4-3-3,Cláudio Braga,405624,F,titulaire,espn
+2026-12-17T19:46:33+00:00,401915617,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Pafos,Heart of Midlothian,Heart of Midlothian,4-3-3,Severin Sabri Guendouz,366334,F,remplacant,espn
+2026-12-17T19:46:33+00:00,401915617,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Pafos,Heart of Midlothian,Heart of Midlothian,4-3-3,Ryan Fulton,222211,G,remplacant,espn
+2026-12-17T19:46:33+00:00,401915617,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Pafos,Heart of Midlothian,Heart of Midlothian,4-3-3,Matthew Gillies,387534,D,remplacant,espn
+2026-12-17T19:46:33+00:00,401915617,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Pafos,Heart of Midlothian,Heart of Midlothian,4-3-3,Oisin McEntee,284643,M,remplacant,espn
+2026-12-17T19:46:33+00:00,401915617,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Pafos,Heart of Midlothian,Heart of Midlothian,4-3-3,Jerome Williams,256238,F,remplacant,espn
+2026-12-17T19:46:33+00:00,401915617,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Pafos,Heart of Midlothian,Heart of Midlothian,4-3-3,Kieran Wright,239312,G,remplacant,espn
+2026-12-17T19:46:33+00:00,401915617,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Pafos,Heart of Midlothian,Heart of Midlothian,4-3-3,Gus Stevenson,365869,M,remplacant,espn
+2026-12-17T19:46:33+00:00,401915617,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Pafos,Heart of Midlothian,Heart of Midlothian,4-3-3,James Wilson,362560,F,remplacant,espn
+2026-12-17T19:46:33+00:00,401915617,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Pafos,Heart of Midlothian,Heart of Midlothian,4-3-3,Rogers Mato,333609,F,remplacant,espn
+2026-12-17T19:46:33+00:00,401915616,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Panathinaikos,Brighton & Hove Albion,Panathinaikos,4-2-3-1,Iñaki Peña,282680,G,titulaire,espn
+2026-12-17T19:46:33+00:00,401915616,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Panathinaikos,Brighton & Hove Albion,Panathinaikos,4-2-3-1,Erik Palmer-Brown,191847,D,titulaire,espn
+2026-12-17T19:46:33+00:00,401915616,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Panathinaikos,Brighton & Hove Albion,Panathinaikos,4-2-3-1,Davide Calabria,194747,D,titulaire,espn
+2026-12-17T19:46:33+00:00,401915616,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Panathinaikos,Brighton & Hove Albion,Panathinaikos,4-2-3-1,Victor Kristiansen,310991,D,titulaire,espn
+2026-12-17T19:46:33+00:00,401915616,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Panathinaikos,Brighton & Hove Albion,Panathinaikos,4-2-3-1,Stefan de Vrij,141443,D,titulaire,espn
+2026-12-17T19:46:33+00:00,401915616,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Panathinaikos,Brighton & Hove Albion,Panathinaikos,4-2-3-1,Imran Louza,283699,M,titulaire,espn
+2026-12-17T19:46:33+00:00,401915616,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Panathinaikos,Brighton & Hove Albion,Panathinaikos,4-2-3-1,Facundo Pellistri,290538,M,titulaire,espn
+2026-12-17T19:46:33+00:00,401915616,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Panathinaikos,Brighton & Hove Albion,Panathinaikos,4-2-3-1,Vicente Taborda,324043,M,titulaire,espn
+2026-12-17T19:46:33+00:00,401915616,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Panathinaikos,Brighton & Hove Albion,Panathinaikos,4-2-3-1,Kings Kangwa,289073,M,titulaire,espn
+2026-12-17T19:46:33+00:00,401915616,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Panathinaikos,Brighton & Hove Albion,Panathinaikos,4-2-3-1,Adriano Jagusic,402292,M,titulaire,espn
+2026-12-17T19:46:33+00:00,401915616,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Panathinaikos,Brighton & Hove Albion,Panathinaikos,4-2-3-1,Elmin Rastoder,320850,F,titulaire,espn
+2026-12-17T19:46:33+00:00,401915616,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Panathinaikos,Brighton & Hove Albion,Panathinaikos,4-2-3-1,Konstantinos Kotsaris,214534,G,remplacant,espn
+2026-12-17T19:46:33+00:00,401915616,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Panathinaikos,Brighton & Hove Albion,Panathinaikos,4-2-3-1,Cyriel Dessers,212250,F,remplacant,espn
+2026-12-17T19:46:33+00:00,401915616,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Panathinaikos,Brighton & Hove Albion,Panathinaikos,4-2-3-1,Triantafyllos Tsapras,346306,M,remplacant,espn
+2026-12-17T19:46:33+00:00,401915616,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Panathinaikos,Brighton & Hove Albion,Panathinaikos,4-2-3-1,Pedro Chirivella,222212,M,remplacant,espn
+2026-12-17T19:46:33+00:00,401915616,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Panathinaikos,Brighton & Hove Albion,Panathinaikos,4-2-3-1,Georgios Katris,366064,D,remplacant,espn
+2026-12-17T19:46:33+00:00,401915616,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Panathinaikos,Brighton & Hove Albion,Panathinaikos,4-2-3-1,Georgios Kyriakopoulos,213207,D,remplacant,espn
+2026-12-17T19:46:33+00:00,401915616,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Panathinaikos,Brighton & Hove Albion,Panathinaikos,4-2-3-1,Iason Nempis,416234,F,remplacant,espn
+2026-12-17T19:46:33+00:00,401915616,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Panathinaikos,Brighton & Hove Albion,Panathinaikos,4-2-3-1,Etienne Camara,312550,M,remplacant,espn
+2026-12-17T19:46:33+00:00,401915616,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Panathinaikos,Brighton & Hove Albion,Panathinaikos,4-2-3-1,Christos Geitonas,415170,G,remplacant,espn
+2026-12-17T19:46:33+00:00,401915616,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Panathinaikos,Brighton & Hove Albion,Panathinaikos,4-2-3-1,Andrews Tetteh,365703,F,remplacant,espn
+2026-12-17T19:46:33+00:00,401915616,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Panathinaikos,Brighton & Hove Albion,Panathinaikos,4-2-3-1,Levi García,224632,F,remplacant,espn
+2026-12-17T19:46:33+00:00,401915616,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Panathinaikos,Brighton & Hove Albion,Panathinaikos,4-2-3-1,Sotiris Kontouris,368536,M,remplacant,espn
+2026-12-17T19:46:33+00:00,401915616,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Panathinaikos,Brighton & Hove Albion,Brighton & Hove Albion,4-2-3-1,Bart Verbruggen,291609,G,titulaire,espn
+2026-12-17T19:46:33+00:00,401915616,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Panathinaikos,Brighton & Hove Albion,Brighton & Hove Albion,4-2-3-1,Olivier Boscagli,216017,D,titulaire,espn
+2026-12-17T19:46:33+00:00,401915616,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Panathinaikos,Brighton & Hove Albion,Brighton & Hove Albion,4-2-3-1,Costinha,274285,D,titulaire,espn
+2026-12-17T19:46:33+00:00,401915616,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Panathinaikos,Brighton & Hove Albion,Brighton & Hove Albion,4-2-3-1,Jaouen Hadjam,306033,D,titulaire,espn
+2026-12-17T19:46:33+00:00,401915616,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Panathinaikos,Brighton & Hove Albion,Brighton & Hove Albion,4-2-3-1,Luka Vuskovic,364962,D,titulaire,espn
+2026-12-17T19:46:33+00:00,401915616,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Panathinaikos,Brighton & Hove Albion,Brighton & Hove Albion,4-2-3-1,Georginio Rutter,278061,M,titulaire,espn
+2026-12-17T19:46:33+00:00,401915616,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Panathinaikos,Brighton & Hove Albion,Brighton & Hove Albion,4-2-3-1,Chema Andrés,387489,M,titulaire,espn
+2026-12-17T19:46:33+00:00,401915616,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Panathinaikos,Brighton & Hove Albion,Brighton & Hove Albion,4-2-3-1,Ibrahim Osman,359400,M,titulaire,espn
+2026-12-17T19:46:33+00:00,401915616,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Panathinaikos,Brighton & Hove Albion,Brighton & Hove Albion,4-2-3-1,Pascal Gross,132659,M,titulaire,espn
+2026-12-17T19:46:33+00:00,401915616,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Panathinaikos,Brighton & Hove Albion,Brighton & Hove Albion,4-2-3-1,Yasin Ayari,304242,M,titulaire,espn
+2026-12-17T19:46:33+00:00,401915616,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Panathinaikos,Brighton & Hove Albion,Brighton & Hove Albion,4-2-3-1,Charalambos Kostoulas,387655,F,titulaire,espn
+2026-12-17T19:46:33+00:00,401915616,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Panathinaikos,Brighton & Hove Albion,Brighton & Hove Albion,4-2-3-1,Matt O'Riley,261087,M,remplacant,espn
+2026-12-17T19:46:33+00:00,401915616,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Panathinaikos,Brighton & Hove Albion,Brighton & Hove Albion,4-2-3-1,Jason Steele,111114,G,remplacant,espn
+2026-12-17T19:46:33+00:00,401915616,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Panathinaikos,Brighton & Hove Albion,Brighton & Hove Albion,4-2-3-1,Jack Hinshelwood,328011,M,remplacant,espn
+2026-12-17T19:46:33+00:00,401915616,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Panathinaikos,Brighton & Hove Albion,Brighton & Hove Albion,4-2-3-1,Maxim De Cuyper,301327,D,remplacant,espn
+2026-12-17T19:46:33+00:00,401915616,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Panathinaikos,Brighton & Hove Albion,Brighton & Hove Albion,4-2-3-1,Femi Azeez,308402,F,remplacant,espn
+2026-12-17T19:46:33+00:00,401915616,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Panathinaikos,Brighton & Hove Albion,Brighton & Hove Albion,4-2-3-1,Tom McGill,248761,G,remplacant,espn
+2026-12-17T19:46:33+00:00,401915616,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Panathinaikos,Brighton & Hove Albion,Brighton & Hove Albion,4-2-3-1,Tate Ferdinand,401431,D,remplacant,espn
+2026-12-17T19:46:33+00:00,401915616,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Panathinaikos,Brighton & Hove Albion,Brighton & Hove Albion,4-2-3-1,Diego Gómez,192278,M,remplacant,espn
+2026-12-17T19:46:33+00:00,401915616,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Panathinaikos,Brighton & Hove Albion,Brighton & Hove Albion,4-2-3-1,Michael Svoboda,289942,D,remplacant,espn
+2026-12-17T19:46:33+00:00,401915616,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Panathinaikos,Brighton & Hove Albion,Brighton & Hove Albion,4-2-3-1,Ferdi Kadioglu,238318,D,remplacant,espn
+2026-12-17T19:46:33+00:00,401915616,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Panathinaikos,Brighton & Hove Albion,Brighton & Hove Albion,4-2-3-1,Promise David,318522,F,remplacant,espn
+2026-12-17T19:46:33+00:00,401915622,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Red Star Belgrade,Trabzonspor,Red Star Belgrade,4-4-2,Ivan Guteša,355246,G,titulaire,espn
+2026-12-17T19:46:33+00:00,401915622,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Red Star Belgrade,Trabzonspor,Red Star Belgrade,4-4-2,Stefan Gudelj,402677,D,titulaire,espn
+2026-12-17T19:46:33+00:00,401915622,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Red Star Belgrade,Trabzonspor,Red Star Belgrade,4-4-2,Matej Gashtarov,402676,D,titulaire,espn
+2026-12-17T19:46:33+00:00,401915622,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Red Star Belgrade,Trabzonspor,Red Star Belgrade,4-4-2,Timi Elsnik,235813,D,titulaire,espn
+2026-12-17T19:46:33+00:00,401915622,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Red Star Belgrade,Trabzonspor,Red Star Belgrade,4-4-2,Yuta Nakayama,237079,D,titulaire,espn
+2026-12-17T19:46:33+00:00,401915622,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Red Star Belgrade,Trabzonspor,Red Star Belgrade,4-4-2,Vladimir Lucic,345737,M,titulaire,espn
+2026-12-17T19:46:33+00:00,401915622,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Red Star Belgrade,Trabzonspor,Red Star Belgrade,4-4-2,Tomás Händel,324008,M,titulaire,espn
+2026-12-17T19:46:33+00:00,401915622,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Red Star Belgrade,Trabzonspor,Red Star Belgrade,4-4-2,Osman Bukari,276407,M,titulaire,espn
+2026-12-17T19:46:33+00:00,401915622,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Red Star Belgrade,Trabzonspor,Red Star Belgrade,4-4-2,Rade Krunic,222595,M,titulaire,espn
+2026-12-17T19:46:33+00:00,401915622,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Red Star Belgrade,Trabzonspor,Red Star Belgrade,4-4-2,Vasilije Kostov,400970,F,titulaire,espn
+2026-12-17T19:46:33+00:00,401915622,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Red Star Belgrade,Trabzonspor,Red Star Belgrade,4-4-2,Bamba Dieng,313889,F,titulaire,espn
+2026-12-17T19:46:33+00:00,401915622,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Red Star Belgrade,Trabzonspor,Red Star Belgrade,4-4-2,Mirko Ivanic,206405,M,remplacant,espn
+2026-12-17T19:46:33+00:00,401915622,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Red Star Belgrade,Trabzonspor,Red Star Belgrade,4-4-2,Kim Ye-Geon,403919,M,remplacant,espn
+2026-12-17T19:46:33+00:00,401915622,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Red Star Belgrade,Trabzonspor,Red Star Belgrade,4-4-2,Kristiyan Balov,410123,F,remplacant,espn
+2026-12-17T19:46:33+00:00,401915622,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Red Star Belgrade,Trabzonspor,Red Star Belgrade,4-4-2,Muhammed-Cham Saracevic,293919,M,remplacant,espn
+2026-12-17T19:46:33+00:00,401915622,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Red Star Belgrade,Trabzonspor,Red Star Belgrade,4-4-2,Marko Arnautovic,98193,F,remplacant,espn
+2026-12-17T19:46:33+00:00,401915622,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Red Star Belgrade,Trabzonspor,Red Star Belgrade,4-4-2,Adem Avdic,408896,D,remplacant,espn
+2026-12-17T19:46:33+00:00,401915622,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Red Star Belgrade,Trabzonspor,Red Star Belgrade,4-4-2,Mohammad Abu Fani,289786,M,remplacant,espn
+2026-12-17T19:46:33+00:00,401915622,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Red Star Belgrade,Trabzonspor,Red Star Belgrade,4-4-2,Milos Veljkovic,197342,D,remplacant,espn
+2026-12-17T19:46:33+00:00,401915622,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Red Star Belgrade,Trabzonspor,Red Star Belgrade,4-4-2,Savo Radanovic,401106,G,remplacant,espn
+2026-12-17T19:46:33+00:00,401915622,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Red Star Belgrade,Trabzonspor,Red Star Belgrade,4-4-2,Loizos Loizou,305501,F,remplacant,espn
+2026-12-17T19:46:33+00:00,401915622,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Red Star Belgrade,Trabzonspor,Red Star Belgrade,4-4-2,Matej Strika,3097520,D,remplacant,espn
+2026-12-17T19:46:33+00:00,401915622,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Red Star Belgrade,Trabzonspor,Trabzonspor,4-3-3,André Onana,215340,G,titulaire,espn
+2026-12-17T19:46:33+00:00,401915622,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Red Star Belgrade,Trabzonspor,Trabzonspor,4-3-3,Cenk Özkacar,301348,D,titulaire,espn
+2026-12-17T19:46:33+00:00,401915622,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Red Star Belgrade,Trabzonspor,Trabzonspor,4-3-3,Wagner Pina,365810,D,titulaire,espn
+2026-12-17T19:46:33+00:00,401915622,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Red Star Belgrade,Trabzonspor,Trabzonspor,4-3-3,Samet Akaydin,322807,D,titulaire,espn
+2026-12-17T19:46:33+00:00,401915622,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Red Star Belgrade,Trabzonspor,Trabzonspor,4-3-3,Sidny Lopes Cabral,332394,D,titulaire,espn
+2026-12-17T19:46:33+00:00,401915622,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Red Star Belgrade,Trabzonspor,Trabzonspor,4-3-3,Tim Jabol-Folcarelli,315227,M,titulaire,espn
+2026-12-17T19:46:33+00:00,401915622,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Red Star Belgrade,Trabzonspor,Trabzonspor,4-3-3,Ernest Muçi,305542,M,titulaire,espn
+2026-12-17T19:46:33+00:00,401915622,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Red Star Belgrade,Trabzonspor,Trabzonspor,4-3-3,Mustafa Eskihellac,270325,M,titulaire,espn
+2026-12-17T19:46:33+00:00,401915622,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Red Star Belgrade,Trabzonspor,Trabzonspor,4-3-3,Noah Saviolo,410817,F,titulaire,espn
+2026-12-17T19:46:33+00:00,401915622,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Red Star Belgrade,Trabzonspor,Trabzonspor,4-3-3,Melih Kabasakal,305565,F,titulaire,espn
+2026-12-17T19:46:33+00:00,401915622,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Red Star Belgrade,Trabzonspor,Trabzonspor,4-3-3,Paul Onuachu,221738,F,titulaire,espn
+2026-12-17T19:46:33+00:00,401915622,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Red Star Belgrade,Trabzonspor,Trabzonspor,4-3-3,Chibuike Nwaiwu,391744,D,remplacant,espn
+2026-12-17T19:46:33+00:00,401915622,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Red Star Belgrade,Trabzonspor,Trabzonspor,4-3-3,Onuralp Çevikkan,365027,G,remplacant,espn
+2026-12-17T19:46:33+00:00,401915622,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Red Star Belgrade,Trabzonspor,Trabzonspor,4-3-3,Franculino Djú,364585,F,remplacant,espn
+2026-12-17T19:46:33+00:00,401915622,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Red Star Belgrade,Trabzonspor,Trabzonspor,4-3-3,Batista Mendy,265917,M,remplacant,espn
+2026-12-17T19:46:33+00:00,401915622,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Red Star Belgrade,Trabzonspor,Trabzonspor,4-3-3,Ozan Tufan,177084,M,remplacant,espn
+2026-12-17T19:46:33+00:00,401915622,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Red Star Belgrade,Trabzonspor,Trabzonspor,4-3-3,Benjamin Bouchouari,304683,M,remplacant,espn
+2026-12-17T19:46:33+00:00,401915622,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Red Star Belgrade,Trabzonspor,Trabzonspor,4-3-3,Aral Simsir,303000,M,remplacant,espn
+2026-12-17T19:46:33+00:00,401915622,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Red Star Belgrade,Trabzonspor,Trabzonspor,4-3-3,Ahmet Yildirim,31006,G,remplacant,espn
+2026-12-17T19:46:33+00:00,401915622,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Red Star Belgrade,Trabzonspor,Trabzonspor,4-3-3,Stefan Savic,150541,M,remplacant,espn
+2026-12-17T19:46:33+00:00,401915622,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Red Star Belgrade,Trabzonspor,Trabzonspor,4-3-3,Mustafa Kuzey Akçay,3112088,D,remplacant,espn
+2026-12-17T19:46:33+00:00,401915613,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Universitatea Craiova,F.C. København,Universitatea Craiova,3-4-3,Laurentiu Popescu,239895,G,titulaire,espn
+2026-12-17T19:46:33+00:00,401915613,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Universitatea Craiova,F.C. København,Universitatea Craiova,3-4-3,Alexandru Cretu,218120,D,titulaire,espn
+2026-12-17T19:46:33+00:00,401915613,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Universitatea Craiova,F.C. København,Universitatea Craiova,3-4-3,Nikola Stevanovic,275362,D,titulaire,espn
+2026-12-17T19:46:33+00:00,401915613,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Universitatea Craiova,F.C. København,Universitatea Craiova,3-4-3,Adrian Rus,264705,D,titulaire,espn
+2026-12-17T19:46:33+00:00,401915613,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Universitatea Craiova,F.C. København,Universitatea Craiova,3-4-3,Alexandru Cicaldau,239724,M,titulaire,espn
+2026-12-17T19:46:33+00:00,401915613,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Universitatea Craiova,F.C. København,Universitatea Craiova,3-4-3,Nicusor Bancu,239813,M,titulaire,espn
+2026-12-17T19:46:33+00:00,401915613,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Universitatea Craiova,F.C. København,Universitatea Craiova,3-4-3,Carlos Mora,310002,M,titulaire,espn
+2026-12-17T19:46:33+00:00,401915613,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Universitatea Craiova,F.C. København,Universitatea Craiova,3-4-3,Tudor Baluta,239721,M,titulaire,espn
+2026-12-17T19:46:33+00:00,401915613,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Universitatea Craiova,F.C. København,Universitatea Craiova,3-4-3,Stefan Baiaram,289724,F,titulaire,espn
+2026-12-17T19:46:33+00:00,401915613,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Universitatea Craiova,F.C. København,Universitatea Craiova,3-4-3,David Matei,405527,F,titulaire,espn
+2026-12-17T19:46:33+00:00,401915613,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Universitatea Craiova,F.C. København,Universitatea Craiova,3-4-3,Assad Al-Hamlawi,301369,F,titulaire,espn
+2026-12-17T19:46:33+00:00,401915613,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Universitatea Craiova,F.C. København,Universitatea Craiova,3-4-3,Monday Etim,255892,F,remplacant,espn
+2026-12-17T19:46:33+00:00,401915613,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Universitatea Craiova,F.C. København,Universitatea Craiova,3-4-3,João Lameira,364416,M,remplacant,espn
+2026-12-17T19:46:33+00:00,401915613,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Universitatea Craiova,F.C. København,Universitatea Craiova,3-4-3,Alexandru Maxim,173816,M,remplacant,espn
+2026-12-17T19:46:33+00:00,401915613,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Universitatea Craiova,F.C. København,Universitatea Craiova,3-4-3,Razvan Sava,302721,G,remplacant,espn
+2026-12-17T19:46:33+00:00,401915613,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Universitatea Craiova,F.C. København,Universitatea Craiova,3-4-3,Simon Elisor,306034,F,remplacant,espn
+2026-12-17T19:46:33+00:00,401915613,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Universitatea Craiova,F.C. København,Universitatea Craiova,3-4-3,Ronaldo Webster,348273,D,remplacant,espn
+2026-12-17T19:46:33+00:00,401915613,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Universitatea Craiova,F.C. København,Universitatea Craiova,3-4-3,Aimé Nsimba,345232,F,remplacant,espn
+2026-12-17T19:46:33+00:00,401915613,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Universitatea Craiova,F.C. København,Universitatea Craiova,3-4-3,Teles,364979,M,remplacant,espn
+2026-12-17T19:46:33+00:00,401915613,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Universitatea Craiova,F.C. København,Universitatea Craiova,3-4-3,Luca Basceanu,379326,M,remplacant,espn
+2026-12-17T19:46:33+00:00,401915613,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Universitatea Craiova,F.C. København,Universitatea Craiova,3-4-3,Heriberto Tavares,276672,D,remplacant,espn
+2026-12-17T19:46:33+00:00,401915613,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Universitatea Craiova,F.C. København,F.C. København,3-4-2-1,Diant Ramaj,287713,G,titulaire,espn
+2026-12-17T19:46:33+00:00,401915613,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Universitatea Craiova,F.C. København,F.C. København,3-4-2-1,Birger Meling,192115,D,titulaire,espn
+2026-12-17T19:46:33+00:00,401915613,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Universitatea Craiova,F.C. København,F.C. København,3-4-2-1,Felix Beijmo,255253,D,titulaire,espn
+2026-12-17T19:46:33+00:00,401915613,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Universitatea Craiova,F.C. København,F.C. København,3-4-2-1,Junnosuke Suzuki,333663,D,titulaire,espn
+2026-12-17T19:46:33+00:00,401915613,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Universitatea Craiova,F.C. København,F.C. København,3-4-2-1,Mohamed Elyounoussi,162484,M,titulaire,espn
+2026-12-17T19:46:33+00:00,401915613,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Universitatea Craiova,F.C. København,F.C. København,3-4-2-1,Robert,363213,M,titulaire,espn
+2026-12-17T19:46:33+00:00,401915613,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Universitatea Craiova,F.C. København,F.C. København,3-4-2-1,Rodrigo Huescas,317453,M,titulaire,espn
+2026-12-17T19:46:33+00:00,401915613,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Universitatea Craiova,F.C. København,F.C. København,3-4-2-1,Thapelo Maseko,335450,M,titulaire,espn
+2026-12-17T19:46:33+00:00,401915613,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Universitatea Craiova,F.C. København,F.C. København,3-4-2-1,Mads Emil Madsen,242850,M,titulaire,espn
+2026-12-17T19:46:33+00:00,401915613,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Universitatea Craiova,F.C. København,F.C. København,3-4-2-1,William Clem,332428,M,titulaire,espn
+2026-12-17T19:46:33+00:00,401915613,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Universitatea Craiova,F.C. København,F.C. København,3-4-2-1,Viktor Dadason,411168,F,titulaire,espn
+2026-12-17T19:46:33+00:00,401915613,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Universitatea Craiova,F.C. København,F.C. København,3-4-2-1,Gunnar Olsen,386054,F,remplacant,espn
+2026-12-17T19:46:33+00:00,401915613,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Universitatea Craiova,F.C. København,F.C. København,3-4-2-1,Thomas Delaney,151757,M,remplacant,espn
+2026-12-17T19:46:33+00:00,401915613,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Universitatea Craiova,F.C. København,F.C. København,3-4-2-1,Marvin Nasnas,422327,M,remplacant,espn
+2026-12-17T19:46:33+00:00,401915613,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Universitatea Craiova,F.C. København,F.C. København,3-4-2-1,Alex Král,257085,M,remplacant,espn
+2026-12-17T19:46:33+00:00,401915613,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Universitatea Craiova,F.C. København,F.C. København,3-4-2-1,Tobias Breum-Harild,403042,G,remplacant,espn
+2026-12-17T19:46:33+00:00,401915613,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Universitatea Craiova,F.C. København,F.C. København,3-4-2-1,Maher Carrizo,376476,F,remplacant,espn
+2026-12-17T19:46:33+00:00,401915613,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Universitatea Craiova,F.C. København,F.C. København,3-4-2-1,Marcos López,151053,D,remplacant,espn
+2026-12-17T19:46:33+00:00,401915613,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Universitatea Craiova,F.C. København,F.C. København,3-4-2-1,Henrik Haraldsen,3107678,D,remplacant,espn
+2026-12-17T19:46:33+00:00,401915613,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Universitatea Craiova,F.C. København,F.C. København,3-4-2-1,Geovanni Vianney,418782,F,remplacant,espn
+2026-12-17T19:46:33+00:00,401915613,uefa.europa.conf,,2026-12-17T20:00:00+00:00,Universitatea Craiova,F.C. København,F.C. København,3-4-2-1,Rúnar Rúnarsson,199330,G,remplacant,espn
