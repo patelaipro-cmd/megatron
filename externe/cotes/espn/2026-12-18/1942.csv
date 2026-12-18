@@ -1,0 +1,2 @@
+collecte_le,source,bookmaker,type_ligne,division,coup_envoi,domicile,exterieur,evenement_id,cote_H,cote_D,cote_A,minutes_avant,horizon,url,sha256_brut,marche
+2026-12-18T19:42:00+00:00,espn,DraftKings,courante,I1,2026-12-18T19:45+00:00,Lecce,Internazionale,401874996,9.0,5.5,1.2703,3.0,T-5,https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261218,0a5cec9f6e6da85faf9b222e5c1415f812517e12f297f89f8f0a21665835fee6,1X2
