@@ -1,0 +1,45 @@
+collecte_le,event_id,ligue,division,coup_envoi,domicile,exterieur,equipe,formation,joueur,joueur_id,poste,statut,source
+2026-12-18T18:10:11+00:00,401875503,ned.1,N1,2026-12-18T19:00:00+00:00,Telstar,Willem II,Telstar,4-2-3-1,Ronald Koeman,79505,G,titulaire,espn
+2026-12-18T18:10:11+00:00,401875503,ned.1,N1,2026-12-18T19:00:00+00:00,Telstar,Willem II,Telstar,4-2-3-1,Abdelnour Soualhia,356706,CD-L,titulaire,espn
+2026-12-18T18:10:11+00:00,401875503,ned.1,N1,2026-12-18T19:00:00+00:00,Telstar,Willem II,Telstar,4-2-3-1,Sem Valk,319369,CD-R,titulaire,espn
+2026-12-18T18:10:11+00:00,401875503,ned.1,N1,2026-12-18T19:00:00+00:00,Telstar,Willem II,Telstar,4-2-3-1,Marvin Peersman,179181,LB,titulaire,espn
+2026-12-18T18:10:11+00:00,401875503,ned.1,N1,2026-12-18T19:00:00+00:00,Telstar,Willem II,Telstar,4-2-3-1,Gerald Alders,368817,RB,titulaire,espn
+2026-12-18T18:10:11+00:00,401875503,ned.1,N1,2026-12-18T19:00:00+00:00,Telstar,Willem II,Telstar,4-2-3-1,Jeff Hardeveld,200158,AM,titulaire,espn
+2026-12-18T18:10:11+00:00,401875503,ned.1,N1,2026-12-18T19:00:00+00:00,Telstar,Willem II,Telstar,4-2-3-1,Nils Rossen,332709,LM,titulaire,espn
+2026-12-18T18:10:11+00:00,401875503,ned.1,N1,2026-12-18T19:00:00+00:00,Telstar,Willem II,Telstar,4-2-3-1,Isaiah Ahmed,388723,RM,titulaire,espn
+2026-12-18T18:10:11+00:00,401875503,ned.1,N1,2026-12-18T19:00:00+00:00,Telstar,Willem II,Telstar,4-2-3-1,Rui Mendes,324448,F,titulaire,espn
+2026-12-18T18:10:11+00:00,401875503,ned.1,N1,2026-12-18T19:00:00+00:00,Telstar,Willem II,Telstar,4-2-3-1,Patrick Brouwer,306445,AM-L,titulaire,espn
+2026-12-18T18:10:11+00:00,401875503,ned.1,N1,2026-12-18T19:00:00+00:00,Telstar,Willem II,Telstar,4-2-3-1,Ar'jany Martha,306553,AM-R,titulaire,espn
+2026-12-18T18:10:11+00:00,401875503,ned.1,N1,2026-12-18T19:00:00+00:00,Telstar,Willem II,Telstar,4-2-3-1,Noach Shenkman,411548,M,remplacant,espn
+2026-12-18T18:10:11+00:00,401875503,ned.1,N1,2026-12-18T19:00:00+00:00,Telstar,Willem II,Telstar,4-2-3-1,Jelani Seedorf,397194,F,remplacant,espn
+2026-12-18T18:10:11+00:00,401875503,ned.1,N1,2026-12-18T19:00:00+00:00,Telstar,Willem II,Telstar,4-2-3-1,Harrie Kuster,366306,M,remplacant,espn
+2026-12-18T18:10:11+00:00,401875503,ned.1,N1,2026-12-18T19:00:00+00:00,Telstar,Willem II,Telstar,4-2-3-1,Emirhan Demircan,352177,F,remplacant,espn
+2026-12-18T18:10:11+00:00,401875503,ned.1,N1,2026-12-18T19:00:00+00:00,Telstar,Willem II,Telstar,4-2-3-1,Prince Aning,344668,M,remplacant,espn
+2026-12-18T18:10:11+00:00,401875503,ned.1,N1,2026-12-18T19:00:00+00:00,Telstar,Willem II,Telstar,4-2-3-1,Nigel Ogidi Nwankwo,281027,D,remplacant,espn
+2026-12-18T18:10:11+00:00,401875503,ned.1,N1,2026-12-18T19:00:00+00:00,Telstar,Willem II,Telstar,4-2-3-1,Fofin Turay,362899,F,remplacant,espn
+2026-12-18T18:10:11+00:00,401875503,ned.1,N1,2026-12-18T19:00:00+00:00,Telstar,Willem II,Telstar,4-2-3-1,Fabiano Rust,406918,F,remplacant,espn
+2026-12-18T18:10:11+00:00,401875503,ned.1,N1,2026-12-18T19:00:00+00:00,Telstar,Willem II,Telstar,4-2-3-1,Finn Mulder,399284,G,remplacant,espn
+2026-12-18T18:10:11+00:00,401875503,ned.1,N1,2026-12-18T19:00:00+00:00,Telstar,Willem II,Telstar,4-2-3-1,Daan Reiziger,284790,G,remplacant,espn
+2026-12-18T18:10:11+00:00,401875503,ned.1,N1,2026-12-18T19:00:00+00:00,Telstar,Willem II,Willem II,4-2-3-1,Karst De Leeuw,397856,G,titulaire,espn
+2026-12-18T18:10:11+00:00,401875503,ned.1,N1,2026-12-18T19:00:00+00:00,Telstar,Willem II,Willem II,4-2-3-1,Maxim Dekker,318531,CD-L,titulaire,espn
+2026-12-18T18:10:11+00:00,401875503,ned.1,N1,2026-12-18T19:00:00+00:00,Telstar,Willem II,Willem II,4-2-3-1,Mats Lemmens,347344,CD-R,titulaire,espn
+2026-12-18T18:10:11+00:00,401875503,ned.1,N1,2026-12-18T19:00:00+00:00,Telstar,Willem II,Willem II,4-2-3-1,Nathan Tjoe-A-On,291612,LB,titulaire,espn
+2026-12-18T18:10:11+00:00,401875503,ned.1,N1,2026-12-18T19:00:00+00:00,Telstar,Willem II,Willem II,4-2-3-1,Hidde ter Avest,208840,RB,titulaire,espn
+2026-12-18T18:10:11+00:00,401875503,ned.1,N1,2026-12-18T19:00:00+00:00,Telstar,Willem II,Willem II,4-2-3-1,Tonny Vilhena,170327,AM,titulaire,espn
+2026-12-18T18:10:11+00:00,401875503,ned.1,N1,2026-12-18T19:00:00+00:00,Telstar,Willem II,Willem II,4-2-3-1,Kasper Boogaard,380174,LM,titulaire,espn
+2026-12-18T18:10:11+00:00,401875503,ned.1,N1,2026-12-18T19:00:00+00:00,Telstar,Willem II,Willem II,4-2-3-1,Calvin Twigt,307375,RM,titulaire,espn
+2026-12-18T18:10:11+00:00,401875503,ned.1,N1,2026-12-18T19:00:00+00:00,Telstar,Willem II,Willem II,4-2-3-1,Devin Haen,315631,F,titulaire,espn
+2026-12-18T18:10:11+00:00,401875503,ned.1,N1,2026-12-18T19:00:00+00:00,Telstar,Willem II,Willem II,4-2-3-1,Vito van Crooij,200194,AM-L,titulaire,espn
+2026-12-18T18:10:11+00:00,401875503,ned.1,N1,2026-12-18T19:00:00+00:00,Telstar,Willem II,Willem II,4-2-3-1,Eser Gürbüz,395480,AM-R,titulaire,espn
+2026-12-18T18:10:11+00:00,401875503,ned.1,N1,2026-12-18T19:00:00+00:00,Telstar,Willem II,Willem II,4-2-3-1,Tygo Kotte,414529,G,remplacant,espn
+2026-12-18T18:10:11+00:00,401875503,ned.1,N1,2026-12-18T19:00:00+00:00,Telstar,Willem II,Willem II,4-2-3-1,Chido Obi,375738,F,remplacant,espn
+2026-12-18T18:10:11+00:00,401875503,ned.1,N1,2026-12-18T19:00:00+00:00,Telstar,Willem II,Willem II,4-2-3-1,Alessandro Ciranni,232390,D,remplacant,espn
+2026-12-18T18:10:11+00:00,401875503,ned.1,N1,2026-12-18T19:00:00+00:00,Telstar,Willem II,Willem II,4-2-3-1,Armin Culum,409864,F,remplacant,espn
+2026-12-18T18:10:11+00:00,401875503,ned.1,N1,2026-12-18T19:00:00+00:00,Telstar,Willem II,Willem II,4-2-3-1,Anass Zarrouk,388593,M,remplacant,espn
+2026-12-18T18:10:11+00:00,401875503,ned.1,N1,2026-12-18T19:00:00+00:00,Telstar,Willem II,Willem II,4-2-3-1,Wouter van der Steen,152989,G,remplacant,espn
+2026-12-18T18:10:11+00:00,401875503,ned.1,N1,2026-12-18T19:00:00+00:00,Telstar,Willem II,Willem II,4-2-3-1,Jaden Slory,344195,F,remplacant,espn
+2026-12-18T18:10:11+00:00,401875503,ned.1,N1,2026-12-18T19:00:00+00:00,Telstar,Willem II,Willem II,4-2-3-1,Jari Schuurman,215171,M,remplacant,espn
+2026-12-18T18:10:11+00:00,401875503,ned.1,N1,2026-12-18T19:00:00+00:00,Telstar,Willem II,Willem II,4-2-3-1,Jens Mathijsen,388667,D,remplacant,espn
+2026-12-18T18:10:11+00:00,401875503,ned.1,N1,2026-12-18T19:00:00+00:00,Telstar,Willem II,Willem II,4-2-3-1,Amine Et-Taibi,363130,D,remplacant,espn
+2026-12-18T18:10:11+00:00,401875503,ned.1,N1,2026-12-18T19:00:00+00:00,Telstar,Willem II,Willem II,4-2-3-1,Thomas Verheydt,195865,F,remplacant,espn
+2026-12-18T18:10:11+00:00,401875503,ned.1,N1,2026-12-18T19:00:00+00:00,Telstar,Willem II,Willem II,4-2-3-1,Thijs Muller,387944,M,remplacant,espn
