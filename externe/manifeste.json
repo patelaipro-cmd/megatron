@@ -1,9 +1,9 @@
 {
- "execution_le": "2026-12-18T18:10:11+00:00",
+ "execution_le": "2026-12-18T22:06:55+00:00",
  "sources": {
   "fpl": {
    "lignes": 207,
-   "fichier": "fpl/2026-12-18/1810.csv",
+   "fichier": "inchange",
    "statut": "ok"
   },
   "apifootball": {
@@ -11,10 +11,9 @@
    "erreur": "RuntimeError: API-Football /status : {'access': 'Your account is suspended, check on https://dashboard.api-football.com.'}"
   },
   "espn": {
-   "matchs_proches": 1,
-   "lignes": 44,
+   "matchs_proches": 0,
+   "lignes": 0,
    "erreurs_ligues": [],
-   "fichier": "espn/compos/2026-12-18/1810.csv",
    "statut": "ok"
   },
   "apify": {
