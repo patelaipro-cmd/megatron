@@ -1,0 +1,3 @@
+collecte_le,source,bookmaker,type_ligne,division,coup_envoi,domicile,exterieur,evenement_id,cote_H,cote_D,cote_A,minutes_avant,horizon,url,sha256_brut,marche
+2026-12-18T19:21:00+00:00,espn,DraftKings,courante,D1,2026-12-18T19:30+00:00,Bayern Munich,Werder Bremen,401884700,1.2353,6.5,8.5,9.0,T-5,https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261218,429ca8287e99c132365ad5ff893ca1318e89dbe56265cc59731e26f20b1fdcd5,1X2
+2026-12-18T19:21:00+00:00,espn,DraftKings,courante,I1,2026-12-18T19:45+00:00,Lecce,Internazionale,401874996,10.5,5.75,1.2222,24.0,T-30,https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261218,f48584e204388a6d2c46c539094f3832c21aa0ae4aa2d62af4b18ba914056f84,1X2
