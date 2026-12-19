@@ -1,0 +1,2 @@
+collecte_le,source,bookmaker,type_ligne,division,coup_envoi,domicile,exterieur,evenement_id,cote_H,cote_D,cote_A,minutes_avant,horizon,url,sha256_brut,marche
+2026-12-19T13:11:00+00:00,espn,DraftKings,courante,I1,2026-12-19T14:00+00:00,Sassuolo,Parma,401874973,1.7143,3.55,4.6,49.0,T-60,https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261219,4f58766a051abb5329e3cee927de5fbf462c97bb39281c1bb4cd68128b27531f,1X2
