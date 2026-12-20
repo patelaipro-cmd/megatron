@@ -1,0 +1,46 @@
+collecte_le,event_id,ligue,division,coup_envoi,domicile,exterieur,equipe,formation,joueur,joueur_id,poste,statut,source
+2026-12-20T18:32:00+00:00,401875505,ned.1,N1,2026-12-20T19:00:00+00:00,PSV Eindhoven,PEC Zwolle,PSV Eindhoven,4-3-3,Matej Kovár,277313,G,titulaire,espn
+2026-12-20T18:32:00+00:00,401875505,ned.1,N1,2026-12-20T19:00:00+00:00,PSV Eindhoven,PEC Zwolle,PSV Eindhoven,4-3-3,Armando Obispo,245918,CD-L,titulaire,espn
+2026-12-20T18:32:00+00:00,401875505,ned.1,N1,2026-12-20T19:00:00+00:00,PSV Eindhoven,PEC Zwolle,PSV Eindhoven,4-3-3,Lutsharel Geertruida,264828,CD-R,titulaire,espn
+2026-12-20T18:32:00+00:00,401875505,ned.1,N1,2026-12-20T19:00:00+00:00,PSV Eindhoven,PEC Zwolle,PSV Eindhoven,4-3-3,Filip Kostic,174496,LB,titulaire,espn
+2026-12-20T18:32:00+00:00,401875505,ned.1,N1,2026-12-20T19:00:00+00:00,PSV Eindhoven,PEC Zwolle,PSV Eindhoven,4-3-3,Sergiño Dest,266291,RB,titulaire,espn
+2026-12-20T18:32:00+00:00,401875505,ned.1,N1,2026-12-20T19:00:00+00:00,PSV Eindhoven,PEC Zwolle,PSV Eindhoven,4-3-3,Kodai Sano,341715,CM,titulaire,espn
+2026-12-20T18:32:00+00:00,401875505,ned.1,N1,2026-12-20T19:00:00+00:00,PSV Eindhoven,PEC Zwolle,PSV Eindhoven,4-3-3,Paul Wanner,333399,LM,titulaire,espn
+2026-12-20T18:32:00+00:00,401875505,ned.1,N1,2026-12-20T19:00:00+00:00,PSV Eindhoven,PEC Zwolle,PSV Eindhoven,4-3-3,Guus Til,240965,RM,titulaire,espn
+2026-12-20T18:32:00+00:00,401875505,ned.1,N1,2026-12-20T19:00:00+00:00,PSV Eindhoven,PEC Zwolle,PSV Eindhoven,4-3-3,Ricardo Pepi,289120,F,titulaire,espn
+2026-12-20T18:32:00+00:00,401875505,ned.1,N1,2026-12-20T19:00:00+00:00,PSV Eindhoven,PEC Zwolle,PSV Eindhoven,4-3-3,Ruben Van Bommel,340252,LF,titulaire,espn
+2026-12-20T18:32:00+00:00,401875505,ned.1,N1,2026-12-20T19:00:00+00:00,PSV Eindhoven,PEC Zwolle,PSV Eindhoven,4-3-3,Esmir Bajraktarevic,325410,RF,titulaire,espn
+2026-12-20T18:32:00+00:00,401875505,ned.1,N1,2026-12-20T19:00:00+00:00,PSV Eindhoven,PEC Zwolle,PSV Eindhoven,4-3-3,Kiliann Sildillia,301279,D,remplacant,espn
+2026-12-20T18:32:00+00:00,401875505,ned.1,N1,2026-12-20T19:00:00+00:00,PSV Eindhoven,PEC Zwolle,PSV Eindhoven,4-3-3,Ayoni Santos,405673,M,remplacant,espn
+2026-12-20T18:32:00+00:00,401875505,ned.1,N1,2026-12-20T19:00:00+00:00,PSV Eindhoven,PEC Zwolle,PSV Eindhoven,4-3-3,Sam Lammers,224042,F,remplacant,espn
+2026-12-20T18:32:00+00:00,401875505,ned.1,N1,2026-12-20T19:00:00+00:00,PSV Eindhoven,PEC Zwolle,PSV Eindhoven,4-3-3,Tijn Smolenaars,343607,G,remplacant,espn
+2026-12-20T18:32:00+00:00,401875505,ned.1,N1,2026-12-20T19:00:00+00:00,PSV Eindhoven,PEC Zwolle,PSV Eindhoven,4-3-3,Shuryjano Cornecion,416395,M,remplacant,espn
+2026-12-20T18:32:00+00:00,401875505,ned.1,N1,2026-12-20T19:00:00+00:00,PSV Eindhoven,PEC Zwolle,PSV Eindhoven,4-3-3,Fabian Merién,386881,D,remplacant,espn
+2026-12-20T18:32:00+00:00,401875505,ned.1,N1,2026-12-20T19:00:00+00:00,PSV Eindhoven,PEC Zwolle,PSV Eindhoven,4-3-3,Ryan Flamingo,304478,D,remplacant,espn
+2026-12-20T18:32:00+00:00,401875505,ned.1,N1,2026-12-20T19:00:00+00:00,PSV Eindhoven,PEC Zwolle,PSV Eindhoven,4-3-3,Nick Olij,190976,G,remplacant,espn
+2026-12-20T18:32:00+00:00,401875505,ned.1,N1,2026-12-20T19:00:00+00:00,PSV Eindhoven,PEC Zwolle,PSV Eindhoven,4-3-3,Dennis Man,245805,F,remplacant,espn
+2026-12-20T18:32:00+00:00,401875505,ned.1,N1,2026-12-20T19:00:00+00:00,PSV Eindhoven,PEC Zwolle,PSV Eindhoven,4-3-3,Mikkel Hansen,399511,F,remplacant,espn
+2026-12-20T18:32:00+00:00,401875505,ned.1,N1,2026-12-20T19:00:00+00:00,PSV Eindhoven,PEC Zwolle,PSV Eindhoven,4-3-3,Noah Fernandez,386885,M,remplacant,espn
+2026-12-20T18:32:00+00:00,401875505,ned.1,N1,2026-12-20T19:00:00+00:00,PSV Eindhoven,PEC Zwolle,PEC Zwolle,5-4-1,Jasper Schendelaar,263619,G,titulaire,espn
+2026-12-20T18:32:00+00:00,401875505,ned.1,N1,2026-12-20T19:00:00+00:00,PSV Eindhoven,PEC Zwolle,PEC Zwolle,5-4-1,Tijs Velthuis,295628,CD,titulaire,espn
+2026-12-20T18:32:00+00:00,401875505,ned.1,N1,2026-12-20T19:00:00+00:00,PSV Eindhoven,PEC Zwolle,PEC Zwolle,5-4-1,Nick Viergever,131354,CD-L,titulaire,espn
+2026-12-20T18:32:00+00:00,401875505,ned.1,N1,2026-12-20T19:00:00+00:00,PSV Eindhoven,PEC Zwolle,PEC Zwolle,5-4-1,Simon Graves,271210,CD-R,titulaire,espn
+2026-12-20T18:32:00+00:00,401875505,ned.1,N1,2026-12-20T19:00:00+00:00,PSV Eindhoven,PEC Zwolle,PEC Zwolle,5-4-1,Sherel Floranus,224786,LB,titulaire,espn
+2026-12-20T18:32:00+00:00,401875505,ned.1,N1,2026-12-20T19:00:00+00:00,PSV Eindhoven,PEC Zwolle,PEC Zwolle,5-4-1,Olivier Aertssen,333618,RB,titulaire,espn
+2026-12-20T18:32:00+00:00,401875505,ned.1,N1,2026-12-20T19:00:00+00:00,PSV Eindhoven,PEC Zwolle,PEC Zwolle,5-4-1,Gilles Van Der Wal,415365,CM-L,titulaire,espn
+2026-12-20T18:32:00+00:00,401875505,ned.1,N1,2026-12-20T19:00:00+00:00,PSV Eindhoven,PEC Zwolle,PEC Zwolle,5-4-1,Younes Namli,215159,CM-R,titulaire,espn
+2026-12-20T18:32:00+00:00,401875505,ned.1,N1,2026-12-20T19:00:00+00:00,PSV Eindhoven,PEC Zwolle,PEC Zwolle,5-4-1,Damian Van Der Haar,333760,LM,titulaire,espn
+2026-12-20T18:32:00+00:00,401875505,ned.1,N1,2026-12-20T19:00:00+00:00,PSV Eindhoven,PEC Zwolle,PEC Zwolle,5-4-1,Jan Bürger,403548,RM,titulaire,espn
+2026-12-20T18:32:00+00:00,401875505,ned.1,N1,2026-12-20T19:00:00+00:00,PSV Eindhoven,PEC Zwolle,PEC Zwolle,5-4-1,Sydney van Hooijdonk,276819,F,titulaire,espn
+2026-12-20T18:32:00+00:00,401875505,ned.1,N1,2026-12-20T19:00:00+00:00,PSV Eindhoven,PEC Zwolle,PEC Zwolle,5-4-1,Torben Bos,5326838,D,remplacant,espn
+2026-12-20T18:32:00+00:00,401875505,ned.1,N1,2026-12-20T19:00:00+00:00,PSV Eindhoven,PEC Zwolle,PEC Zwolle,5-4-1,Tom De Graaff,330425,G,remplacant,espn
+2026-12-20T18:32:00+00:00,401875505,ned.1,N1,2026-12-20T19:00:00+00:00,PSV Eindhoven,PEC Zwolle,PEC Zwolle,5-4-1,Duke Verduin,321101,G,remplacant,espn
+2026-12-20T18:32:00+00:00,401875505,ned.1,N1,2026-12-20T19:00:00+00:00,PSV Eindhoven,PEC Zwolle,PEC Zwolle,5-4-1,Tobias Sommer,313342,M,remplacant,espn
+2026-12-20T18:32:00+00:00,401875505,ned.1,N1,2026-12-20T19:00:00+00:00,PSV Eindhoven,PEC Zwolle,PEC Zwolle,5-4-1,Koen Kostons,241527,F,remplacant,espn
+2026-12-20T18:32:00+00:00,401875505,ned.1,N1,2026-12-20T19:00:00+00:00,PSV Eindhoven,PEC Zwolle,PEC Zwolle,5-4-1,Elias Sörensen,279756,F,remplacant,espn
+2026-12-20T18:32:00+00:00,401875505,ned.1,N1,2026-12-20T19:00:00+00:00,PSV Eindhoven,PEC Zwolle,PEC Zwolle,5-4-1,Dylan Mbayo,286854,F,remplacant,espn
+2026-12-20T18:32:00+00:00,401875505,ned.1,N1,2026-12-20T19:00:00+00:00,PSV Eindhoven,PEC Zwolle,PEC Zwolle,5-4-1,Jadiel Pereira Da Gama,408620,M,remplacant,espn
+2026-12-20T18:32:00+00:00,401875505,ned.1,N1,2026-12-20T19:00:00+00:00,PSV Eindhoven,PEC Zwolle,PEC Zwolle,5-4-1,Ibrahim Cissoko,297340,F,remplacant,espn
+2026-12-20T18:32:00+00:00,401875505,ned.1,N1,2026-12-20T19:00:00+00:00,PSV Eindhoven,PEC Zwolle,PEC Zwolle,5-4-1,Jayden Holtman,414069,D,remplacant,espn
+2026-12-20T18:32:00+00:00,401875505,ned.1,N1,2026-12-20T19:00:00+00:00,PSV Eindhoven,PEC Zwolle,PEC Zwolle,5-4-1,Thijs Oosting,272329,M,remplacant,espn
+2026-12-20T18:32:00+00:00,401875505,ned.1,N1,2026-12-20T19:00:00+00:00,PSV Eindhoven,PEC Zwolle,PEC Zwolle,5-4-1,Ryan Thomas,156146,M,remplacant,espn
