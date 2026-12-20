@@ -1,0 +1,3 @@
+collecte_le,source,bookmaker,type_ligne,division,coup_envoi,domicile,exterieur,evenement_id,cote_H,cote_D,cote_A,minutes_avant,horizon,url,sha256_brut,marche
+2026-12-20T15:34:00+00:00,espn,DraftKings,courante,E0,2026-12-20T16:30+00:00,Arsenal,Manchester United,401879204,1.3922,5.25,7.0,56.0,T-60,https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261220,9023fb229fe3cefe38a8b6387384caa2091e8e3f62748dce6a57285d6be3cebf,1X2
+2026-12-20T15:34:00+00:00,espn,DraftKings,courante,D1,2026-12-20T16:30+00:00,1. FC Union Berlin,TSG Hoffenheim,401884694,4.0,4.1,1.7143,56.0,T-60,https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261220,2e74ee1cb3b08835e4018703c9b40f6b40604df383abe570cd9e0f36a2d3d4b6,1X2
