@@ -1,0 +1,2 @@
+collecte_le,source,bookmaker,type_ligne,division,coup_envoi,domicile,exterieur,evenement_id,cote_H,cote_D,cote_A,minutes_avant,horizon,url,sha256_brut,marche
+2026-12-20T15:04:00+00:00,espn,DraftKings,courante,SP1,2026-12-20T15:15+00:00,Celta Vigo,Atlético Madrid,401882764,4.2,3.4,1.9524,11.0,T-5,https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261220,bfc2f739452dca9d9edd0cc3e037c6f0b85b03f34692b1b832538ba2075059ec,1X2
