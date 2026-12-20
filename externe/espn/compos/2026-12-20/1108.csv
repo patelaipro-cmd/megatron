@@ -1,0 +1,130 @@
+collecte_le,event_id,ligue,division,coup_envoi,domicile,exterieur,equipe,formation,joueur,joueur_id,poste,statut,source
+2026-12-20T11:08:54+00:00,401878308,sco.1,SC0,2026-12-20T12:00:00+00:00,Aberdeen,Celtic,Aberdeen,4-3-1-2,Daniel Klein,321060,G,remplacant,espn
+2026-12-20T11:08:54+00:00,401878308,sco.1,SC0,2026-12-20T12:00:00+00:00,Aberdeen,Celtic,Aberdeen,4-3-1-2,Tony Yogane,387787,F,remplacant,espn
+2026-12-20T11:08:54+00:00,401878308,sco.1,SC0,2026-12-20T12:00:00+00:00,Aberdeen,Celtic,Aberdeen,4-3-1-2,Mitchel Frame,354877,D,remplacant,espn
+2026-12-20T11:08:54+00:00,401878308,sco.1,SC0,2026-12-20T12:00:00+00:00,Aberdeen,Celtic,Aberdeen,4-3-1-2,Mats Knoester,284741,D,remplacant,espn
+2026-12-20T11:08:54+00:00,401878308,sco.1,SC0,2026-12-20T12:00:00+00:00,Aberdeen,Celtic,Aberdeen,4-3-1-2,Aremu Afeez,266493,M,remplacant,espn
+2026-12-20T11:08:54+00:00,401878308,sco.1,SC0,2026-12-20T12:00:00+00:00,Aberdeen,Celtic,Aberdeen,4-3-1-2,Kristers Tobers,274560,D,remplacant,espn
+2026-12-20T11:08:54+00:00,401878308,sco.1,SC0,2026-12-20T12:00:00+00:00,Aberdeen,Celtic,Aberdeen,4-3-1-2,Stuart Armstrong,153572,M,remplacant,espn
+2026-12-20T11:08:54+00:00,401878308,sco.1,SC0,2026-12-20T12:00:00+00:00,Aberdeen,Celtic,Aberdeen,4-3-1-2,Andrew Fasanya,3110061,F,remplacant,espn
+2026-12-20T11:08:54+00:00,401878308,sco.1,SC0,2026-12-20T12:00:00+00:00,Aberdeen,Celtic,Aberdeen,4-3-1-2,Kevin Nisbet,223369,F,remplacant,espn
+2026-12-20T11:08:54+00:00,401878308,sco.1,SC0,2026-12-20T12:00:00+00:00,Aberdeen,Celtic,Aberdeen,4-3-1-2,Marius Müller,172005,G,titulaire,espn
+2026-12-20T11:08:54+00:00,401878308,sco.1,SC0,2026-12-20T12:00:00+00:00,Aberdeen,Celtic,Aberdeen,4-3-1-2,Gavin Molloy,385545,CD-L,titulaire,espn
+2026-12-20T11:08:54+00:00,401878308,sco.1,SC0,2026-12-20T12:00:00+00:00,Aberdeen,Celtic,Aberdeen,4-3-1-2,Jack Milne,322761,CD-R,titulaire,espn
+2026-12-20T11:08:54+00:00,401878308,sco.1,SC0,2026-12-20T12:00:00+00:00,Aberdeen,Celtic,Aberdeen,4-3-1-2,Nesta Guinness-Walker,282970,LB,titulaire,espn
+2026-12-20T11:08:54+00:00,401878308,sco.1,SC0,2026-12-20T12:00:00+00:00,Aberdeen,Celtic,Aberdeen,4-3-1-2,Nicky Devlin,147108,RB,titulaire,espn
+2026-12-20T11:08:54+00:00,401878308,sco.1,SC0,2026-12-20T12:00:00+00:00,Aberdeen,Celtic,Aberdeen,4-3-1-2,Hicham Mahou,250856,M,titulaire,espn
+2026-12-20T11:08:54+00:00,401878308,sco.1,SC0,2026-12-20T12:00:00+00:00,Aberdeen,Celtic,Aberdeen,4-3-1-2,Ante Palaversa,276581,CM,titulaire,espn
+2026-12-20T11:08:54+00:00,401878308,sco.1,SC0,2026-12-20T12:00:00+00:00,Aberdeen,Celtic,Aberdeen,4-3-1-2,Findlay Marshall,324755,AM,titulaire,espn
+2026-12-20T11:08:54+00:00,401878308,sco.1,SC0,2026-12-20T12:00:00+00:00,Aberdeen,Celtic,Aberdeen,4-3-1-2,Alexander Briedl,364525,LM,titulaire,espn
+2026-12-20T11:08:54+00:00,401878308,sco.1,SC0,2026-12-20T12:00:00+00:00,Aberdeen,Celtic,Aberdeen,4-3-1-2,Christopher Cadden,191442,RM,titulaire,espn
+2026-12-20T11:08:54+00:00,401878308,sco.1,SC0,2026-12-20T12:00:00+00:00,Aberdeen,Celtic,Aberdeen,4-3-1-2,Ayoub Mouloua,408153,CF-R,titulaire,espn
+2026-12-20T11:08:54+00:00,401878308,sco.1,SC0,2026-12-20T12:00:00+00:00,Aberdeen,Celtic,Celtic,4-2-3-1,Sam Johnstone,162338,G,titulaire,espn
+2026-12-20T11:08:54+00:00,401878308,sco.1,SC0,2026-12-20T12:00:00+00:00,Aberdeen,Celtic,Celtic,4-2-3-1,Liam Scales,288959,CD-L,titulaire,espn
+2026-12-20T11:08:54+00:00,401878308,sco.1,SC0,2026-12-20T12:00:00+00:00,Aberdeen,Celtic,Celtic,4-2-3-1,Cameron Carter-Vickers,219273,CD-R,titulaire,espn
+2026-12-20T11:08:54+00:00,401878308,sco.1,SC0,2026-12-20T12:00:00+00:00,Aberdeen,Celtic,Celtic,4-2-3-1,Kieran Tierney,214794,LB,titulaire,espn
+2026-12-20T11:08:54+00:00,401878308,sco.1,SC0,2026-12-20T12:00:00+00:00,Aberdeen,Celtic,Celtic,4-2-3-1,Colby Donovan,387200,RB,titulaire,espn
+2026-12-20T11:08:54+00:00,401878308,sco.1,SC0,2026-12-20T12:00:00+00:00,Aberdeen,Celtic,Celtic,4-2-3-1,Benjamin Nygren,274522,AM,titulaire,espn
+2026-12-20T11:08:54+00:00,401878308,sco.1,SC0,2026-12-20T12:00:00+00:00,Aberdeen,Celtic,Celtic,4-2-3-1,Alex Oxlade-Chamberlain,145392,LM,titulaire,espn
+2026-12-20T11:08:54+00:00,401878308,sco.1,SC0,2026-12-20T12:00:00+00:00,Aberdeen,Celtic,Celtic,4-2-3-1,Joel Van Den Berg,384374,RM,titulaire,espn
+2026-12-20T11:08:54+00:00,401878308,sco.1,SC0,2026-12-20T12:00:00+00:00,Aberdeen,Celtic,Celtic,4-2-3-1,Camilo Durán,367591,F,titulaire,espn
+2026-12-20T11:08:54+00:00,401878308,sco.1,SC0,2026-12-20T12:00:00+00:00,Aberdeen,Celtic,Celtic,4-2-3-1,Sebastian Tounekti,303702,AM-L,titulaire,espn
+2026-12-20T11:08:54+00:00,401878308,sco.1,SC0,2026-12-20T12:00:00+00:00,Aberdeen,Celtic,Celtic,4-2-3-1,Yang Hyun-Jun,350711,AM-R,titulaire,espn
+2026-12-20T11:08:54+00:00,401878308,sco.1,SC0,2026-12-20T12:00:00+00:00,Aberdeen,Celtic,Celtic,4-2-3-1,Shim Mheuka,372013,F,remplacant,espn
+2026-12-20T11:08:54+00:00,401878308,sco.1,SC0,2026-12-20T12:00:00+00:00,Aberdeen,Celtic,Celtic,4-2-3-1,Dane Murray,291504,D,remplacant,espn
+2026-12-20T11:08:54+00:00,401878308,sco.1,SC0,2026-12-20T12:00:00+00:00,Aberdeen,Celtic,Celtic,4-2-3-1,Jota,258915,F,remplacant,espn
+2026-12-20T11:08:54+00:00,401878308,sco.1,SC0,2026-12-20T12:00:00+00:00,Aberdeen,Celtic,Celtic,4-2-3-1,James Forrest,141303,M,remplacant,espn
+2026-12-20T11:08:54+00:00,401878308,sco.1,SC0,2026-12-20T12:00:00+00:00,Aberdeen,Celtic,Celtic,4-2-3-1,Viljami Sinisalo,307098,G,remplacant,espn
+2026-12-20T11:08:54+00:00,401878308,sco.1,SC0,2026-12-20T12:00:00+00:00,Aberdeen,Celtic,Celtic,4-2-3-1,Kasper Høgh,272624,F,remplacant,espn
+2026-12-20T11:08:54+00:00,401878308,sco.1,SC0,2026-12-20T12:00:00+00:00,Aberdeen,Celtic,Celtic,4-2-3-1,Luke McCowan,259208,M,remplacant,espn
+2026-12-20T11:08:54+00:00,401878308,sco.1,SC0,2026-12-20T12:00:00+00:00,Aberdeen,Celtic,Celtic,4-2-3-1,Oliver Sørensen,297751,M,remplacant,espn
+2026-12-20T11:08:54+00:00,401878308,sco.1,SC0,2026-12-20T12:00:00+00:00,Aberdeen,Celtic,Celtic,4-2-3-1,Anthony Ralston,224305,D,remplacant,espn
+2026-12-20T11:08:54+00:00,401874836,ita.1,I1,2026-12-20T11:30:00+00:00,Fiorentina,Bologna,Fiorentina,4-3-3,Luca Ranieri,262481,D,remplacant,espn
+2026-12-20T11:08:54+00:00,401874836,ita.1,I1,2026-12-20T11:30:00+00:00,Fiorentina,Bologna,Fiorentina,4-3-3,Franco Mastantuono,376473,F,remplacant,espn
+2026-12-20T11:08:54+00:00,401874836,ita.1,I1,2026-12-20T11:30:00+00:00,Fiorentina,Bologna,Fiorentina,4-3-3,Viery,364156,D,titulaire,espn
+2026-12-20T11:08:54+00:00,401874836,ita.1,I1,2026-12-20T11:30:00+00:00,Fiorentina,Bologna,Fiorentina,4-3-3,Joao Victor,139008,D,remplacant,espn
+2026-12-20T11:08:54+00:00,401874836,ita.1,I1,2026-12-20T11:30:00+00:00,Fiorentina,Bologna,Fiorentina,4-3-3,Marco Brescianini,276237,M,titulaire,espn
+2026-12-20T11:08:54+00:00,401874836,ita.1,I1,2026-12-20T11:30:00+00:00,Fiorentina,Bologna,Fiorentina,4-3-3,Pedro Gonçalves,262591,M,titulaire,espn
+2026-12-20T11:08:54+00:00,401874836,ita.1,I1,2026-12-20T11:30:00+00:00,Fiorentina,Bologna,Fiorentina,4-3-3,Luca Lezzerini,164581,G,remplacant,espn
+2026-12-20T11:08:54+00:00,401874836,ita.1,I1,2026-12-20T11:30:00+00:00,Fiorentina,Bologna,Fiorentina,4-3-3,Wilfried Gnonto,297784,F,titulaire,espn
+2026-12-20T11:08:54+00:00,401874836,ita.1,I1,2026-12-20T11:30:00+00:00,Fiorentina,Bologna,Fiorentina,4-3-3,Brando Mazzeo,3118047,F,remplacant,espn
+2026-12-20T11:08:54+00:00,401874836,ita.1,I1,2026-12-20T11:30:00+00:00,Fiorentina,Bologna,Fiorentina,4-3-3,Christ Inao Oulaï,386989,M,titulaire,espn
+2026-12-20T11:08:54+00:00,401874836,ita.1,I1,2026-12-20T11:30:00+00:00,Fiorentina,Bologna,Fiorentina,4-3-3,Alieu Njie,367743,F,remplacant,espn
+2026-12-20T11:08:54+00:00,401874836,ita.1,I1,2026-12-20T11:30:00+00:00,Fiorentina,Bologna,Fiorentina,4-3-3,Nicolò Fagioli,276254,M,remplacant,espn
+2026-12-20T11:08:54+00:00,401874836,ita.1,I1,2026-12-20T11:30:00+00:00,Fiorentina,Bologna,Fiorentina,4-3-3,Arthur Atta,356213,M,titulaire,espn
+2026-12-20T11:08:54+00:00,401874836,ita.1,I1,2026-12-20T11:30:00+00:00,Fiorentina,Bologna,Fiorentina,4-3-3,Beto,289511,F,remplacant,espn
+2026-12-20T11:08:54+00:00,401874836,ita.1,I1,2026-12-20T11:30:00+00:00,Fiorentina,Bologna,Fiorentina,4-3-3,Oliver Christensen,249668,G,remplacant,espn
+2026-12-20T11:08:54+00:00,401874836,ita.1,I1,2026-12-20T11:30:00+00:00,Fiorentina,Bologna,Fiorentina,4-3-3,Cher Ndour,360061,M,remplacant,espn
+2026-12-20T11:08:54+00:00,401874836,ita.1,I1,2026-12-20T11:30:00+00:00,Fiorentina,Bologna,Fiorentina,4-3-3,Radu Dragusin,310216,D,titulaire,espn
+2026-12-20T11:08:54+00:00,401874836,ita.1,I1,2026-12-20T11:30:00+00:00,Fiorentina,Bologna,Fiorentina,4-3-3,Dodô,168453,D,titulaire,espn
+2026-12-20T11:08:54+00:00,401874836,ita.1,I1,2026-12-20T11:30:00+00:00,Fiorentina,Bologna,Fiorentina,4-3-3,David de Gea,108482,G,titulaire,espn
+2026-12-20T11:08:54+00:00,401874836,ita.1,I1,2026-12-20T11:30:00+00:00,Fiorentina,Bologna,Fiorentina,4-3-3,Álex Jiménez,367861,D,titulaire,espn
+2026-12-20T11:08:54+00:00,401874836,ita.1,I1,2026-12-20T11:30:00+00:00,Fiorentina,Bologna,Fiorentina,4-3-3,Mateo Pellegrino,312757,F,titulaire,espn
+2026-12-20T11:08:54+00:00,401874836,ita.1,I1,2026-12-20T11:30:00+00:00,Fiorentina,Bologna,Bologna,3-4-3,Lukasz Skorupski,179358,G,titulaire,espn
+2026-12-20T11:08:54+00:00,401874836,ita.1,I1,2026-12-20T11:30:00+00:00,Fiorentina,Bologna,Bologna,3-4-3,Massimo Pessina,388880,G,remplacant,espn
+2026-12-20T11:08:54+00:00,401874836,ita.1,I1,2026-12-20T11:30:00+00:00,Fiorentina,Bologna,Bologna,3-4-3,Martin Vitík,309110,D,remplacant,espn
+2026-12-20T11:08:54+00:00,401874836,ita.1,I1,2026-12-20T11:30:00+00:00,Fiorentina,Bologna,Bologna,3-4-3,Nadir Zortea,291560,D,titulaire,espn
+2026-12-20T11:08:54+00:00,401874836,ita.1,I1,2026-12-20T11:30:00+00:00,Fiorentina,Bologna,Bologna,3-4-3,Torbjørn Heggem,272867,D,remplacant,espn
+2026-12-20T11:08:54+00:00,401874836,ita.1,I1,2026-12-20T11:30:00+00:00,Fiorentina,Bologna,Bologna,3-4-3,Lorenzo De Silvestri,68070,D,remplacant,espn
+2026-12-20T11:08:54+00:00,401874836,ita.1,I1,2026-12-20T11:30:00+00:00,Fiorentina,Bologna,Bologna,3-4-3,Luca Lo Monaco,5326829,M,remplacant,espn
+2026-12-20T11:08:54+00:00,401874836,ita.1,I1,2026-12-20T11:30:00+00:00,Fiorentina,Bologna,Bologna,3-4-3,Juan Miranda,261616,D,titulaire,espn
+2026-12-20T11:08:54+00:00,401874836,ita.1,I1,2026-12-20T11:30:00+00:00,Fiorentina,Bologna,Bologna,3-4-3,Federico Bernardeschi,180956,F,remplacant,espn
+2026-12-20T11:08:54+00:00,401874836,ita.1,I1,2026-12-20T11:30:00+00:00,Fiorentina,Bologna,Bologna,3-4-3,Matteo Darmian,91873,D,titulaire,espn
+2026-12-20T11:08:54+00:00,401874836,ita.1,I1,2026-12-20T11:30:00+00:00,Fiorentina,Bologna,Bologna,3-4-3,Ukko Happonen,410822,G,remplacant,espn
+2026-12-20T11:08:54+00:00,401874836,ita.1,I1,2026-12-20T11:30:00+00:00,Fiorentina,Bologna,Bologna,3-4-3,Nicolò Cambiaghi,287790,F,titulaire,espn
+2026-12-20T11:08:54+00:00,401874836,ita.1,I1,2026-12-20T11:30:00+00:00,Fiorentina,Bologna,Bologna,3-4-3,Jens Odgaard,238407,F,titulaire,espn
+2026-12-20T11:08:54+00:00,401874836,ita.1,I1,2026-12-20T11:30:00+00:00,Fiorentina,Bologna,Bologna,3-4-3,Nikola Moro,228333,M,titulaire,espn
+2026-12-20T11:08:54+00:00,401874836,ita.1,I1,2026-12-20T11:30:00+00:00,Fiorentina,Bologna,Bologna,3-4-3,Marco Libra,410325,M,remplacant,espn
+2026-12-20T11:08:54+00:00,401874836,ita.1,I1,2026-12-20T11:30:00+00:00,Fiorentina,Bologna,Bologna,3-4-3,Mikel Amondarain,365160,M,remplacant,espn
+2026-12-20T11:08:54+00:00,401874836,ita.1,I1,2026-12-20T11:30:00+00:00,Fiorentina,Bologna,Bologna,3-4-3,Eivind Helland,361818,D,remplacant,espn
+2026-12-20T11:08:54+00:00,401874836,ita.1,I1,2026-12-20T11:30:00+00:00,Fiorentina,Bologna,Bologna,3-4-3,Oussama El Azzouzi,320947,M,titulaire,espn
+2026-12-20T11:08:54+00:00,401874836,ita.1,I1,2026-12-20T11:30:00+00:00,Fiorentina,Bologna,Bologna,3-4-3,Roberto Piccoli,285438,F,remplacant,espn
+2026-12-20T11:08:54+00:00,401874836,ita.1,I1,2026-12-20T11:30:00+00:00,Fiorentina,Bologna,Bologna,3-4-3,Nicoló Casale,250707,D,titulaire,espn
+2026-12-20T11:08:54+00:00,401874836,ita.1,I1,2026-12-20T11:30:00+00:00,Fiorentina,Bologna,Bologna,3-4-3,Kwesi Sorotu Badori,5334138,M,remplacant,espn
+2026-12-20T11:08:54+00:00,401874836,ita.1,I1,2026-12-20T11:30:00+00:00,Fiorentina,Bologna,Bologna,3-4-3,Samuel Mbangula,355997,F,titulaire,espn
+2026-12-20T11:08:54+00:00,401874836,ita.1,I1,2026-12-20T11:30:00+00:00,Fiorentina,Bologna,Bologna,3-4-3,Arthur Theate,304222,D,titulaire,espn
+2026-12-20T11:08:54+00:00,401875506,ned.1,N1,2026-12-20T11:15:00+00:00,NEC Nijmegen,ADO Den Haag,NEC Nijmegen,3-4-2-1,Gonzalo Crettaz,292223,G,titulaire,espn
+2026-12-20T11:08:54+00:00,401875506,ned.1,N1,2026-12-20T11:15:00+00:00,NEC Nijmegen,ADO Den Haag,NEC Nijmegen,3-4-2-1,Mitchel Bakker,267573,D,titulaire,espn
+2026-12-20T11:08:54+00:00,401875506,ned.1,N1,2026-12-20T11:15:00+00:00,NEC Nijmegen,ADO Den Haag,NEC Nijmegen,3-4-2-1,Deveron Fonville,335203,D,titulaire,espn
+2026-12-20T11:08:54+00:00,401875506,ned.1,N1,2026-12-20T11:15:00+00:00,NEC Nijmegen,ADO Den Haag,NEC Nijmegen,3-4-2-1,Ahmetcan Kaplan,306806,D,titulaire,espn
+2026-12-20T11:08:54+00:00,401875506,ned.1,N1,2026-12-20T11:15:00+00:00,NEC Nijmegen,ADO Den Haag,NEC Nijmegen,3-4-2-1,Dusan Tadic,122575,M,titulaire,espn
+2026-12-20T11:08:54+00:00,401875506,ned.1,N1,2026-12-20T11:15:00+00:00,NEC Nijmegen,ADO Den Haag,NEC Nijmegen,3-4-2-1,Dennis Geiger,221466,M,titulaire,espn
+2026-12-20T11:08:54+00:00,401875506,ned.1,N1,2026-12-20T11:15:00+00:00,NEC Nijmegen,ADO Den Haag,NEC Nijmegen,3-4-2-1,Jamiro Monteiro,227441,M,titulaire,espn
+2026-12-20T11:08:54+00:00,401875506,ned.1,N1,2026-12-20T11:15:00+00:00,NEC Nijmegen,ADO Den Haag,NEC Nijmegen,3-4-2-1,Clement Bischoff,372851,M,titulaire,espn
+2026-12-20T11:08:54+00:00,401875506,ned.1,N1,2026-12-20T11:15:00+00:00,NEC Nijmegen,ADO Den Haag,NEC Nijmegen,3-4-2-1,Adam Tahaui,388585,M,titulaire,espn
+2026-12-20T11:08:54+00:00,401875506,ned.1,N1,2026-12-20T11:15:00+00:00,NEC Nijmegen,ADO Den Haag,NEC Nijmegen,3-4-2-1,Noé Lebreton,340685,M,titulaire,espn
+2026-12-20T11:08:54+00:00,401875506,ned.1,N1,2026-12-20T11:15:00+00:00,NEC Nijmegen,ADO Den Haag,NEC Nijmegen,3-4-2-1,Bryan Linssen,122954,F,titulaire,espn
+2026-12-20T11:08:54+00:00,401875506,ned.1,N1,2026-12-20T11:15:00+00:00,NEC Nijmegen,ADO Den Haag,NEC Nijmegen,3-4-2-1,Almugera Kabar,372034,D,remplacant,espn
+2026-12-20T11:08:54+00:00,401875506,ned.1,N1,2026-12-20T11:15:00+00:00,NEC Nijmegen,ADO Den Haag,NEC Nijmegen,3-4-2-1,Tobias Storm,345556,D,remplacant,espn
+2026-12-20T11:08:54+00:00,401875506,ned.1,N1,2026-12-20T11:15:00+00:00,NEC Nijmegen,ADO Den Haag,NEC Nijmegen,3-4-2-1,Isak Hansen-Aarøen,308227,M,remplacant,espn
+2026-12-20T11:08:54+00:00,401875506,ned.1,N1,2026-12-20T11:15:00+00:00,NEC Nijmegen,ADO Den Haag,NEC Nijmegen,3-4-2-1,Joep Geneste,392584,G,remplacant,espn
+2026-12-20T11:08:54+00:00,401875506,ned.1,N1,2026-12-20T11:15:00+00:00,NEC Nijmegen,ADO Den Haag,NEC Nijmegen,3-4-2-1,Willum Thór Willumsson,285471,M,remplacant,espn
+2026-12-20T11:08:54+00:00,401875506,ned.1,N1,2026-12-20T11:15:00+00:00,NEC Nijmegen,ADO Den Haag,NEC Nijmegen,3-4-2-1,Kevin Kers,363412,F,remplacant,espn
+2026-12-20T11:08:54+00:00,401875506,ned.1,N1,2026-12-20T11:15:00+00:00,NEC Nijmegen,ADO Den Haag,NEC Nijmegen,3-4-2-1,Nikolas Polster,309090,G,remplacant,espn
+2026-12-20T11:08:54+00:00,401875506,ned.1,N1,2026-12-20T11:15:00+00:00,NEC Nijmegen,ADO Den Haag,NEC Nijmegen,3-4-2-1,Kaj Sierhuis,250529,F,remplacant,espn
+2026-12-20T11:08:54+00:00,401875506,ned.1,N1,2026-12-20T11:15:00+00:00,NEC Nijmegen,ADO Den Haag,NEC Nijmegen,3-4-2-1,Yassin Moslih,409658,D,remplacant,espn
+2026-12-20T11:08:54+00:00,401875506,ned.1,N1,2026-12-20T11:15:00+00:00,NEC Nijmegen,ADO Den Haag,NEC Nijmegen,3-4-2-1,Gabi Brás,364642,D,remplacant,espn
+2026-12-20T11:08:54+00:00,401875506,ned.1,N1,2026-12-20T11:15:00+00:00,NEC Nijmegen,ADO Den Haag,NEC Nijmegen,3-4-2-1,Bashan Leeon Enoh,5337614,M,remplacant,espn
+2026-12-20T11:08:54+00:00,401875506,ned.1,N1,2026-12-20T11:15:00+00:00,NEC Nijmegen,ADO Den Haag,ADO Den Haag,4-2-3-1,Kilian Nikiema,294425,G,titulaire,espn
+2026-12-20T11:08:54+00:00,401875506,ned.1,N1,2026-12-20T11:15:00+00:00,NEC Nijmegen,ADO Den Haag,ADO Den Haag,4-2-3-1,Milan Hokke,338118,D,titulaire,espn
+2026-12-20T11:08:54+00:00,401875506,ned.1,N1,2026-12-20T11:15:00+00:00,NEC Nijmegen,ADO Den Haag,ADO Den Haag,4-2-3-1,Othniël Raterink,384126,D,titulaire,espn
+2026-12-20T11:08:54+00:00,401875506,ned.1,N1,2026-12-20T11:15:00+00:00,NEC Nijmegen,ADO Den Haag,ADO Den Haag,4-2-3-1,Matteo Waem,306880,D,titulaire,espn
+2026-12-20T11:08:54+00:00,401875506,ned.1,N1,2026-12-20T11:15:00+00:00,NEC Nijmegen,ADO Den Haag,ADO Den Haag,4-2-3-1,Pascal Mulder,330170,D,titulaire,espn
+2026-12-20T11:08:54+00:00,401875506,ned.1,N1,2026-12-20T11:15:00+00:00,NEC Nijmegen,ADO Den Haag,ADO Den Haag,4-2-3-1,Mylian Jimenez,317286,M,titulaire,espn
+2026-12-20T11:08:54+00:00,401875506,ned.1,N1,2026-12-20T11:15:00+00:00,NEC Nijmegen,ADO Den Haag,ADO Den Haag,4-2-3-1,Juho Kilo,338244,M,titulaire,espn
+2026-12-20T11:08:54+00:00,401875506,ned.1,N1,2026-12-20T11:15:00+00:00,NEC Nijmegen,ADO Den Haag,ADO Den Haag,4-2-3-1,Evan Rottier,304576,M,titulaire,espn
+2026-12-20T11:08:54+00:00,401875506,ned.1,N1,2026-12-20T11:15:00+00:00,NEC Nijmegen,ADO Den Haag,ADO Den Haag,4-2-3-1,Cameron Peupion,297069,M,titulaire,espn
+2026-12-20T11:08:54+00:00,401875506,ned.1,N1,2026-12-20T11:15:00+00:00,NEC Nijmegen,ADO Den Haag,ADO Den Haag,4-2-3-1,Illaijh De Ruijter,395146,M,titulaire,espn
+2026-12-20T11:08:54+00:00,401875506,ned.1,N1,2026-12-20T11:15:00+00:00,NEC Nijmegen,ADO Den Haag,ADO Den Haag,4-2-3-1,Yannick Eduardo,357092,F,titulaire,espn
+2026-12-20T11:08:54+00:00,401875506,ned.1,N1,2026-12-20T11:15:00+00:00,NEC Nijmegen,ADO Den Haag,ADO Den Haag,4-2-3-1,Niclas Thiede,274892,G,remplacant,espn
+2026-12-20T11:08:54+00:00,401875506,ned.1,N1,2026-12-20T11:15:00+00:00,NEC Nijmegen,ADO Den Haag,ADO Den Haag,4-2-3-1,Lasse Wilhelm,377594,D,remplacant,espn
+2026-12-20T11:08:54+00:00,401875506,ned.1,N1,2026-12-20T11:15:00+00:00,NEC Nijmegen,ADO Den Haag,ADO Den Haag,4-2-3-1,Jan Zamburek,286352,M,remplacant,espn
+2026-12-20T11:08:54+00:00,401875506,ned.1,N1,2026-12-20T11:15:00+00:00,NEC Nijmegen,ADO Den Haag,ADO Den Haag,4-2-3-1,Matej Sin,382643,M,remplacant,espn
+2026-12-20T11:08:54+00:00,401875506,ned.1,N1,2026-12-20T11:15:00+00:00,NEC Nijmegen,ADO Den Haag,ADO Den Haag,4-2-3-1,Jonas Jensen-Abbew,317405,D,remplacant,espn
+2026-12-20T11:08:54+00:00,401875506,ned.1,N1,2026-12-20T11:15:00+00:00,NEC Nijmegen,ADO Den Haag,ADO Den Haag,4-2-3-1,Daryl van Mieghem,164263,F,remplacant,espn
+2026-12-20T11:08:54+00:00,401875506,ned.1,N1,2026-12-20T11:15:00+00:00,NEC Nijmegen,ADO Den Haag,ADO Den Haag,4-2-3-1,Sem Eekhout,378247,G,remplacant,espn
+2026-12-20T11:08:54+00:00,401875506,ned.1,N1,2026-12-20T11:15:00+00:00,NEC Nijmegen,ADO Den Haag,ADO Den Haag,4-2-3-1,Nigel Thomas,284787,F,remplacant,espn
+2026-12-20T11:08:54+00:00,401875506,ned.1,N1,2026-12-20T11:15:00+00:00,NEC Nijmegen,ADO Den Haag,ADO Den Haag,4-2-3-1,Dani Van Loenen,416390,M,remplacant,espn
+2026-12-20T11:08:54+00:00,401875506,ned.1,N1,2026-12-20T11:15:00+00:00,NEC Nijmegen,ADO Den Haag,ADO Den Haag,4-2-3-1,Jesse Bal,373792,F,remplacant,espn
+2026-12-20T11:08:54+00:00,401875506,ned.1,N1,2026-12-20T11:15:00+00:00,NEC Nijmegen,ADO Den Haag,ADO Den Haag,4-2-3-1,Sekou Sylla,281140,D,remplacant,espn
+2026-12-20T11:08:54+00:00,401875506,ned.1,N1,2026-12-20T11:15:00+00:00,NEC Nijmegen,ADO Den Haag,ADO Den Haag,4-2-3-1,Finn De Bruin,378488,M,remplacant,espn
