@@ -1,10 +1,22 @@
 {
- "execution_le": "2026-12-21T09:04:12+00:00",
+ "execution_le": "2026-12-21T13:31:02+00:00",
  "sources": {
+  "sofascore": {
+   "statut": "erreur",
+   "erreur": "RuntimeError: HTTP 403 sur https://api.sofascore.com/api/v1/sport/football/scheduled-events/2026-12-21"
+  },
   "fpl": {
-   "lignes": 212,
-   "fichier": "inchange",
+   "lignes": 213,
+   "fichier": "fpl/2026-12-21/1331.csv",
    "statut": "ok"
+  },
+  "clubelo": {
+   "statut": "erreur",
+   "erreur": "URLError: <urlopen error timed out>"
+  },
+  "understat": {
+   "statut": "erreur",
+   "erreur": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
   },
   "apifootball": {
    "statut": "erreur",
