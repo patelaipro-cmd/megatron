@@ -1,0 +1,129 @@
+collecte_le,event_id,ligue,division,coup_envoi,domicile,exterieur,equipe,formation,joueur,joueur_id,poste,statut,source
+2026-12-21T19:07:33+00:00,401879202,eng.1,E0,2026-12-21T20:00:00+00:00,Chelsea,Aston Villa,Chelsea,4-2-3-1,Emiliano Martínez,158626,G,titulaire,espn
+2026-12-21T19:07:33+00:00,401879202,eng.1,E0,2026-12-21T20:00:00+00:00,Chelsea,Aston Villa,Chelsea,4-2-3-1,Josh Acheampong,368317,D,titulaire,espn
+2026-12-21T19:07:33+00:00,401879202,eng.1,E0,2026-12-21T20:00:00+00:00,Chelsea,Aston Villa,Chelsea,4-2-3-1,Malo Gusto,308947,D,titulaire,espn
+2026-12-21T19:07:33+00:00,401879202,eng.1,E0,2026-12-21T20:00:00+00:00,Chelsea,Aston Villa,Chelsea,4-2-3-1,Pep Chavarría,300331,D,titulaire,espn
+2026-12-21T19:07:33+00:00,401879202,eng.1,E0,2026-12-21T20:00:00+00:00,Chelsea,Aston Villa,Chelsea,4-2-3-1,Levi Colwill,296410,D,titulaire,espn
+2026-12-21T19:07:33+00:00,401879202,eng.1,E0,2026-12-21T20:00:00+00:00,Chelsea,Aston Villa,Chelsea,4-2-3-1,Morgan Rogers,265653,M,titulaire,espn
+2026-12-21T19:07:33+00:00,401879202,eng.1,E0,2026-12-21T20:00:00+00:00,Chelsea,Aston Villa,Chelsea,4-2-3-1,Romeo Lavia,308217,M,titulaire,espn
+2026-12-21T19:07:33+00:00,401879202,eng.1,E0,2026-12-21T20:00:00+00:00,Chelsea,Aston Villa,Chelsea,4-2-3-1,Estêvão,376481,M,titulaire,espn
+2026-12-21T19:07:33+00:00,401879202,eng.1,E0,2026-12-21T20:00:00+00:00,Chelsea,Aston Villa,Chelsea,4-2-3-1,Pedro Neto,256115,M,titulaire,espn
+2026-12-21T19:07:33+00:00,401879202,eng.1,E0,2026-12-21T20:00:00+00:00,Chelsea,Aston Villa,Chelsea,4-2-3-1,Moisés Caicedo,289877,M,titulaire,espn
+2026-12-21T19:07:33+00:00,401879202,eng.1,E0,2026-12-21T20:00:00+00:00,Chelsea,Aston Villa,Chelsea,4-2-3-1,Danny Welbeck,115271,F,titulaire,espn
+2026-12-21T19:07:33+00:00,401879202,eng.1,E0,2026-12-21T20:00:00+00:00,Chelsea,Aston Villa,Chelsea,4-2-3-1,João Pedro,284960,F,remplacant,espn
+2026-12-21T19:07:33+00:00,401879202,eng.1,E0,2026-12-21T20:00:00+00:00,Chelsea,Aston Villa,Chelsea,4-2-3-1,Geovany Quenda,376274,M,remplacant,espn
+2026-12-21T19:07:33+00:00,401879202,eng.1,E0,2026-12-21T20:00:00+00:00,Chelsea,Aston Villa,Chelsea,4-2-3-1,Valentín Barco,320760,M,remplacant,espn
+2026-12-21T19:07:33+00:00,401879202,eng.1,E0,2026-12-21T20:00:00+00:00,Chelsea,Aston Villa,Chelsea,4-2-3-1,Mike Penders,332343,G,remplacant,espn
+2026-12-21T19:07:33+00:00,401879202,eng.1,E0,2026-12-21T20:00:00+00:00,Chelsea,Aston Villa,Chelsea,4-2-3-1,Maxence Lacroix,265918,D,remplacant,espn
+2026-12-21T19:07:33+00:00,401879202,eng.1,E0,2026-12-21T20:00:00+00:00,Chelsea,Aston Villa,Chelsea,4-2-3-1,Jordan Henderson,127262,M,remplacant,espn
+2026-12-21T19:07:33+00:00,401879202,eng.1,E0,2026-12-21T20:00:00+00:00,Chelsea,Aston Villa,Chelsea,4-2-3-1,Cole Palmer,296395,M,remplacant,espn
+2026-12-21T19:07:33+00:00,401879202,eng.1,E0,2026-12-21T20:00:00+00:00,Chelsea,Aston Villa,Chelsea,4-2-3-1,Marco Palestra,362486,D,remplacant,espn
+2026-12-21T19:07:33+00:00,401879202,eng.1,E0,2026-12-21T20:00:00+00:00,Chelsea,Aston Villa,Chelsea,4-2-3-1,Wesley Fofana,270190,D,remplacant,espn
+2026-12-21T19:07:33+00:00,401879202,eng.1,E0,2026-12-21T20:00:00+00:00,Chelsea,Aston Villa,Aston Villa,4-2-3-1,Zion Suzuki,265958,G,titulaire,espn
+2026-12-21T19:07:33+00:00,401879202,eng.1,E0,2026-12-21T20:00:00+00:00,Chelsea,Aston Villa,Aston Villa,4-2-3-1,Pau Torres,251100,D,titulaire,espn
+2026-12-21T19:07:33+00:00,401879202,eng.1,E0,2026-12-21T20:00:00+00:00,Chelsea,Aston Villa,Aston Villa,4-2-3-1,Matty Cash,234698,D,titulaire,espn
+2026-12-21T19:07:33+00:00,401879202,eng.1,E0,2026-12-21T20:00:00+00:00,Chelsea,Aston Villa,Aston Villa,4-2-3-1,Ian Maatsen,281125,D,titulaire,espn
+2026-12-21T19:07:33+00:00,401879202,eng.1,E0,2026-12-21T20:00:00+00:00,Chelsea,Aston Villa,Aston Villa,4-2-3-1,Taylor Harwood-Bellis,281121,D,titulaire,espn
+2026-12-21T19:07:33+00:00,401879202,eng.1,E0,2026-12-21T20:00:00+00:00,Chelsea,Aston Villa,Aston Villa,4-2-3-1,Boubacar Kamara,250936,M,titulaire,espn
+2026-12-21T19:07:33+00:00,401879202,eng.1,E0,2026-12-21T20:00:00+00:00,Chelsea,Aston Villa,Aston Villa,4-2-3-1,Alysson,382839,M,titulaire,espn
+2026-12-21T19:07:33+00:00,401879202,eng.1,E0,2026-12-21T20:00:00+00:00,Chelsea,Aston Villa,Aston Villa,4-2-3-1,Johan Manzambi,386992,M,titulaire,espn
+2026-12-21T19:07:33+00:00,401879202,eng.1,E0,2026-12-21T20:00:00+00:00,Chelsea,Aston Villa,Aston Villa,4-2-3-1,John McGinn,162843,M,titulaire,espn
+2026-12-21T19:07:33+00:00,401879202,eng.1,E0,2026-12-21T20:00:00+00:00,Chelsea,Aston Villa,Aston Villa,4-2-3-1,João Gomes,301524,M,titulaire,espn
+2026-12-21T19:07:33+00:00,401879202,eng.1,E0,2026-12-21T20:00:00+00:00,Chelsea,Aston Villa,Aston Villa,4-2-3-1,Nicolas Jackson,308524,F,titulaire,espn
+2026-12-21T19:07:33+00:00,401879202,eng.1,E0,2026-12-21T20:00:00+00:00,Chelsea,Aston Villa,Aston Villa,4-2-3-1,Aaron Wan-Bissaka,250945,D,remplacant,espn
+2026-12-21T19:07:33+00:00,401879202,eng.1,E0,2026-12-21T20:00:00+00:00,Chelsea,Aston Villa,Aston Villa,4-2-3-1,Marco Bizot,132233,G,remplacant,espn
+2026-12-21T19:07:33+00:00,401879202,eng.1,E0,2026-12-21T20:00:00+00:00,Chelsea,Aston Villa,Aston Villa,4-2-3-1,Emiliano Buendía,214375,M,remplacant,espn
+2026-12-21T19:07:33+00:00,401879202,eng.1,E0,2026-12-21T20:00:00+00:00,Chelsea,Aston Villa,Aston Villa,4-2-3-1,Matteo Ruggeri,297229,D,remplacant,espn
+2026-12-21T19:07:33+00:00,401879202,eng.1,E0,2026-12-21T20:00:00+00:00,Chelsea,Aston Villa,Aston Villa,4-2-3-1,Tyrone Mings,181312,D,remplacant,espn
+2026-12-21T19:07:33+00:00,401879202,eng.1,E0,2026-12-21T20:00:00+00:00,Chelsea,Aston Villa,Aston Villa,4-2-3-1,Ross Barkley,152469,M,remplacant,espn
+2026-12-21T19:07:33+00:00,401879202,eng.1,E0,2026-12-21T20:00:00+00:00,Chelsea,Aston Villa,Aston Villa,4-2-3-1,Brian Madjo,401451,F,remplacant,espn
+2026-12-21T19:07:33+00:00,401879202,eng.1,E0,2026-12-21T20:00:00+00:00,Chelsea,Aston Villa,Aston Villa,4-2-3-1,Modou Cissé,392682,D,remplacant,espn
+2026-12-21T19:07:33+00:00,401879202,eng.1,E0,2026-12-21T20:00:00+00:00,Chelsea,Aston Villa,Aston Villa,4-2-3-1,Ibrahim Mbaye,388522,F,remplacant,espn
+2026-12-21T19:07:33+00:00,401882765,esp.1,SP1,2026-12-21T20:00:00+00:00,Athletic Club,Real Betis,Athletic Club,4-2-3-1,Unai Simón,222375,G,titulaire,espn
+2026-12-21T19:07:33+00:00,401882765,esp.1,SP1,2026-12-21T20:00:00+00:00,Athletic Club,Real Betis,Athletic Club,4-2-3-1,Aymeric Laporte,159317,CD-L,titulaire,espn
+2026-12-21T19:07:33+00:00,401882765,esp.1,SP1,2026-12-21T20:00:00+00:00,Athletic Club,Real Betis,Athletic Club,4-2-3-1,Dani Vivian,274016,CD-R,titulaire,espn
+2026-12-21T19:07:33+00:00,401882765,esp.1,SP1,2026-12-21T20:00:00+00:00,Athletic Club,Real Betis,Athletic Club,4-2-3-1,Yuri Berchiche,133768,LB,titulaire,espn
+2026-12-21T19:07:33+00:00,401882765,esp.1,SP1,2026-12-21T20:00:00+00:00,Athletic Club,Real Betis,Athletic Club,4-2-3-1,Hugo Rincón,362572,RB,titulaire,espn
+2026-12-21T19:07:33+00:00,401882765,esp.1,SP1,2026-12-21T20:00:00+00:00,Athletic Club,Real Betis,Athletic Club,4-2-3-1,Oihan Sancet,291616,AM,titulaire,espn
+2026-12-21T19:07:33+00:00,401882765,esp.1,SP1,2026-12-21T20:00:00+00:00,Athletic Club,Real Betis,Athletic Club,4-2-3-1,Beñat Gerenabarrena,388803,LM,titulaire,espn
+2026-12-21T19:07:33+00:00,401882765,esp.1,SP1,2026-12-21T20:00:00+00:00,Athletic Club,Real Betis,Athletic Club,4-2-3-1,Iñigo Ruiz de Galarreta,157708,RM,titulaire,espn
+2026-12-21T19:07:33+00:00,401882765,esp.1,SP1,2026-12-21T20:00:00+00:00,Athletic Club,Real Betis,Athletic Club,4-2-3-1,Iñaki Williams,214412,F,titulaire,espn
+2026-12-21T19:07:33+00:00,401882765,esp.1,SP1,2026-12-21T20:00:00+00:00,Athletic Club,Real Betis,Athletic Club,4-2-3-1,Nico Williams,312146,AM-L,titulaire,espn
+2026-12-21T19:07:33+00:00,401882765,esp.1,SP1,2026-12-21T20:00:00+00:00,Athletic Club,Real Betis,Athletic Club,4-2-3-1,Robert Navarro,276996,AM-R,titulaire,espn
+2026-12-21T19:07:33+00:00,401882765,esp.1,SP1,2026-12-21T20:00:00+00:00,Athletic Club,Real Betis,Athletic Club,4-2-3-1,Mikel Jauregizar,377792,M,remplacant,espn
+2026-12-21T19:07:33+00:00,401882765,esp.1,SP1,2026-12-21T20:00:00+00:00,Athletic Club,Real Betis,Athletic Club,4-2-3-1,Álex Padilla,347411,G,remplacant,espn
+2026-12-21T19:07:33+00:00,401882765,esp.1,SP1,2026-12-21T20:00:00+00:00,Athletic Club,Real Betis,Athletic Club,4-2-3-1,Johaneko Louis Jean,333214,D,remplacant,espn
+2026-12-21T19:07:33+00:00,401882765,esp.1,SP1,2026-12-21T20:00:00+00:00,Athletic Club,Real Betis,Athletic Club,4-2-3-1,Álex Berenguer,209579,F,remplacant,espn
+2026-12-21T19:07:33+00:00,401882765,esp.1,SP1,2026-12-21T20:00:00+00:00,Athletic Club,Real Betis,Athletic Club,4-2-3-1,Beñat Prados,318785,M,remplacant,espn
+2026-12-21T19:07:33+00:00,401882765,esp.1,SP1,2026-12-21T20:00:00+00:00,Athletic Club,Real Betis,Athletic Club,4-2-3-1,Christian Imga,422929,F,remplacant,espn
+2026-12-21T19:07:33+00:00,401882765,esp.1,SP1,2026-12-21T20:00:00+00:00,Athletic Club,Real Betis,Athletic Club,4-2-3-1,Maroan Sannadi,393762,F,remplacant,espn
+2026-12-21T19:07:33+00:00,401882765,esp.1,SP1,2026-12-21T20:00:00+00:00,Athletic Club,Real Betis,Athletic Club,4-2-3-1,Nico Serrano,323971,F,remplacant,espn
+2026-12-21T19:07:33+00:00,401882765,esp.1,SP1,2026-12-21T20:00:00+00:00,Athletic Club,Real Betis,Athletic Club,4-2-3-1,Jesús Areso,300876,D,remplacant,espn
+2026-12-21T19:07:33+00:00,401882765,esp.1,SP1,2026-12-21T20:00:00+00:00,Athletic Club,Real Betis,Athletic Club,4-2-3-1,Alejandro Rego,403371,M,remplacant,espn
+2026-12-21T19:07:33+00:00,401882765,esp.1,SP1,2026-12-21T20:00:00+00:00,Athletic Club,Real Betis,Athletic Club,4-2-3-1,Peio Canales,388805,M,remplacant,espn
+2026-12-21T19:07:33+00:00,401882765,esp.1,SP1,2026-12-21T20:00:00+00:00,Athletic Club,Real Betis,Athletic Club,4-2-3-1,Aitor Paredes,308254,D,remplacant,espn
+2026-12-21T19:07:33+00:00,401882765,esp.1,SP1,2026-12-21T20:00:00+00:00,Athletic Club,Real Betis,Real Betis,4-3-3,Álvaro Valles,283892,G,titulaire,espn
+2026-12-21T19:07:33+00:00,401882765,esp.1,SP1,2026-12-21T20:00:00+00:00,Athletic Club,Real Betis,Real Betis,4-3-3,Natan,301526,CD-L,titulaire,espn
+2026-12-21T19:07:33+00:00,401882765,esp.1,SP1,2026-12-21T20:00:00+00:00,Athletic Club,Real Betis,Real Betis,4-3-3,Marc Bartra,145078,CD-R,titulaire,espn
+2026-12-21T19:07:33+00:00,401882765,esp.1,SP1,2026-12-21T20:00:00+00:00,Athletic Club,Real Betis,Real Betis,4-3-3,Junior Firpo,269655,LB,titulaire,espn
+2026-12-21T19:07:33+00:00,401882765,esp.1,SP1,2026-12-21T20:00:00+00:00,Athletic Club,Real Betis,Real Betis,4-3-3,Héctor Bellerín,178978,RB,titulaire,espn
+2026-12-21T19:07:33+00:00,401882765,esp.1,SP1,2026-12-21T20:00:00+00:00,Athletic Club,Real Betis,Real Betis,4-3-3,Isco,143564,CM,titulaire,espn
+2026-12-21T19:07:33+00:00,401882765,esp.1,SP1,2026-12-21T20:00:00+00:00,Athletic Club,Real Betis,Real Betis,4-3-3,Marc Roca,242008,LM,titulaire,espn
+2026-12-21T19:07:33+00:00,401882765,esp.1,SP1,2026-12-21T20:00:00+00:00,Athletic Club,Real Betis,Real Betis,4-3-3,Nelson Deossa,322908,RM,titulaire,espn
+2026-12-21T19:07:33+00:00,401882765,esp.1,SP1,2026-12-21T20:00:00+00:00,Athletic Club,Real Betis,Real Betis,4-3-3,Cucho Hernández,336809,F,titulaire,espn
+2026-12-21T19:07:33+00:00,401882765,esp.1,SP1,2026-12-21T20:00:00+00:00,Athletic Club,Real Betis,Real Betis,4-3-3,Abde Ezzalzouli,300912,LF,titulaire,espn
+2026-12-21T19:07:33+00:00,401882765,esp.1,SP1,2026-12-21T20:00:00+00:00,Athletic Club,Real Betis,Real Betis,4-3-3,Aitor Ruibal,268601,RF,titulaire,espn
+2026-12-21T19:07:33+00:00,401882765,esp.1,SP1,2026-12-21T20:00:00+00:00,Athletic Club,Real Betis,Real Betis,4-3-3,Manu González,390091,G,remplacant,espn
+2026-12-21T19:07:33+00:00,401882765,esp.1,SP1,2026-12-21T20:00:00+00:00,Athletic Club,Real Betis,Real Betis,4-3-3,Diego Conde,279660,G,remplacant,espn
+2026-12-21T19:07:33+00:00,401882765,esp.1,SP1,2026-12-21T20:00:00+00:00,Athletic Club,Real Betis,Real Betis,4-3-3,Ángel Ortiz,395941,D,remplacant,espn
+2026-12-21T19:07:33+00:00,401882765,esp.1,SP1,2026-12-21T20:00:00+00:00,Athletic Club,Real Betis,Real Betis,4-3-3,Diego Llorente,181530,D,remplacant,espn
+2026-12-21T19:07:33+00:00,401882765,esp.1,SP1,2026-12-21T20:00:00+00:00,Athletic Club,Real Betis,Real Betis,4-3-3,Troy Parrott,279790,F,remplacant,espn
+2026-12-21T19:07:33+00:00,401882765,esp.1,SP1,2026-12-21T20:00:00+00:00,Athletic Club,Real Betis,Real Betis,4-3-3,Facundo Bernal,359912,M,remplacant,espn
+2026-12-21T19:07:33+00:00,401882765,esp.1,SP1,2026-12-21T20:00:00+00:00,Athletic Club,Real Betis,Real Betis,4-3-3,Rodrigo Riquelme,70224,M,remplacant,espn
+2026-12-21T19:07:33+00:00,401882765,esp.1,SP1,2026-12-21T20:00:00+00:00,Athletic Club,Real Betis,Real Betis,4-3-3,Iker Losada,292222,F,remplacant,espn
+2026-12-21T19:07:33+00:00,401882765,esp.1,SP1,2026-12-21T20:00:00+00:00,Athletic Club,Real Betis,Real Betis,4-3-3,Álvaro Fidalgo,283827,M,remplacant,espn
+2026-12-21T19:07:33+00:00,401882765,esp.1,SP1,2026-12-21T20:00:00+00:00,Athletic Club,Real Betis,Real Betis,4-3-3,José Morante,411284,F,remplacant,espn
+2026-12-21T19:07:33+00:00,401882765,esp.1,SP1,2026-12-21T20:00:00+00:00,Athletic Club,Real Betis,Real Betis,4-3-3,Fran García,213050,D,remplacant,espn
+2026-12-21T19:07:33+00:00,401883300,esp.2,SP2,2026-12-21T19:30:00+00:00,RC Celta Fortuna,Eldense,RC Celta Fortuna,3-4-2-1,Coke Carrillo,329669,G,titulaire,espn
+2026-12-21T19:07:33+00:00,401883300,esp.2,SP2,2026-12-21T19:30:00+00:00,RC Celta Fortuna,Eldense,RC Celta Fortuna,3-4-2-1,Pablo Meixús,414291,CD,titulaire,espn
+2026-12-21T19:07:33+00:00,401883300,esp.2,SP2,2026-12-21T19:30:00+00:00,RC Celta Fortuna,Eldense,RC Celta Fortuna,3-4-2-1,Joel Lopez Salguero,308763,CD-L,titulaire,espn
+2026-12-21T19:07:33+00:00,401883300,esp.2,SP2,2026-12-21T19:30:00+00:00,RC Celta Fortuna,Eldense,RC Celta Fortuna,3-4-2-1,Enrique Ribes,3100794,CD-R,titulaire,espn
+2026-12-21T19:07:33+00:00,401883300,esp.2,SP2,2026-12-21T19:30:00+00:00,RC Celta Fortuna,Eldense,RC Celta Fortuna,3-4-2-1,Stefan Bajcetic,330605,CM-L,titulaire,espn
+2026-12-21T19:07:33+00:00,401883300,esp.2,SP2,2026-12-21T19:30:00+00:00,RC Celta Fortuna,Eldense,RC Celta Fortuna,3-4-2-1,Mateo Sobral,3101284,CM-R,titulaire,espn
+2026-12-21T19:07:33+00:00,401883300,esp.2,SP2,2026-12-21T19:30:00+00:00,RC Celta Fortuna,Eldense,RC Celta Fortuna,3-4-2-1,Jan Oliveras,333981,LM,titulaire,espn
+2026-12-21T19:07:33+00:00,401883300,esp.2,SP2,2026-12-21T19:30:00+00:00,RC Celta Fortuna,Eldense,RC Celta Fortuna,3-4-2-1,Frank Germain Jonathan Miller,3100792,RM,titulaire,espn
+2026-12-21T19:07:33+00:00,401883300,esp.2,SP2,2026-12-21T19:30:00+00:00,RC Celta Fortuna,Eldense,RC Celta Fortuna,3-4-2-1,Alvaro Marin,367442,F,titulaire,espn
+2026-12-21T19:07:33+00:00,401883300,esp.2,SP2,2026-12-21T19:30:00+00:00,RC Celta Fortuna,Eldense,RC Celta Fortuna,3-4-2-1,Óscar Marcos,405521,CF-L,titulaire,espn
+2026-12-21T19:07:33+00:00,401883300,esp.2,SP2,2026-12-21T19:30:00+00:00,RC Celta Fortuna,Eldense,RC Celta Fortuna,3-4-2-1,Hugo Cuenca,365843,CF-R,titulaire,espn
+2026-12-21T19:07:33+00:00,401883300,esp.2,SP2,2026-12-21T19:30:00+00:00,RC Celta Fortuna,Eldense,RC Celta Fortuna,3-4-2-1,Marcos González,376424,G,remplacant,espn
+2026-12-21T19:07:33+00:00,401883300,esp.2,SP2,2026-12-21T19:30:00+00:00,RC Celta Fortuna,Eldense,RC Celta Fortuna,3-4-2-1,Angel Davila Outerelo,3107949,F,remplacant,espn
+2026-12-21T19:07:33+00:00,401883300,esp.2,SP2,2026-12-21T19:30:00+00:00,RC Celta Fortuna,Eldense,RC Celta Fortuna,3-4-2-1,Vladimir Silva,411412,F,remplacant,espn
+2026-12-21T19:07:33+00:00,401883300,esp.2,SP2,2026-12-21T19:30:00+00:00,RC Celta Fortuna,Eldense,RC Celta Fortuna,3-4-2-1,Alexis Olmedo,388287,D,remplacant,espn
+2026-12-21T19:07:33+00:00,401883300,esp.2,SP2,2026-12-21T19:30:00+00:00,RC Celta Fortuna,Eldense,RC Celta Fortuna,3-4-2-1,Adrià Capdevila,374626,M,remplacant,espn
+2026-12-21T19:07:33+00:00,401883300,esp.2,SP2,2026-12-21T19:30:00+00:00,RC Celta Fortuna,Eldense,RC Celta Fortuna,3-4-2-1,Jorge Pérez-Lafuente Rey,3100796,F,remplacant,espn
+2026-12-21T19:07:33+00:00,401883300,esp.2,SP2,2026-12-21T19:30:00+00:00,RC Celta Fortuna,Eldense,RC Celta Fortuna,3-4-2-1,Noah Rodríguez Guallar,3100798,M,remplacant,espn
+2026-12-21T19:07:33+00:00,401883300,esp.2,SP2,2026-12-21T19:30:00+00:00,RC Celta Fortuna,Eldense,RC Celta Fortuna,3-4-2-1,Aldrine Kibet,386167,M,remplacant,espn
+2026-12-21T19:07:33+00:00,401883300,esp.2,SP2,2026-12-21T19:30:00+00:00,RC Celta Fortuna,Eldense,RC Celta Fortuna,3-4-2-1,Caio Albado Barone,357201,G,remplacant,espn
+2026-12-21T19:07:33+00:00,401883300,esp.2,SP2,2026-12-21T19:30:00+00:00,RC Celta Fortuna,Eldense,Eldense,4-4-2,Ramon Vila,354450,G,titulaire,espn
+2026-12-21T19:07:33+00:00,401883300,esp.2,SP2,2026-12-21T19:30:00+00:00,RC Celta Fortuna,Eldense,Eldense,4-4-2,Iker Ortega,310837,CD-L,titulaire,espn
+2026-12-21T19:07:33+00:00,401883300,esp.2,SP2,2026-12-21T19:30:00+00:00,RC Celta Fortuna,Eldense,Eldense,4-4-2,Floris Smand,346837,CD-R,titulaire,espn
+2026-12-21T19:07:33+00:00,401883300,esp.2,SP2,2026-12-21T19:30:00+00:00,RC Celta Fortuna,Eldense,Eldense,4-4-2,David Ruiz Montero,412135,LB,titulaire,espn
+2026-12-21T19:07:33+00:00,401883300,esp.2,SP2,2026-12-21T19:30:00+00:00,RC Celta Fortuna,Eldense,Eldense,4-4-2,Álex Ibarrondo,407406,RB,titulaire,espn
+2026-12-21T19:07:33+00:00,401883300,esp.2,SP2,2026-12-21T19:30:00+00:00,RC Celta Fortuna,Eldense,Eldense,4-4-2,Justin Smith,113146,CM-L,titulaire,espn
+2026-12-21T19:07:33+00:00,401883300,esp.2,SP2,2026-12-21T19:30:00+00:00,RC Celta Fortuna,Eldense,Eldense,4-4-2,Marcos Bustillo,354251,CM-R,titulaire,espn
+2026-12-21T19:07:33+00:00,401883300,esp.2,SP2,2026-12-21T19:30:00+00:00,RC Celta Fortuna,Eldense,Eldense,4-4-2,Jordi Martín,331710,LM,titulaire,espn
+2026-12-21T19:07:33+00:00,401883300,esp.2,SP2,2026-12-21T19:30:00+00:00,RC Celta Fortuna,Eldense,Eldense,4-4-2,Fidel,147491,RM,titulaire,espn
+2026-12-21T19:07:33+00:00,401883300,esp.2,SP2,2026-12-21T19:30:00+00:00,RC Celta Fortuna,Eldense,Eldense,4-4-2,Roberto López,308145,CF-L,titulaire,espn
+2026-12-21T19:07:33+00:00,401883300,esp.2,SP2,2026-12-21T19:30:00+00:00,RC Celta Fortuna,Eldense,Eldense,4-4-2,Jorge Rastrojo,374618,CF-R,titulaire,espn
+2026-12-21T19:07:33+00:00,401883300,esp.2,SP2,2026-12-21T19:30:00+00:00,RC Celta Fortuna,Eldense,Eldense,4-4-2,Carlos Guirao,389266,M,remplacant,espn
+2026-12-21T19:07:33+00:00,401883300,esp.2,SP2,2026-12-21T19:30:00+00:00,RC Celta Fortuna,Eldense,Eldense,4-4-2,Javier Olaizola,11719,D,remplacant,espn
+2026-12-21T19:07:33+00:00,401883300,esp.2,SP2,2026-12-21T19:30:00+00:00,RC Celta Fortuna,Eldense,Eldense,4-4-2,Aingeru Olabarrieta,377833,F,remplacant,espn
+2026-12-21T19:07:33+00:00,401883300,esp.2,SP2,2026-12-21T19:30:00+00:00,RC Celta Fortuna,Eldense,Eldense,4-4-2,Dinis Rodrigues,407541,F,remplacant,espn
+2026-12-21T19:07:33+00:00,401883300,esp.2,SP2,2026-12-21T19:30:00+00:00,RC Celta Fortuna,Eldense,Eldense,4-4-2,Juan Palomares,331424,G,remplacant,espn
+2026-12-21T19:07:33+00:00,401883300,esp.2,SP2,2026-12-21T19:30:00+00:00,RC Celta Fortuna,Eldense,Eldense,4-4-2,Álex Serra,375724,D,remplacant,espn
+2026-12-21T19:07:33+00:00,401883300,esp.2,SP2,2026-12-21T19:30:00+00:00,RC Celta Fortuna,Eldense,Eldense,4-4-2,Julien Yanda,396893,D,remplacant,espn
+2026-12-21T19:07:33+00:00,401883300,esp.2,SP2,2026-12-21T19:30:00+00:00,RC Celta Fortuna,Eldense,Eldense,4-4-2,Borja Calvo,354252,M,remplacant,espn
+2026-12-21T19:07:33+00:00,401883300,esp.2,SP2,2026-12-21T19:30:00+00:00,RC Celta Fortuna,Eldense,Eldense,4-4-2,Juan Larios,325545,D,remplacant,espn
+2026-12-21T19:07:33+00:00,401883300,esp.2,SP2,2026-12-21T19:30:00+00:00,RC Celta Fortuna,Eldense,Eldense,4-4-2,Manuel Nieto,299935,F,remplacant,espn
+2026-12-21T19:07:33+00:00,401883300,esp.2,SP2,2026-12-21T19:30:00+00:00,RC Celta Fortuna,Eldense,Eldense,4-4-2,Waldo Rubio,269583,F,remplacant,espn
+2026-12-21T19:07:33+00:00,401883300,esp.2,SP2,2026-12-21T19:30:00+00:00,RC Celta Fortuna,Eldense,Eldense,4-4-2,Javier Martínez,278205,M,remplacant,espn
