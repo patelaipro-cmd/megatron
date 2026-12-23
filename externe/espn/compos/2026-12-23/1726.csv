@@ -1,0 +1,47 @@
+collecte_le,event_id,ligue,division,coup_envoi,domicile,exterieur,equipe,formation,joueur,joueur_id,poste,statut,source
+2026-12-23T17:26:21+00:00,401896717,gre.1,G1,2026-12-23T18:00:00+00:00,Olympiacos,AEK Athens,Olympiacos,4-2-3-1,Stefan Ortega,151855,G,titulaire,espn
+2026-12-23T17:26:21+00:00,401896717,gre.1,G1,2026-12-23T18:00:00+00:00,Olympiacos,AEK Athens,Olympiacos,4-2-3-1,Lorenzo Pirola,290069,CD-L,titulaire,espn
+2026-12-23T17:26:21+00:00,401896717,gre.1,G1,2026-12-23T18:00:00+00:00,Olympiacos,AEK Athens,Olympiacos,4-2-3-1,Panagiotis Retsos,233973,CD-R,titulaire,espn
+2026-12-23T17:26:21+00:00,401896717,gre.1,G1,2026-12-23T18:00:00+00:00,Olympiacos,AEK Athens,Olympiacos,4-2-3-1,Nayair Tiknizyan,266070,LB,titulaire,espn
+2026-12-23T17:26:21+00:00,401896717,gre.1,G1,2026-12-23T18:00:00+00:00,Olympiacos,AEK Athens,Olympiacos,4-2-3-1,Manolis Saliakas,202696,RB,titulaire,espn
+2026-12-23T17:26:21+00:00,401896717,gre.1,G1,2026-12-23T18:00:00+00:00,Olympiacos,AEK Athens,Olympiacos,4-2-3-1,Gustavo Sá,347406,AM,titulaire,espn
+2026-12-23T17:26:21+00:00,401896717,gre.1,G1,2026-12-23T18:00:00+00:00,Olympiacos,AEK Athens,Olympiacos,4-2-3-1,Remo Freuler,152600,LM,titulaire,espn
+2026-12-23T17:26:21+00:00,401896717,gre.1,G1,2026-12-23T18:00:00+00:00,Olympiacos,AEK Athens,Olympiacos,4-2-3-1,Santiago Hezze,290539,RM,titulaire,espn
+2026-12-23T17:26:21+00:00,401896717,gre.1,G1,2026-12-23T18:00:00+00:00,Olympiacos,AEK Athens,Olympiacos,4-2-3-1,Roman Yaremchuk,219543,F,titulaire,espn
+2026-12-23T17:26:21+00:00,401896717,gre.1,G1,2026-12-23T18:00:00+00:00,Olympiacos,AEK Athens,Olympiacos,4-2-3-1,Kostas Fortounis,160020,AM-L,titulaire,espn
+2026-12-23T17:26:21+00:00,401896717,gre.1,G1,2026-12-23T18:00:00+00:00,Olympiacos,AEK Athens,Olympiacos,4-2-3-1,Jota Silva,344692,AM-R,titulaire,espn
+2026-12-23T17:26:21+00:00,401896717,gre.1,G1,2026-12-23T18:00:00+00:00,Olympiacos,AEK Athens,Olympiacos,4-2-3-1,Marcus Holmgren Pedersen,129285,D,remplacant,espn
+2026-12-23T17:26:21+00:00,401896717,gre.1,G1,2026-12-23T18:00:00+00:00,Olympiacos,AEK Athens,Olympiacos,4-2-3-1,Joel Roca,333232,M,remplacant,espn
+2026-12-23T17:26:21+00:00,401896717,gre.1,G1,2026-12-23T18:00:00+00:00,Olympiacos,AEK Athens,Olympiacos,4-2-3-1,David Carmo,236301,D,remplacant,espn
+2026-12-23T17:26:21+00:00,401896717,gre.1,G1,2026-12-23T18:00:00+00:00,Olympiacos,AEK Athens,Olympiacos,4-2-3-1,Gelson Martins,215319,M,remplacant,espn
+2026-12-23T17:26:21+00:00,401896717,gre.1,G1,2026-12-23T18:00:00+00:00,Olympiacos,AEK Athens,Olympiacos,4-2-3-1,Lorenzo Scipioni,340198,M,remplacant,espn
+2026-12-23T17:26:21+00:00,401896717,gre.1,G1,2026-12-23T18:00:00+00:00,Olympiacos,AEK Athens,Olympiacos,4-2-3-1,Armando González,376110,F,remplacant,espn
+2026-12-23T17:26:21+00:00,401896717,gre.1,G1,2026-12-23T18:00:00+00:00,Olympiacos,AEK Athens,Olympiacos,4-2-3-1,Bruno Onyemaechi,347628,D,remplacant,espn
+2026-12-23T17:26:21+00:00,401896717,gre.1,G1,2026-12-23T18:00:00+00:00,Olympiacos,AEK Athens,Olympiacos,4-2-3-1,Marius Mouandilmadji,276831,F,remplacant,espn
+2026-12-23T17:26:21+00:00,401896717,gre.1,G1,2026-12-23T18:00:00+00:00,Olympiacos,AEK Athens,Olympiacos,4-2-3-1,Leon Bailey,224809,F,remplacant,espn
+2026-12-23T17:26:21+00:00,401896717,gre.1,G1,2026-12-23T18:00:00+00:00,Olympiacos,AEK Athens,Olympiacos,4-2-3-1,Christos Filis,3102535,M,remplacant,espn
+2026-12-23T17:26:21+00:00,401896717,gre.1,G1,2026-12-23T18:00:00+00:00,Olympiacos,AEK Athens,Olympiacos,4-2-3-1,Balsa Popovic,379510,G,remplacant,espn
+2026-12-23T17:26:21+00:00,401896717,gre.1,G1,2026-12-23T18:00:00+00:00,Olympiacos,AEK Athens,Olympiacos,4-2-3-1,Zinedin Smajlovic,365771,D,remplacant,espn
+2026-12-23T17:26:21+00:00,401896717,gre.1,G1,2026-12-23T18:00:00+00:00,Olympiacos,AEK Athens,AEK Athens,4-4-2,Thomas Strakosha,180047,G,titulaire,espn
+2026-12-23T17:26:21+00:00,401896717,gre.1,G1,2026-12-23T18:00:00+00:00,Olympiacos,AEK Athens,AEK Athens,4-4-2,Filipe Relvas,324593,CD-L,titulaire,espn
+2026-12-23T17:26:21+00:00,401896717,gre.1,G1,2026-12-23T18:00:00+00:00,Olympiacos,AEK Athens,AEK Athens,4-4-2,Harold Moukoudi,218951,CD-R,titulaire,espn
+2026-12-23T17:26:21+00:00,401896717,gre.1,G1,2026-12-23T18:00:00+00:00,Olympiacos,AEK Athens,AEK Athens,4-4-2,Stavros Pilios,285427,LB,titulaire,espn
+2026-12-23T17:26:21+00:00,401896717,gre.1,G1,2026-12-23T18:00:00+00:00,Olympiacos,AEK Athens,AEK Athens,4-4-2,Lazaros Rota,302487,RB,titulaire,espn
+2026-12-23T17:26:21+00:00,401896717,gre.1,G1,2026-12-23T18:00:00+00:00,Olympiacos,AEK Athens,AEK Athens,4-4-2,Razvan Marin,239738,CM-L,titulaire,espn
+2026-12-23T17:26:21+00:00,401896717,gre.1,G1,2026-12-23T18:00:00+00:00,Olympiacos,AEK Athens,AEK Athens,4-4-2,Milán Vitális,364626,CM-R,titulaire,espn
+2026-12-23T17:26:21+00:00,401896717,gre.1,G1,2026-12-23T18:00:00+00:00,Olympiacos,AEK Athens,AEK Athens,4-4-2,Mijat Gacinovic,192943,LM,titulaire,espn
+2026-12-23T17:26:21+00:00,401896717,gre.1,G1,2026-12-23T18:00:00+00:00,Olympiacos,AEK Athens,AEK Athens,4-4-2,Aboubakary Koita,260026,RM,titulaire,espn
+2026-12-23T17:26:21+00:00,401896717,gre.1,G1,2026-12-23T18:00:00+00:00,Olympiacos,AEK Athens,AEK Athens,4-4-2,Luka Jovic,221332,CF-L,titulaire,espn
+2026-12-23T17:26:21+00:00,401896717,gre.1,G1,2026-12-23T18:00:00+00:00,Olympiacos,AEK Athens,AEK Athens,4-4-2,Zini,297754,CF-R,titulaire,espn
+2026-12-23T17:26:21+00:00,401896717,gre.1,G1,2026-12-23T18:00:00+00:00,Olympiacos,AEK Athens,AEK Athens,4-4-2,Charalampos Lykogiannis,170670,D,remplacant,espn
+2026-12-23T17:26:21+00:00,401896717,gre.1,G1,2026-12-23T18:00:00+00:00,Olympiacos,AEK Athens,AEK Athens,4-4-2,Christos Alexiou,387831,D,remplacant,espn
+2026-12-23T17:26:21+00:00,401896717,gre.1,G1,2026-12-23T18:00:00+00:00,Olympiacos,AEK Athens,AEK Athens,4-4-2,Dereck Kutesa,238490,M,remplacant,espn
+2026-12-23T17:26:21+00:00,401896717,gre.1,G1,2026-12-23T18:00:00+00:00,Olympiacos,AEK Athens,AEK Athens,4-4-2,Argyris Argyriou,3137951,F,remplacant,espn
+2026-12-23T17:26:21+00:00,401896717,gre.1,G1,2026-12-23T18:00:00+00:00,Olympiacos,AEK Athens,AEK Athens,4-4-2,Martin Georgiev,391467,D,remplacant,espn
+2026-12-23T17:26:21+00:00,401896717,gre.1,G1,2026-12-23T18:00:00+00:00,Olympiacos,AEK Athens,AEK Athens,4-4-2,Lovro Majer,237549,M,remplacant,espn
+2026-12-23T17:26:21+00:00,401896717,gre.1,G1,2026-12-23T18:00:00+00:00,Olympiacos,AEK Athens,AEK Athens,4-4-2,Dimitrios Kaloskamis,366062,M,remplacant,espn
+2026-12-23T17:26:21+00:00,401896717,gre.1,G1,2026-12-23T18:00:00+00:00,Olympiacos,AEK Athens,AEK Athens,4-4-2,Alberto Brignoli,175264,G,remplacant,espn
+2026-12-23T17:26:21+00:00,401896717,gre.1,G1,2026-12-23T18:00:00+00:00,Olympiacos,AEK Athens,AEK Athens,4-4-2,João Mário,169402,M,remplacant,espn
+2026-12-23T17:26:21+00:00,401896717,gre.1,G1,2026-12-23T18:00:00+00:00,Olympiacos,AEK Athens,AEK Athens,4-4-2,Domagoj Vida,148110,D,remplacant,espn
+2026-12-23T17:26:21+00:00,401896717,gre.1,G1,2026-12-23T18:00:00+00:00,Olympiacos,AEK Athens,AEK Athens,4-4-2,Barnabás Varga,246666,F,remplacant,espn
+2026-12-23T17:26:21+00:00,401896717,gre.1,G1,2026-12-23T18:00:00+00:00,Olympiacos,AEK Athens,AEK Athens,4-4-2,Kaan Kairinen,235669,M,remplacant,espn
