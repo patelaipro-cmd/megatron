@@ -1,8 +1,8 @@
 {
  "apifootball": {
   "compos_faites": [],
-  "jour": "2026-12-25",
-  "requetes": 4
+  "jour": "2026-12-26",
+  "requetes": 1
  },
  "apifootball/blessures": {
   "empreinte": "a677ffdd6e78a961bd06a79411769ae0e4643107ed0c7c634f08027da1ac3ce2",
@@ -215,7 +215,7 @@
    "401883300",
    "401896717"
   ],
-  "jour": "2026-12-25"
+  "jour": "2026-12-26"
  },
  "espn/compos": {
   "empreinte": "d834ab04aa06532fb94d811cd218cda1192ed47c0fa48d4e94ed53bfaa5feb08",
