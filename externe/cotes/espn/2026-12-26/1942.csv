@@ -1,0 +1,2 @@
+collecte_le,source,bookmaker,type_ligne,division,coup_envoi,domicile,exterieur,evenement_id,cote_H,cote_D,cote_A,minutes_avant,horizon,url,sha256_brut,marche
+2026-12-26T19:42:00+00:00,espn,DraftKings,courante,E0,2026-12-26T20:00+00:00,Newcastle United,Manchester City,401878732,3.65,3.75,1.9524,18.0,T-5,https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261226,446e7ce653e426136b5b241928e3177c14b17d536a6e8b92929ded08ac6844aa,1X2
