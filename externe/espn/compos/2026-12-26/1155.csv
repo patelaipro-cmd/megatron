@@ -1,0 +1,159 @@
+collecte_le,event_id,ligue,division,coup_envoi,domicile,exterieur,equipe,formation,joueur,joueur_id,poste,statut,source
+2026-12-26T11:55:53+00:00,401878737,eng.1,E0,2026-12-26T12:30:00+00:00,Aston Villa,Leeds United,Aston Villa,4-2-3-1,Zion Suzuki,265958,G,titulaire,espn
+2026-12-26T11:55:53+00:00,401878737,eng.1,E0,2026-12-26T12:30:00+00:00,Aston Villa,Leeds United,Aston Villa,4-2-3-1,Ian Maatsen,281125,D,titulaire,espn
+2026-12-26T11:55:53+00:00,401878737,eng.1,E0,2026-12-26T12:30:00+00:00,Aston Villa,Leeds United,Aston Villa,4-2-3-1,Matty Cash,234698,D,titulaire,espn
+2026-12-26T11:55:53+00:00,401878737,eng.1,E0,2026-12-26T12:30:00+00:00,Aston Villa,Leeds United,Aston Villa,4-2-3-1,Taylor Harwood-Bellis,281121,D,titulaire,espn
+2026-12-26T11:55:53+00:00,401878737,eng.1,E0,2026-12-26T12:30:00+00:00,Aston Villa,Leeds United,Aston Villa,4-2-3-1,Tyrone Mings,181312,D,titulaire,espn
+2026-12-26T11:55:53+00:00,401878737,eng.1,E0,2026-12-26T12:30:00+00:00,Aston Villa,Leeds United,Aston Villa,4-2-3-1,Emiliano Buendía,214375,M,titulaire,espn
+2026-12-26T11:55:53+00:00,401878737,eng.1,E0,2026-12-26T12:30:00+00:00,Aston Villa,Leeds United,Aston Villa,4-2-3-1,Johan Manzambi,386992,M,titulaire,espn
+2026-12-26T11:55:53+00:00,401878737,eng.1,E0,2026-12-26T12:30:00+00:00,Aston Villa,Leeds United,Aston Villa,4-2-3-1,Boubacar Kamara,250936,M,titulaire,espn
+2026-12-26T11:55:53+00:00,401878737,eng.1,E0,2026-12-26T12:30:00+00:00,Aston Villa,Leeds United,Aston Villa,4-2-3-1,John McGinn,162843,M,titulaire,espn
+2026-12-26T11:55:53+00:00,401878737,eng.1,E0,2026-12-26T12:30:00+00:00,Aston Villa,Leeds United,Aston Villa,4-2-3-1,Ross Barkley,152469,M,titulaire,espn
+2026-12-26T11:55:53+00:00,401878737,eng.1,E0,2026-12-26T12:30:00+00:00,Aston Villa,Leeds United,Aston Villa,4-2-3-1,Nicolas Jackson,308524,F,titulaire,espn
+2026-12-26T11:55:53+00:00,401878737,eng.1,E0,2026-12-26T12:30:00+00:00,Aston Villa,Leeds United,Aston Villa,4-2-3-1,George Hemmings,366248,M,remplacant,espn
+2026-12-26T11:55:53+00:00,401878737,eng.1,E0,2026-12-26T12:30:00+00:00,Aston Villa,Leeds United,Aston Villa,4-2-3-1,Brian Madjo,401451,F,remplacant,espn
+2026-12-26T11:55:53+00:00,401878737,eng.1,E0,2026-12-26T12:30:00+00:00,Aston Villa,Leeds United,Aston Villa,4-2-3-1,Aaron Wan-Bissaka,250945,D,remplacant,espn
+2026-12-26T11:55:53+00:00,401878737,eng.1,E0,2026-12-26T12:30:00+00:00,Aston Villa,Leeds United,Aston Villa,4-2-3-1,Marco Bizot,132233,G,remplacant,espn
+2026-12-26T11:55:53+00:00,401878737,eng.1,E0,2026-12-26T12:30:00+00:00,Aston Villa,Leeds United,Aston Villa,4-2-3-1,Pau Torres,251100,D,remplacant,espn
+2026-12-26T11:55:53+00:00,401878737,eng.1,E0,2026-12-26T12:30:00+00:00,Aston Villa,Leeds United,Aston Villa,4-2-3-1,Lamare Bogarde,310607,M,remplacant,espn
+2026-12-26T11:55:53+00:00,401878737,eng.1,E0,2026-12-26T12:30:00+00:00,Aston Villa,Leeds United,Aston Villa,4-2-3-1,Modou Cissé,392682,D,remplacant,espn
+2026-12-26T11:55:53+00:00,401878737,eng.1,E0,2026-12-26T12:30:00+00:00,Aston Villa,Leeds United,Aston Villa,4-2-3-1,Matteo Ruggeri,297229,D,remplacant,espn
+2026-12-26T11:55:53+00:00,401878737,eng.1,E0,2026-12-26T12:30:00+00:00,Aston Villa,Leeds United,Aston Villa,4-2-3-1,Ibrahim Mbaye,388522,F,remplacant,espn
+2026-12-26T11:55:53+00:00,401878737,eng.1,E0,2026-12-26T12:30:00+00:00,Aston Villa,Leeds United,Leeds United,3-4-2-1,James Trafford,307118,G,titulaire,espn
+2026-12-26T11:55:53+00:00,401878737,eng.1,E0,2026-12-26T12:30:00+00:00,Aston Villa,Leeds United,Leeds United,3-4-2-1,Nico Elvedi,212237,D,titulaire,espn
+2026-12-26T11:55:53+00:00,401878737,eng.1,E0,2026-12-26T12:30:00+00:00,Aston Villa,Leeds United,Leeds United,3-4-2-1,Tarik Muharemovic,318390,D,titulaire,espn
+2026-12-26T11:55:53+00:00,401878737,eng.1,E0,2026-12-26T12:30:00+00:00,Aston Villa,Leeds United,Leeds United,3-4-2-1,James Justin,231863,D,titulaire,espn
+2026-12-26T11:55:53+00:00,401878737,eng.1,E0,2026-12-26T12:30:00+00:00,Aston Villa,Leeds United,Leeds United,3-4-2-1,Harry Wilson,194801,M,titulaire,espn
+2026-12-26T11:55:53+00:00,401878737,eng.1,E0,2026-12-26T12:30:00+00:00,Aston Villa,Leeds United,Leeds United,3-4-2-1,Ilia Gruev,30116,M,titulaire,espn
+2026-12-26T11:55:53+00:00,401878737,eng.1,E0,2026-12-26T12:30:00+00:00,Aston Villa,Leeds United,Leeds United,3-4-2-1,Ao Tanaka,253173,M,titulaire,espn
+2026-12-26T11:55:53+00:00,401878737,eng.1,E0,2026-12-26T12:30:00+00:00,Aston Villa,Leeds United,Leeds United,3-4-2-1,Sean Longstaff,251658,M,titulaire,espn
+2026-12-26T11:55:53+00:00,401878737,eng.1,E0,2026-12-26T12:30:00+00:00,Aston Villa,Leeds United,Leeds United,3-4-2-1,Jayden Bogle,243408,M,titulaire,espn
+2026-12-26T11:55:53+00:00,401878737,eng.1,E0,2026-12-26T12:30:00+00:00,Aston Villa,Leeds United,Leeds United,3-4-2-1,Melvin Bard,265923,M,titulaire,espn
+2026-12-26T11:55:53+00:00,401878737,eng.1,E0,2026-12-26T12:30:00+00:00,Aston Villa,Leeds United,Leeds United,3-4-2-1,Dominic Calvert-Lewin,197717,F,titulaire,espn
+2026-12-26T11:55:53+00:00,401878737,eng.1,E0,2026-12-26T12:30:00+00:00,Aston Villa,Leeds United,Leeds United,3-4-2-1,Daniel James,203072,F,remplacant,espn
+2026-12-26T11:55:53+00:00,401878737,eng.1,E0,2026-12-26T12:30:00+00:00,Aston Villa,Leeds United,Leeds United,3-4-2-1,Callum Mills,409924,M,remplacant,espn
+2026-12-26T11:55:53+00:00,401878737,eng.1,E0,2026-12-26T12:30:00+00:00,Aston Villa,Leeds United,Leeds United,3-4-2-1,Michael Zetterer,184550,G,remplacant,espn
+2026-12-26T11:55:53+00:00,401878737,eng.1,E0,2026-12-26T12:30:00+00:00,Aston Villa,Leeds United,Leeds United,3-4-2-1,Jaka Bijol,274649,D,remplacant,espn
+2026-12-26T11:55:53+00:00,401878737,eng.1,E0,2026-12-26T12:30:00+00:00,Aston Villa,Leeds United,Leeds United,3-4-2-1,Lukas Nmecha,258956,F,remplacant,espn
+2026-12-26T11:55:53+00:00,401878737,eng.1,E0,2026-12-26T12:30:00+00:00,Aston Villa,Leeds United,Leeds United,3-4-2-1,Joe Rodon,232325,D,remplacant,espn
+2026-12-26T11:55:53+00:00,401878737,eng.1,E0,2026-12-26T12:30:00+00:00,Aston Villa,Leeds United,Leeds United,3-4-2-1,Alfie Cresswell,408489,M,remplacant,espn
+2026-12-26T11:55:53+00:00,401878737,eng.1,E0,2026-12-26T12:30:00+00:00,Aston Villa,Leeds United,Leeds United,3-4-2-1,Jean-Mattéo Bahoya,346662,F,remplacant,espn
+2026-12-26T11:55:53+00:00,401878737,eng.1,E0,2026-12-26T12:30:00+00:00,Aston Villa,Leeds United,Leeds United,3-4-2-1,Noah Okafor,270641,F,remplacant,espn
+2026-12-26T11:55:53+00:00,401880075,eng.2,E1,2026-12-26T12:30:00+00:00,Bolton Wanderers,Burnley,Bolton Wanderers,4-2-3-1,Gavin Bazunu,275735,G,titulaire,espn
+2026-12-26T11:55:53+00:00,401880075,eng.2,E1,2026-12-26T12:30:00+00:00,Bolton Wanderers,Burnley,Bolton Wanderers,4-2-3-1,Lewis Brunt,294311,CD-L,titulaire,espn
+2026-12-26T11:55:53+00:00,401880075,eng.2,E1,2026-12-26T12:30:00+00:00,Bolton Wanderers,Burnley,Bolton Wanderers,4-2-3-1,Eoin Toal,260007,CD-R,titulaire,espn
+2026-12-26T11:55:53+00:00,401880075,eng.2,E1,2026-12-26T12:30:00+00:00,Bolton Wanderers,Burnley,Bolton Wanderers,4-2-3-1,Max Conway,308549,LB,titulaire,espn
+2026-12-26T11:55:53+00:00,401880075,eng.2,E1,2026-12-26T12:30:00+00:00,Bolton Wanderers,Burnley,Bolton Wanderers,4-2-3-1,Christian Forino Joseph,326207,RB,titulaire,espn
+2026-12-26T11:55:53+00:00,401880075,eng.2,E1,2026-12-26T12:30:00+00:00,Bolton Wanderers,Burnley,Bolton Wanderers,4-2-3-1,Ruben Rodrigues,12669,AM,titulaire,espn
+2026-12-26T11:55:53+00:00,401880075,eng.2,E1,2026-12-26T12:30:00+00:00,Bolton Wanderers,Burnley,Bolton Wanderers,4-2-3-1,Josh Sheehan,187177,LM,titulaire,espn
+2026-12-26T11:55:53+00:00,401880075,eng.2,E1,2026-12-26T12:30:00+00:00,Bolton Wanderers,Burnley,Bolton Wanderers,4-2-3-1,Xavier Simons,296411,RM,titulaire,espn
+2026-12-26T11:55:53+00:00,401880075,eng.2,E1,2026-12-26T12:30:00+00:00,Bolton Wanderers,Burnley,Bolton Wanderers,4-2-3-1,Ryan Hardie,190576,F,titulaire,espn
+2026-12-26T11:55:53+00:00,401880075,eng.2,E1,2026-12-26T12:30:00+00:00,Bolton Wanderers,Burnley,Bolton Wanderers,4-2-3-1,Samuel Iling-Junior,341273,AM-L,titulaire,espn
+2026-12-26T11:55:53+00:00,401880075,eng.2,E1,2026-12-26T12:30:00+00:00,Bolton Wanderers,Burnley,Bolton Wanderers,4-2-3-1,Luca Stephenson,326228,AM-R,titulaire,espn
+2026-12-26T11:55:53+00:00,401880075,eng.2,E1,2026-12-26T12:30:00+00:00,Bolton Wanderers,Burnley,Bolton Wanderers,4-2-3-1,Ethan Erhahon,259884,M,remplacant,espn
+2026-12-26T11:55:53+00:00,401880075,eng.2,E1,2026-12-26T12:30:00+00:00,Bolton Wanderers,Burnley,Bolton Wanderers,4-2-3-1,Thierry Gale,272245,F,remplacant,espn
+2026-12-26T11:55:53+00:00,401880075,eng.2,E1,2026-12-26T12:30:00+00:00,Bolton Wanderers,Burnley,Bolton Wanderers,4-2-3-1,Atsuki Ito,304028,M,remplacant,espn
+2026-12-26T11:55:53+00:00,401880075,eng.2,E1,2026-12-26T12:30:00+00:00,Bolton Wanderers,Burnley,Bolton Wanderers,4-2-3-1,Kyliane Dong,346835,F,remplacant,espn
+2026-12-26T11:55:53+00:00,401880075,eng.2,E1,2026-12-26T12:30:00+00:00,Bolton Wanderers,Burnley,Bolton Wanderers,4-2-3-1,Ben Davies,219599,D,remplacant,espn
+2026-12-26T11:55:53+00:00,401880075,eng.2,E1,2026-12-26T12:30:00+00:00,Bolton Wanderers,Burnley,Bolton Wanderers,4-2-3-1,Jayden Nelson,280612,F,remplacant,espn
+2026-12-26T11:55:53+00:00,401880075,eng.2,E1,2026-12-26T12:30:00+00:00,Bolton Wanderers,Burnley,Bolton Wanderers,4-2-3-1,Max Lott,409157,F,remplacant,espn
+2026-12-26T11:55:53+00:00,401880075,eng.2,E1,2026-12-26T12:30:00+00:00,Bolton Wanderers,Burnley,Bolton Wanderers,4-2-3-1,Jack Bonham,169041,G,remplacant,espn
+2026-12-26T11:55:53+00:00,401880075,eng.2,E1,2026-12-26T12:30:00+00:00,Bolton Wanderers,Burnley,Bolton Wanderers,4-2-3-1,Thelonius Bair,255625,F,remplacant,espn
+2026-12-26T11:55:53+00:00,401880075,eng.2,E1,2026-12-26T12:30:00+00:00,Bolton Wanderers,Burnley,Burnley,4-2-3-1,Max Weiß,329987,G,titulaire,espn
+2026-12-26T11:55:53+00:00,401880075,eng.2,E1,2026-12-26T12:30:00+00:00,Bolton Wanderers,Burnley,Burnley,4-2-3-1,Igor Julio,234143,CD-L,titulaire,espn
+2026-12-26T11:55:53+00:00,401880075,eng.2,E1,2026-12-26T12:30:00+00:00,Bolton Wanderers,Burnley,Burnley,4-2-3-1,Anel Ahmedhodzic,245857,CD-R,titulaire,espn
+2026-12-26T11:55:53+00:00,401880075,eng.2,E1,2026-12-26T12:30:00+00:00,Bolton Wanderers,Burnley,Burnley,4-2-3-1,Connor Roberts,177110,LB,titulaire,espn
+2026-12-26T11:55:53+00:00,401880075,eng.2,E1,2026-12-26T12:30:00+00:00,Bolton Wanderers,Burnley,Burnley,4-2-3-1,Oliver Sonne,322642,RB,titulaire,espn
+2026-12-26T11:55:53+00:00,401880075,eng.2,E1,2026-12-26T12:30:00+00:00,Bolton Wanderers,Burnley,Burnley,4-2-3-1,Josh Cullen,207146,AM,titulaire,espn
+2026-12-26T11:55:53+00:00,401880075,eng.2,E1,2026-12-26T12:30:00+00:00,Bolton Wanderers,Burnley,Burnley,4-2-3-1,Max Alleyne,347046,LM,titulaire,espn
+2026-12-26T11:55:53+00:00,401880075,eng.2,E1,2026-12-26T12:30:00+00:00,Bolton Wanderers,Burnley,Burnley,4-2-3-1,Ugo Raghouber,333319,RM,titulaire,espn
+2026-12-26T11:55:53+00:00,401880075,eng.2,E1,2026-12-26T12:30:00+00:00,Bolton Wanderers,Burnley,Burnley,4-2-3-1,Jamie Vardy,165648,F,titulaire,espn
+2026-12-26T11:55:53+00:00,401880075,eng.2,E1,2026-12-26T12:30:00+00:00,Bolton Wanderers,Burnley,Burnley,4-2-3-1,Jaydon Banel,333619,AM-L,titulaire,espn
+2026-12-26T11:55:53+00:00,401880075,eng.2,E1,2026-12-26T12:30:00+00:00,Bolton Wanderers,Burnley,Burnley,4-2-3-1,Largie Ramazani,291435,AM-R,titulaire,espn
+2026-12-26T11:55:53+00:00,401880075,eng.2,E1,2026-12-26T12:30:00+00:00,Bolton Wanderers,Burnley,Burnley,4-2-3-1,Aaron Ramsey,332046,M,remplacant,espn
+2026-12-26T11:55:53+00:00,401880075,eng.2,E1,2026-12-26T12:30:00+00:00,Bolton Wanderers,Burnley,Burnley,4-2-3-1,Grégoire Coudert,260239,G,remplacant,espn
+2026-12-26T11:55:53+00:00,401880075,eng.2,E1,2026-12-26T12:30:00+00:00,Bolton Wanderers,Burnley,Burnley,4-2-3-1,Delfim Betuela Luwawu,5334128,M,remplacant,espn
+2026-12-26T11:55:53+00:00,401880075,eng.2,E1,2026-12-26T12:30:00+00:00,Bolton Wanderers,Burnley,Burnley,4-2-3-1,Lluc Castell,371566,F,remplacant,espn
+2026-12-26T11:55:53+00:00,401880075,eng.2,E1,2026-12-26T12:30:00+00:00,Bolton Wanderers,Burnley,Burnley,4-2-3-1,Murray Campbell,347290,D,remplacant,espn
+2026-12-26T11:55:53+00:00,401880075,eng.2,E1,2026-12-26T12:30:00+00:00,Bolton Wanderers,Burnley,Burnley,4-2-3-1,Andreas Hountondji,317322,F,remplacant,espn
+2026-12-26T11:55:53+00:00,401880075,eng.2,E1,2026-12-26T12:30:00+00:00,Bolton Wanderers,Burnley,Burnley,4-2-3-1,Dastan Satpaev,402242,F,remplacant,espn
+2026-12-26T11:55:53+00:00,401880075,eng.2,E1,2026-12-26T12:30:00+00:00,Bolton Wanderers,Burnley,Burnley,4-2-3-1,Josh Laurent,190936,M,remplacant,espn
+2026-12-26T11:55:53+00:00,401880075,eng.2,E1,2026-12-26T12:30:00+00:00,Bolton Wanderers,Burnley,Burnley,4-2-3-1,Enock Agyei,299600,F,remplacant,espn
+2026-12-26T11:55:53+00:00,401879681,eng.2,E1,2026-12-26T12:30:00+00:00,Sheffield United,Middlesbrough,Sheffield United,4-4-2,Jairo Riedewald,195599,M,remplacant,espn
+2026-12-26T11:55:53+00:00,401879681,eng.2,E1,2026-12-26T12:30:00+00:00,Sheffield United,Middlesbrough,Sheffield United,4-4-2,Oliver Arblaster,337083,M,titulaire,espn
+2026-12-26T11:55:53+00:00,401879681,eng.2,E1,2026-12-26T12:30:00+00:00,Sheffield United,Middlesbrough,Sheffield United,4-4-2,Ben Brereton Díaz,251701,F,titulaire,espn
+2026-12-26T11:55:53+00:00,401879681,eng.2,E1,2026-12-26T12:30:00+00:00,Sheffield United,Middlesbrough,Sheffield United,4-4-2,Patrick Bamford,167114,F,titulaire,espn
+2026-12-26T11:55:53+00:00,401879681,eng.2,E1,2026-12-26T12:30:00+00:00,Sheffield United,Middlesbrough,Sheffield United,4-4-2,Tommy Betts,414193,G,remplacant,espn
+2026-12-26T11:55:53+00:00,401879681,eng.2,E1,2026-12-26T12:30:00+00:00,Sheffield United,Middlesbrough,Sheffield United,4-4-2,Rhys Norrington-Davies,269276,D,titulaire,espn
+2026-12-26T11:55:53+00:00,401879681,eng.2,E1,2026-12-26T12:30:00+00:00,Sheffield United,Middlesbrough,Sheffield United,4-4-2,Hamza Choudhury,234320,M,titulaire,espn
+2026-12-26T11:55:53+00:00,401879681,eng.2,E1,2026-12-26T12:30:00+00:00,Sheffield United,Middlesbrough,Sheffield United,4-4-2,Joe Rothwell,215790,M,remplacant,espn
+2026-12-26T11:55:53+00:00,401879681,eng.2,E1,2026-12-26T12:30:00+00:00,Sheffield United,Middlesbrough,Sheffield United,4-4-2,Sydie Peck,354729,M,titulaire,espn
+2026-12-26T11:55:53+00:00,401879681,eng.2,E1,2026-12-26T12:30:00+00:00,Sheffield United,Middlesbrough,Sheffield United,4-4-2,Thomas Cannon,328023,F,remplacant,espn
+2026-12-26T11:55:53+00:00,401879681,eng.2,E1,2026-12-26T12:30:00+00:00,Sheffield United,Middlesbrough,Sheffield United,4-4-2,Mark McGuinness,290105,D,remplacant,espn
+2026-12-26T11:55:53+00:00,401879681,eng.2,E1,2026-12-26T12:30:00+00:00,Sheffield United,Middlesbrough,Sheffield United,4-4-2,Harrison Burrows,263132,D,titulaire,espn
+2026-12-26T11:55:53+00:00,401879681,eng.2,E1,2026-12-26T12:30:00+00:00,Sheffield United,Middlesbrough,Sheffield United,4-4-2,Adam Rhys Davies,45548,G,titulaire,espn
+2026-12-26T11:55:53+00:00,401879681,eng.2,E1,2026-12-26T12:30:00+00:00,Sheffield United,Middlesbrough,Sheffield United,4-4-2,Jordan Ayew,123518,F,titulaire,espn
+2026-12-26T11:55:53+00:00,401879681,eng.2,E1,2026-12-26T12:30:00+00:00,Sheffield United,Middlesbrough,Sheffield United,4-4-2,Romelle Donovan,357477,M,remplacant,espn
+2026-12-26T11:55:53+00:00,401879681,eng.2,E1,2026-12-26T12:30:00+00:00,Sheffield United,Middlesbrough,Sheffield United,4-4-2,Liam Kitching,269341,D,titulaire,espn
+2026-12-26T11:55:53+00:00,401879681,eng.2,E1,2026-12-26T12:30:00+00:00,Sheffield United,Middlesbrough,Sheffield United,4-4-2,Jamal Baptiste,298957,M,remplacant,espn
+2026-12-26T11:55:53+00:00,401879681,eng.2,E1,2026-12-26T12:30:00+00:00,Sheffield United,Middlesbrough,Sheffield United,4-4-2,Sam McCallum,280550,D,remplacant,espn
+2026-12-26T11:55:53+00:00,401879681,eng.2,E1,2026-12-26T12:30:00+00:00,Sheffield United,Middlesbrough,Sheffield United,4-4-2,Japhet Tanganga,256912,D,titulaire,espn
+2026-12-26T11:55:53+00:00,401879681,eng.2,E1,2026-12-26T12:30:00+00:00,Sheffield United,Middlesbrough,Sheffield United,4-4-2,Tyrese Campbell,227777,F,remplacant,espn
+2026-12-26T11:55:53+00:00,401879681,eng.2,E1,2026-12-26T12:30:00+00:00,Sheffield United,Middlesbrough,Middlesbrough,4-2-3-1,Radek Vítek,325556,G,titulaire,espn
+2026-12-26T11:55:53+00:00,401879681,eng.2,E1,2026-12-26T12:30:00+00:00,Sheffield United,Middlesbrough,Middlesbrough,4-2-3-1,Callum Brittain,232311,D,titulaire,espn
+2026-12-26T11:55:53+00:00,401879681,eng.2,E1,2026-12-26T12:30:00+00:00,Sheffield United,Middlesbrough,Middlesbrough,4-2-3-1,Neto Borges,272281,D,titulaire,espn
+2026-12-26T11:55:53+00:00,401879681,eng.2,E1,2026-12-26T12:30:00+00:00,Sheffield United,Middlesbrough,Middlesbrough,4-2-3-1,Ashley Phillips,273628,D,titulaire,espn
+2026-12-26T11:55:53+00:00,401879681,eng.2,E1,2026-12-26T12:30:00+00:00,Sheffield United,Middlesbrough,Middlesbrough,4-2-3-1,Adilson Malanda,312130,D,titulaire,espn
+2026-12-26T11:55:53+00:00,401879681,eng.2,E1,2026-12-26T12:30:00+00:00,Sheffield United,Middlesbrough,Middlesbrough,4-2-3-1,Jeremy Sarmiento,328013,M,titulaire,espn
+2026-12-26T11:55:53+00:00,401879681,eng.2,E1,2026-12-26T12:30:00+00:00,Sheffield United,Middlesbrough,Middlesbrough,4-2-3-1,Aidan Morris,293826,M,titulaire,espn
+2026-12-26T11:55:53+00:00,401879681,eng.2,E1,2026-12-26T12:30:00+00:00,Sheffield United,Middlesbrough,Middlesbrough,4-2-3-1,Amario Cozier-Duberry,327170,M,titulaire,espn
+2026-12-26T11:55:53+00:00,401879681,eng.2,E1,2026-12-26T12:30:00+00:00,Sheffield United,Middlesbrough,Middlesbrough,4-2-3-1,Tommy Conway,314791,M,titulaire,espn
+2026-12-26T11:55:53+00:00,401879681,eng.2,E1,2026-12-26T12:30:00+00:00,Sheffield United,Middlesbrough,Middlesbrough,4-2-3-1,Sebastian Berhalter,295771,M,titulaire,espn
+2026-12-26T11:55:53+00:00,401879681,eng.2,E1,2026-12-26T12:30:00+00:00,Sheffield United,Middlesbrough,Middlesbrough,4-2-3-1,Leo Castledine,347314,F,titulaire,espn
+2026-12-26T11:55:53+00:00,401879681,eng.2,E1,2026-12-26T12:30:00+00:00,Sheffield United,Middlesbrough,Middlesbrough,4-2-3-1,Kyle Joseph,306812,F,remplacant,espn
+2026-12-26T11:55:53+00:00,401879681,eng.2,E1,2026-12-26T12:30:00+00:00,Sheffield United,Middlesbrough,Middlesbrough,4-2-3-1,Sam Byram,223454,D,remplacant,espn
+2026-12-26T11:55:53+00:00,401879681,eng.2,E1,2026-12-26T12:30:00+00:00,Sheffield United,Middlesbrough,Middlesbrough,4-2-3-1,Luke Ayling,136380,D,remplacant,espn
+2026-12-26T11:55:53+00:00,401879681,eng.2,E1,2026-12-26T12:30:00+00:00,Sheffield United,Middlesbrough,Middlesbrough,4-2-3-1,Solomon Brynn,243685,G,remplacant,espn
+2026-12-26T11:55:53+00:00,401879681,eng.2,E1,2026-12-26T12:30:00+00:00,Sheffield United,Middlesbrough,Middlesbrough,4-2-3-1,Isaac Greenup,5335535,M,remplacant,espn
+2026-12-26T11:55:53+00:00,401879681,eng.2,E1,2026-12-26T12:30:00+00:00,Sheffield United,Middlesbrough,Middlesbrough,4-2-3-1,Alfie Jones,240589,F,remplacant,espn
+2026-12-26T11:55:53+00:00,401879681,eng.2,E1,2026-12-26T12:30:00+00:00,Sheffield United,Middlesbrough,Middlesbrough,4-2-3-1,Max Arfsten,359542,D,remplacant,espn
+2026-12-26T11:55:53+00:00,401879681,eng.2,E1,2026-12-26T12:30:00+00:00,Sheffield United,Middlesbrough,Middlesbrough,4-2-3-1,George Mccormick,388528,D,remplacant,espn
+2026-12-26T11:55:53+00:00,401878906,bel.1,B1,2026-12-26T12:30:00+00:00,Club Brugge,Royal Charleroi SC,Club Brugge,4-2-3-1,Yann Sommer,93197,G,titulaire,espn
+2026-12-26T11:55:53+00:00,401878906,bel.1,B1,2026-12-26T12:30:00+00:00,Club Brugge,Royal Charleroi SC,Club Brugge,4-2-3-1,Brandon Mechele,191222,CD-L,titulaire,espn
+2026-12-26T11:55:53+00:00,401878906,bel.1,B1,2026-12-26T12:30:00+00:00,Club Brugge,Royal Charleroi SC,Club Brugge,4-2-3-1,Lee Han-Beom,297788,CD-R,titulaire,espn
+2026-12-26T11:55:53+00:00,401878906,bel.1,B1,2026-12-26T12:30:00+00:00,Club Brugge,Royal Charleroi SC,Club Brugge,4-2-3-1,Joaquin Seys,363068,LB,titulaire,espn
+2026-12-26T11:55:53+00:00,401878906,bel.1,B1,2026-12-26T12:30:00+00:00,Club Brugge,Royal Charleroi SC,Club Brugge,4-2-3-1,Kyriani Sabbe,351373,RB,titulaire,espn
+2026-12-26T11:55:53+00:00,401878906,bel.1,B1,2026-12-26T12:30:00+00:00,Club Brugge,Royal Charleroi SC,Club Brugge,4-2-3-1,Cheveyo Tsawa,380662,AM,titulaire,espn
+2026-12-26T11:55:53+00:00,401878906,bel.1,B1,2026-12-26T12:30:00+00:00,Club Brugge,Royal Charleroi SC,Club Brugge,4-2-3-1,Hans Vanaken,193849,LM,titulaire,espn
+2026-12-26T11:55:53+00:00,401878906,bel.1,B1,2026-12-26T12:30:00+00:00,Club Brugge,Royal Charleroi SC,Club Brugge,4-2-3-1,Freddie Potts,310325,RM,titulaire,espn
+2026-12-26T11:55:53+00:00,401878906,bel.1,B1,2026-12-26T12:30:00+00:00,Club Brugge,Royal Charleroi SC,Club Brugge,4-2-3-1,Nicolo Tresoldi,335201,F,titulaire,espn
+2026-12-26T11:55:53+00:00,401878906,bel.1,B1,2026-12-26T12:30:00+00:00,Club Brugge,Royal Charleroi SC,Club Brugge,4-2-3-1,Jan Virgili,403592,AM-L,titulaire,espn
+2026-12-26T11:55:53+00:00,401878906,bel.1,B1,2026-12-26T12:30:00+00:00,Club Brugge,Royal Charleroi SC,Club Brugge,4-2-3-1,Carlos Forbs,78836,AM-R,titulaire,espn
+2026-12-26T11:55:53+00:00,401878906,bel.1,B1,2026-12-26T12:30:00+00:00,Club Brugge,Royal Charleroi SC,Club Brugge,4-2-3-1,Tian Nai Koren,417829,M,remplacant,espn
+2026-12-26T11:55:53+00:00,401878906,bel.1,B1,2026-12-26T12:30:00+00:00,Club Brugge,Royal Charleroi SC,Club Brugge,4-2-3-1,Matteo Dams,331153,D,remplacant,espn
+2026-12-26T11:55:53+00:00,401878906,bel.1,B1,2026-12-26T12:30:00+00:00,Club Brugge,Royal Charleroi SC,Club Brugge,4-2-3-1,Milan Robberechts,328745,F,remplacant,espn
+2026-12-26T11:55:53+00:00,401878906,bel.1,B1,2026-12-26T12:30:00+00:00,Club Brugge,Royal Charleroi SC,Club Brugge,4-2-3-1,Argus Driessche,371691,G,remplacant,espn
+2026-12-26T11:55:53+00:00,401878906,bel.1,B1,2026-12-26T12:30:00+00:00,Club Brugge,Royal Charleroi SC,Club Brugge,4-2-3-1,Jorne Spileers,351301,D,remplacant,espn
+2026-12-26T11:55:53+00:00,401878906,bel.1,B1,2026-12-26T12:30:00+00:00,Club Brugge,Royal Charleroi SC,Club Brugge,4-2-3-1,Romeo Vermant,360422,F,remplacant,espn
+2026-12-26T11:55:53+00:00,401878906,bel.1,B1,2026-12-26T12:30:00+00:00,Club Brugge,Royal Charleroi SC,Club Brugge,4-2-3-1,Felix Lemarechal,324419,M,remplacant,espn
+2026-12-26T11:55:53+00:00,401878906,bel.1,B1,2026-12-26T12:30:00+00:00,Club Brugge,Royal Charleroi SC,Club Brugge,4-2-3-1,Hugo Vetlesen,255261,M,remplacant,espn
+2026-12-26T11:55:53+00:00,401878906,bel.1,B1,2026-12-26T12:30:00+00:00,Club Brugge,Royal Charleroi SC,Royal Charleroi SC,4-2-3-1,Mohamed Koné,323997,G,titulaire,espn
+2026-12-26T11:55:53+00:00,401878906,bel.1,B1,2026-12-26T12:30:00+00:00,Club Brugge,Royal Charleroi SC,Royal Charleroi SC,4-2-3-1,Kevin Guiton,321999,D,titulaire,espn
+2026-12-26T11:55:53+00:00,401878906,bel.1,B1,2026-12-26T12:30:00+00:00,Club Brugge,Royal Charleroi SC,Royal Charleroi SC,4-2-3-1,Cheick Keita,207878,D,titulaire,espn
+2026-12-26T11:55:53+00:00,401878906,bel.1,B1,2026-12-26T12:30:00+00:00,Club Brugge,Royal Charleroi SC,Royal Charleroi SC,4-2-3-1,Aiham Ousou,286806,D,titulaire,espn
+2026-12-26T11:55:53+00:00,401878906,bel.1,B1,2026-12-26T12:30:00+00:00,Club Brugge,Royal Charleroi SC,Royal Charleroi SC,4-2-3-1,Triston Rowe,349075,D,titulaire,espn
+2026-12-26T11:55:53+00:00,401878906,bel.1,B1,2026-12-26T12:30:00+00:00,Club Brugge,Royal Charleroi SC,Royal Charleroi SC,4-2-3-1,Yassine Khalifi,363133,M,titulaire,espn
+2026-12-26T11:55:53+00:00,401878906,bel.1,B1,2026-12-26T12:30:00+00:00,Club Brugge,Royal Charleroi SC,Royal Charleroi SC,4-2-3-1,Amine Boukamir,381685,M,titulaire,espn
+2026-12-26T11:55:53+00:00,401878906,bel.1,B1,2026-12-26T12:30:00+00:00,Club Brugge,Royal Charleroi SC,Royal Charleroi SC,4-2-3-1,Freddy Mbemba,356916,M,titulaire,espn
+2026-12-26T11:55:53+00:00,401878906,bel.1,B1,2026-12-26T12:30:00+00:00,Club Brugge,Royal Charleroi SC,Royal Charleroi SC,4-2-3-1,Patrick Pflücke,206569,M,titulaire,espn
+2026-12-26T11:55:53+00:00,401878906,bel.1,B1,2026-12-26T12:30:00+00:00,Club Brugge,Royal Charleroi SC,Royal Charleroi SC,4-2-3-1,Jakob Romsaas,359500,M,titulaire,espn
+2026-12-26T11:55:53+00:00,401878906,bel.1,B1,2026-12-26T12:30:00+00:00,Club Brugge,Royal Charleroi SC,Royal Charleroi SC,4-2-3-1,Aurelien Scheidler,269252,F,titulaire,espn
+2026-12-26T11:55:53+00:00,401878906,bel.1,B1,2026-12-26T12:30:00+00:00,Club Brugge,Royal Charleroi SC,Royal Charleroi SC,4-2-3-1,Mory Kera,412291,M,remplacant,espn
+2026-12-26T11:55:53+00:00,401878906,bel.1,B1,2026-12-26T12:30:00+00:00,Club Brugge,Royal Charleroi SC,Royal Charleroi SC,4-2-3-1,Adama Bojang,362290,F,remplacant,espn
+2026-12-26T11:55:53+00:00,401878906,bel.1,B1,2026-12-26T12:30:00+00:00,Club Brugge,Royal Charleroi SC,Royal Charleroi SC,4-2-3-1,Antoine Bernier,276270,F,remplacant,espn
+2026-12-26T11:55:53+00:00,401878906,bel.1,B1,2026-12-26T12:30:00+00:00,Club Brugge,Royal Charleroi SC,Royal Charleroi SC,4-2-3-1,Massamba Sow,388157,D,remplacant,espn
+2026-12-26T11:55:53+00:00,401878906,bel.1,B1,2026-12-26T12:30:00+00:00,Club Brugge,Royal Charleroi SC,Royal Charleroi SC,4-2-3-1,Noah Solheid,346185,D,remplacant,espn
+2026-12-26T11:55:53+00:00,401878906,bel.1,B1,2026-12-26T12:30:00+00:00,Club Brugge,Royal Charleroi SC,Royal Charleroi SC,4-2-3-1,Isaac Cissé,204673,F,remplacant,espn
+2026-12-26T11:55:53+00:00,401878906,bel.1,B1,2026-12-26T12:30:00+00:00,Club Brugge,Royal Charleroi SC,Royal Charleroi SC,4-2-3-1,Martin Delavalée,345149,G,remplacant,espn
+2026-12-26T11:55:53+00:00,401878906,bel.1,B1,2026-12-26T12:30:00+00:00,Club Brugge,Royal Charleroi SC,Royal Charleroi SC,4-2-3-1,Antoine Colassin,301704,F,remplacant,espn
+2026-12-26T11:55:53+00:00,401878906,bel.1,B1,2026-12-26T12:30:00+00:00,Club Brugge,Royal Charleroi SC,Royal Charleroi SC,4-2-3-1,Gaku Nawata,371592,M,remplacant,espn
