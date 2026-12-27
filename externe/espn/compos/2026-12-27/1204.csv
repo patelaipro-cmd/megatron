@@ -1,0 +1,41 @@
+collecte_le,event_id,ligue,division,coup_envoi,domicile,exterieur,equipe,formation,joueur,joueur_id,poste,statut,source
+2026-12-27T12:04:33+00:00,401878901,bel.1,B1,2026-12-27T12:30:00+00:00,Anderlecht,Sint-Truidense,Anderlecht,4-4-2,Colin Coosemans,152749,G,titulaire,espn
+2026-12-27T12:04:33+00:00,401878901,bel.1,B1,2026-12-27T12:30:00+00:00,Anderlecht,Sint-Truidense,Anderlecht,4-4-2,Ali Maamar,395942,D,titulaire,espn
+2026-12-27T12:04:33+00:00,401878901,bel.1,B1,2026-12-27T12:30:00+00:00,Anderlecht,Sint-Truidense,Anderlecht,4-4-2,Léo Pétrot,231780,D,titulaire,espn
+2026-12-27T12:04:33+00:00,401878901,bel.1,B1,2026-12-27T12:30:00+00:00,Anderlecht,Sint-Truidense,Anderlecht,4-4-2,Ludwig Augustinsson,192475,D,titulaire,espn
+2026-12-27T12:04:33+00:00,401878901,bel.1,B1,2026-12-27T12:30:00+00:00,Anderlecht,Sint-Truidense,Anderlecht,4-4-2,Kaïs Houdoussi Barry,3116725,D,titulaire,espn
+2026-12-27T12:04:33+00:00,401878901,bel.1,B1,2026-12-27T12:30:00+00:00,Anderlecht,Sint-Truidense,Anderlecht,4-4-2,Thelo Aasgaard,307477,M,titulaire,espn
+2026-12-27T12:04:33+00:00,401878901,bel.1,B1,2026-12-27T12:30:00+00:00,Anderlecht,Sint-Truidense,Anderlecht,4-4-2,Lukás Ambros,351860,M,titulaire,espn
+2026-12-27T12:04:33+00:00,401878901,bel.1,B1,2026-12-27T12:30:00+00:00,Anderlecht,Sint-Truidense,Anderlecht,4-4-2,Marten Winkler,319271,M,titulaire,espn
+2026-12-27T12:04:33+00:00,401878901,bel.1,B1,2026-12-27T12:30:00+00:00,Anderlecht,Sint-Truidense,Anderlecht,4-4-2,Mario Stroeykens,312187,M,titulaire,espn
+2026-12-27T12:04:33+00:00,401878901,bel.1,B1,2026-12-27T12:30:00+00:00,Anderlecht,Sint-Truidense,Anderlecht,4-4-2,Mihajlo Cvetkovic,369978,F,titulaire,espn
+2026-12-27T12:04:33+00:00,401878901,bel.1,B1,2026-12-27T12:30:00+00:00,Anderlecht,Sint-Truidense,Anderlecht,4-4-2,Adriano Bertaccini,277376,F,titulaire,espn
+2026-12-27T12:04:33+00:00,401878901,bel.1,B1,2026-12-27T12:30:00+00:00,Anderlecht,Sint-Truidense,Anderlecht,4-4-2,Marco Kana,291360,M,remplacant,espn
+2026-12-27T12:04:33+00:00,401878901,bel.1,B1,2026-12-27T12:30:00+00:00,Anderlecht,Sint-Truidense,Anderlecht,4-4-2,Justin Heekeren,343985,G,remplacant,espn
+2026-12-27T12:04:33+00:00,401878901,bel.1,B1,2026-12-27T12:30:00+00:00,Anderlecht,Sint-Truidense,Anderlecht,4-4-2,Danylo Sikan,288490,F,remplacant,espn
+2026-12-27T12:04:33+00:00,401878901,bel.1,B1,2026-12-27T12:30:00+00:00,Anderlecht,Sint-Truidense,Anderlecht,4-4-2,Enric Llansana,287172,M,remplacant,espn
+2026-12-27T12:04:33+00:00,401878901,bel.1,B1,2026-12-27T12:30:00+00:00,Anderlecht,Sint-Truidense,Anderlecht,4-4-2,Killian Sardella,291359,D,remplacant,espn
+2026-12-27T12:04:33+00:00,401878901,bel.1,B1,2026-12-27T12:30:00+00:00,Anderlecht,Sint-Truidense,Anderlecht,4-4-2,Oleg Reabciuk,272239,D,remplacant,espn
+2026-12-27T12:04:33+00:00,401878901,bel.1,B1,2026-12-27T12:30:00+00:00,Anderlecht,Sint-Truidense,Anderlecht,4-4-2,Jayden Onia-Seke,410536,F,remplacant,espn
+2026-12-27T12:04:33+00:00,401878901,bel.1,B1,2026-12-27T12:30:00+00:00,Anderlecht,Sint-Truidense,Anderlecht,4-4-2,Oliver Antman,285974,F,remplacant,espn
+2026-12-27T12:04:33+00:00,401878901,bel.1,B1,2026-12-27T12:30:00+00:00,Anderlecht,Sint-Truidense,Anderlecht,4-4-2,Ilias Koutsoupias,307971,M,remplacant,espn
+2026-12-27T12:04:33+00:00,401878901,bel.1,B1,2026-12-27T12:30:00+00:00,Anderlecht,Sint-Truidense,Sint-Truidense,4-2-3-1,Leo Brian Kokubo,327161,G,titulaire,espn
+2026-12-27T12:04:33+00:00,401878901,bel.1,B1,2026-12-27T12:30:00+00:00,Anderlecht,Sint-Truidense,Sint-Truidense,4-2-3-1,Shogo Taniguchi,202728,D,titulaire,espn
+2026-12-27T12:04:33+00:00,401878901,bel.1,B1,2026-12-27T12:30:00+00:00,Anderlecht,Sint-Truidense,Sint-Truidense,4-2-3-1,Taiga Hata,297569,D,titulaire,espn
+2026-12-27T12:04:33+00:00,401878901,bel.1,B1,2026-12-27T12:30:00+00:00,Anderlecht,Sint-Truidense,Sint-Truidense,4-2-3-1,Visar Musliu,222063,D,titulaire,espn
+2026-12-27T12:04:33+00:00,401878901,bel.1,B1,2026-12-27T12:30:00+00:00,Anderlecht,Sint-Truidense,Sint-Truidense,4-2-3-1,Joederik Pupe,251089,D,titulaire,espn
+2026-12-27T12:04:33+00:00,401878901,bel.1,B1,2026-12-27T12:30:00+00:00,Anderlecht,Sint-Truidense,Sint-Truidense,4-2-3-1,Nelson Ishiwatari,336494,M,titulaire,espn
+2026-12-27T12:04:33+00:00,401878901,bel.1,B1,2026-12-27T12:30:00+00:00,Anderlecht,Sint-Truidense,Sint-Truidense,4-2-3-1,Nathanaël Mbuku,291750,M,titulaire,espn
+2026-12-27T12:04:33+00:00,401878901,bel.1,B1,2026-12-27T12:30:00+00:00,Anderlecht,Sint-Truidense,Sint-Truidense,4-2-3-1,Shion Shinkawa,417984,M,titulaire,espn
+2026-12-27T12:04:33+00:00,401878901,bel.1,B1,2026-12-27T12:30:00+00:00,Anderlecht,Sint-Truidense,Sint-Truidense,4-2-3-1,Ilias Sebaoui,330042,M,titulaire,espn
+2026-12-27T12:04:33+00:00,401878901,bel.1,B1,2026-12-27T12:30:00+00:00,Anderlecht,Sint-Truidense,Sint-Truidense,4-2-3-1,Abdoulage Sissako,241304,M,titulaire,espn
+2026-12-27T12:04:33+00:00,401878901,bel.1,B1,2026-12-27T12:30:00+00:00,Anderlecht,Sint-Truidense,Sint-Truidense,4-2-3-1,Kaito Matsuzawa,406998,F,titulaire,espn
+2026-12-27T12:04:33+00:00,401878901,bel.1,B1,2026-12-27T12:30:00+00:00,Anderlecht,Sint-Truidense,Sint-Truidense,4-2-3-1,Ryan Merlen,406299,M,remplacant,espn
+2026-12-27T12:04:33+00:00,401878901,bel.1,B1,2026-12-27T12:30:00+00:00,Anderlecht,Sint-Truidense,Sint-Truidense,4-2-3-1,Matt Lendfers,346680,G,remplacant,espn
+2026-12-27T12:04:33+00:00,401878901,bel.1,B1,2026-12-27T12:30:00+00:00,Anderlecht,Sint-Truidense,Sint-Truidense,4-2-3-1,Kota Takai,328492,D,remplacant,espn
+2026-12-27T12:04:33+00:00,401878901,bel.1,B1,2026-12-27T12:30:00+00:00,Anderlecht,Sint-Truidense,Sint-Truidense,4-2-3-1,Ben Achour Ilyes,372094,M,remplacant,espn
+2026-12-27T12:04:33+00:00,401878901,bel.1,B1,2026-12-27T12:30:00+00:00,Anderlecht,Sint-Truidense,Sint-Truidense,4-2-3-1,Robert-Jan Vanwesemael,363541,D,remplacant,espn
+2026-12-27T12:04:33+00:00,401878901,bel.1,B1,2026-12-27T12:30:00+00:00,Anderlecht,Sint-Truidense,Sint-Truidense,4-2-3-1,Ryotaro Araki,297239,M,remplacant,espn
+2026-12-27T12:04:33+00:00,401878901,bel.1,B1,2026-12-27T12:30:00+00:00,Anderlecht,Sint-Truidense,Sint-Truidense,4-2-3-1,Arbnor Muja,257897,F,remplacant,espn
+2026-12-27T12:04:33+00:00,401878901,bel.1,B1,2026-12-27T12:30:00+00:00,Anderlecht,Sint-Truidense,Sint-Truidense,4-2-3-1,Wolke Janssens,240551,D,remplacant,espn
+2026-12-27T12:04:33+00:00,401878901,bel.1,B1,2026-12-27T12:30:00+00:00,Anderlecht,Sint-Truidense,Sint-Truidense,4-2-3-1,Oumar Diouf,362670,F,remplacant,espn
