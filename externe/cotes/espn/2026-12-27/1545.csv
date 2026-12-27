@@ -1,0 +1,2 @@
+collecte_le,source,bookmaker,type_ligne,division,coup_envoi,domicile,exterieur,evenement_id,cote_H,cote_D,cote_A,minutes_avant,horizon,url,sha256_brut,marche
+2026-12-27T15:45:00+00:00,espn,DraftKings,courante,E0,2026-12-27T16:30+00:00,Manchester United,Nottingham Forest,401879195,2.0,3.7,3.65,45.0,T-60,https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261227,5fe558b5aad011edb442ea1f3a1f581adab0d55f29ad73e649533143cb3d5d72,1X2
