@@ -1,9 +1,9 @@
 {
- "execution_le": "2026-12-31T02:49:02+00:00",
+ "execution_le": "2026-12-31T11:10:30+00:00",
  "sources": {
   "fpl": {
    "lignes": 211,
-   "fichier": "fpl/2026-12-31/0249.csv",
+   "fichier": "fpl/2026-12-31/1110.csv",
    "statut": "ok"
   },
   "apifootball": {
