@@ -1,0 +1,3 @@
+collecte_le,source,bookmaker,type_ligne,division,coup_envoi,domicile,exterieur,evenement_id,cote_H,cote_D,cote_A,minutes_avant,horizon,url,sha256_brut,marche
+2026-12-31T18:08:00+00:00,espn,DraftKings,courante,E0,2027-01-01T20:00+00:00,Leeds United,Everton,401879182,1.8333,3.55,4.6,1552.0,hors_fenetre,https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20270101,336d92b71c9d793d10de254acdcc952e2f282b3ce0e0745143cd3a4d9d044ffe,1X2
+2026-12-31T18:08:00+00:00,espn,DraftKings,ouverture,E0,2027-01-01T20:00+00:00,Leeds United,Everton,401879182,1.8696,3.45,4.2,1552.0,ouverture,https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20270101,336d92b71c9d793d10de254acdcc952e2f282b3ce0e0745143cd3a4d9d044ffe,1X2
