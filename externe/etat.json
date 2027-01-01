@@ -2,7 +2,7 @@
  "apifootball": {
   "compos_faites": [],
   "jour": "2027-01-01",
-  "requetes": 4
+  "requetes": 5
  },
  "apifootball/blessures": {
   "empreinte": "a677ffdd6e78a961bd06a79411769ae0e4643107ed0c7c634f08027da1ac3ce2",
@@ -222,7 +222,7 @@
   "fichier": "espn/compos/2026-12-29/1854.csv"
  },
  "fpl": {
-  "empreinte": "b2645584cb1e1b5180f65857a8ef795fd3c3313a03bc06460d05e9ce3ebaf352",
-  "fichier": "fpl/2027-01-01/1732.csv"
+  "empreinte": "27058366e6704dda2093ac21e61091b46ca23533c63f03742a520e02eaa223d1",
+  "fichier": "fpl/2027-01-01/2347.csv"
  }
 }
