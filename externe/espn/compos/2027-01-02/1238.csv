@@ -1,0 +1,90 @@
+collecte_le,event_id,ligue,division,coup_envoi,domicile,exterieur,equipe,formation,joueur,joueur_id,poste,statut,source
+2027-01-02T12:38:00+00:00,401882750,esp.1,SP1,2027-01-02T13:00:00+00:00,Rayo Vallecano,Atlético Madrid,Rayo Vallecano,4-3-3,Emil Audero,207834,G,titulaire,espn
+2027-01-02T12:38:00+00:00,401882750,esp.1,SP1,2027-01-02T13:00:00+00:00,Rayo Vallecano,Atlético Madrid,Rayo Vallecano,4-3-3,Adrià Pedrosa,277292,D,titulaire,espn
+2027-01-02T12:38:00+00:00,401882750,esp.1,SP1,2027-01-02T13:00:00+00:00,Rayo Vallecano,Atlético Madrid,Rayo Vallecano,4-3-3,Marash Kumbulla,261403,D,titulaire,espn
+2027-01-02T12:38:00+00:00,401882750,esp.1,SP1,2027-01-02T13:00:00+00:00,Rayo Vallecano,Atlético Madrid,Rayo Vallecano,4-3-3,Pathé Ciss,294228,D,titulaire,espn
+2027-01-02T12:38:00+00:00,401882750,esp.1,SP1,2027-01-02T13:00:00+00:00,Rayo Vallecano,Atlético Madrid,Rayo Vallecano,4-3-3,Andrei Ratiu,287224,D,titulaire,espn
+2027-01-02T12:38:00+00:00,401882750,esp.1,SP1,2027-01-02T13:00:00+00:00,Rayo Vallecano,Atlético Madrid,Rayo Vallecano,4-3-3,Isi Palazón,264197,M,titulaire,espn
+2027-01-02T12:38:00+00:00,401882750,esp.1,SP1,2027-01-02T13:00:00+00:00,Rayo Vallecano,Atlético Madrid,Rayo Vallecano,4-3-3,Unai López,203711,M,titulaire,espn
+2027-01-02T12:38:00+00:00,401882750,esp.1,SP1,2027-01-02T13:00:00+00:00,Rayo Vallecano,Atlético Madrid,Rayo Vallecano,4-3-3,Óscar Valentín,264217,M,titulaire,espn
+2027-01-02T12:38:00+00:00,401882750,esp.1,SP1,2027-01-02T13:00:00+00:00,Rayo Vallecano,Atlético Madrid,Rayo Vallecano,4-3-3,Sergio Camello,276652,F,titulaire,espn
+2027-01-02T12:38:00+00:00,401882750,esp.1,SP1,2027-01-02T13:00:00+00:00,Rayo Vallecano,Atlético Madrid,Rayo Vallecano,4-3-3,Álvaro García,125200,F,titulaire,espn
+2027-01-02T12:38:00+00:00,401882750,esp.1,SP1,2027-01-02T13:00:00+00:00,Rayo Vallecano,Atlético Madrid,Rayo Vallecano,4-3-3,Jorge de Frutos,260740,F,titulaire,espn
+2027-01-02T12:38:00+00:00,401882750,esp.1,SP1,2027-01-02T13:00:00+00:00,Rayo Vallecano,Atlético Madrid,Rayo Vallecano,4-3-3,Giorgi Tsitaishvili,276067,F,remplacant,espn
+2027-01-02T12:38:00+00:00,401882750,esp.1,SP1,2027-01-02T13:00:00+00:00,Rayo Vallecano,Atlético Madrid,Rayo Vallecano,4-3-3,Mujaid Sadick,265996,D,remplacant,espn
+2027-01-02T12:38:00+00:00,401882750,esp.1,SP1,2027-01-02T13:00:00+00:00,Rayo Vallecano,Atlético Madrid,Rayo Vallecano,4-3-3,Florian Lejeune,140754,D,remplacant,espn
+2027-01-02T12:38:00+00:00,401882750,esp.1,SP1,2027-01-02T13:00:00+00:00,Rayo Vallecano,Atlético Madrid,Rayo Vallecano,4-3-3,Jozhua Vertrouwd,319231,D,remplacant,espn
+2027-01-02T12:38:00+00:00,401882750,esp.1,SP1,2027-01-02T13:00:00+00:00,Rayo Vallecano,Atlético Madrid,Rayo Vallecano,4-3-3,Iván Balliu,158151,D,remplacant,espn
+2027-01-02T12:38:00+00:00,401882750,esp.1,SP1,2027-01-02T13:00:00+00:00,Rayo Vallecano,Atlético Madrid,Rayo Vallecano,4-3-3,Daniel Cárdenas,192893,G,remplacant,espn
+2027-01-02T12:38:00+00:00,401882750,esp.1,SP1,2027-01-02T13:00:00+00:00,Rayo Vallecano,Atlético Madrid,Rayo Vallecano,4-3-3,Pedro Díaz,264078,M,remplacant,espn
+2027-01-02T12:38:00+00:00,401882750,esp.1,SP1,2027-01-02T13:00:00+00:00,Rayo Vallecano,Atlético Madrid,Rayo Vallecano,4-3-3,Randy Nteka,276847,M,remplacant,espn
+2027-01-02T12:38:00+00:00,401882750,esp.1,SP1,2027-01-02T13:00:00+00:00,Rayo Vallecano,Atlético Madrid,Rayo Vallecano,4-3-3,Gnangoro Bouare Samake,3115984,M,remplacant,espn
+2027-01-02T12:38:00+00:00,401882750,esp.1,SP1,2027-01-02T13:00:00+00:00,Rayo Vallecano,Atlético Madrid,Rayo Vallecano,4-3-3,Rayane Belaid,377843,F,remplacant,espn
+2027-01-02T12:38:00+00:00,401882750,esp.1,SP1,2027-01-02T13:00:00+00:00,Rayo Vallecano,Atlético Madrid,Rayo Vallecano,4-3-3,Pelayo Fernández,386579,D,remplacant,espn
+2027-01-02T12:38:00+00:00,401882750,esp.1,SP1,2027-01-02T13:00:00+00:00,Rayo Vallecano,Atlético Madrid,Rayo Vallecano,4-3-3,Alexandre Alemão,313024,F,remplacant,espn
+2027-01-02T12:38:00+00:00,401882750,esp.1,SP1,2027-01-02T13:00:00+00:00,Rayo Vallecano,Atlético Madrid,Atlético Madrid,4-4-2,Jan Oblak,149622,G,titulaire,espn
+2027-01-02T12:38:00+00:00,401882750,esp.1,SP1,2027-01-02T13:00:00+00:00,Rayo Vallecano,Atlético Madrid,Atlético Madrid,4-4-2,Alejandro Grimaldo,166396,D,titulaire,espn
+2027-01-02T12:38:00+00:00,401882750,esp.1,SP1,2027-01-02T13:00:00+00:00,Rayo Vallecano,Atlético Madrid,Atlético Madrid,4-4-2,Marcos Llorente,206474,D,titulaire,espn
+2027-01-02T12:38:00+00:00,401882750,esp.1,SP1,2027-01-02T13:00:00+00:00,Rayo Vallecano,Atlético Madrid,Atlético Madrid,4-4-2,Marc Pubill,332613,D,titulaire,espn
+2027-01-02T12:38:00+00:00,401882750,esp.1,SP1,2027-01-02T13:00:00+00:00,Rayo Vallecano,Atlético Madrid,Atlético Madrid,4-4-2,Cristian Romero,96970,D,titulaire,espn
+2027-01-02T12:38:00+00:00,401882750,esp.1,SP1,2027-01-02T13:00:00+00:00,Rayo Vallecano,Atlético Madrid,Atlético Madrid,4-4-2,Johnny Cardoso,290802,M,titulaire,espn
+2027-01-02T12:38:00+00:00,401882750,esp.1,SP1,2027-01-02T13:00:00+00:00,Rayo Vallecano,Atlético Madrid,Atlético Madrid,4-4-2,Koke,140791,M,titulaire,espn
+2027-01-02T12:38:00+00:00,401882750,esp.1,SP1,2027-01-02T13:00:00+00:00,Rayo Vallecano,Atlético Madrid,Atlético Madrid,4-4-2,Giuliano Simeone,323838,M,titulaire,espn
+2027-01-02T12:38:00+00:00,401882750,esp.1,SP1,2027-01-02T13:00:00+00:00,Rayo Vallecano,Atlético Madrid,Atlético Madrid,4-4-2,Pablo Barrios,336634,M,titulaire,espn
+2027-01-02T12:38:00+00:00,401882750,esp.1,SP1,2027-01-02T13:00:00+00:00,Rayo Vallecano,Atlético Madrid,Atlético Madrid,4-4-2,Jonathan David,273499,F,titulaire,espn
+2027-01-02T12:38:00+00:00,401882750,esp.1,SP1,2027-01-02T13:00:00+00:00,Rayo Vallecano,Atlético Madrid,Atlético Madrid,4-4-2,Julián Álvarez,277206,F,titulaire,espn
+2027-01-02T12:38:00+00:00,401882750,esp.1,SP1,2027-01-02T13:00:00+00:00,Rayo Vallecano,Atlético Madrid,Atlético Madrid,4-4-2,Rodrigo Mendoza,74630,M,remplacant,espn
+2027-01-02T12:38:00+00:00,401882750,esp.1,SP1,2027-01-02T13:00:00+00:00,Rayo Vallecano,Atlético Madrid,Atlético Madrid,4-4-2,Jorge Domínguez,354378,D,remplacant,espn
+2027-01-02T12:38:00+00:00,401882750,esp.1,SP1,2027-01-02T13:00:00+00:00,Rayo Vallecano,Atlético Madrid,Atlético Madrid,4-4-2,Obed Vargas,318554,M,remplacant,espn
+2027-01-02T12:38:00+00:00,401882750,esp.1,SP1,2027-01-02T13:00:00+00:00,Rayo Vallecano,Atlético Madrid,Atlético Madrid,4-4-2,Robin Le Normand,214888,D,remplacant,espn
+2027-01-02T12:38:00+00:00,401882750,esp.1,SP1,2027-01-02T13:00:00+00:00,Rayo Vallecano,Atlético Madrid,Atlético Madrid,4-4-2,Arnau Ortiz,328289,F,remplacant,espn
+2027-01-02T12:38:00+00:00,401882750,esp.1,SP1,2027-01-02T13:00:00+00:00,Rayo Vallecano,Atlético Madrid,Atlético Madrid,4-4-2,Salvi Esquivel,405502,G,remplacant,espn
+2027-01-02T12:38:00+00:00,401882750,esp.1,SP1,2027-01-02T13:00:00+00:00,Rayo Vallecano,Atlético Madrid,Atlético Madrid,4-4-2,Daniel Martinez,368593,D,remplacant,espn
+2027-01-02T12:38:00+00:00,401882750,esp.1,SP1,2027-01-02T13:00:00+00:00,Rayo Vallecano,Atlético Madrid,Atlético Madrid,4-4-2,Lee Kang-In,274197,M,remplacant,espn
+2027-01-02T12:38:00+00:00,401882750,esp.1,SP1,2027-01-02T13:00:00+00:00,Rayo Vallecano,Atlético Madrid,Atlético Madrid,4-4-2,Dávid Hancko,257786,D,remplacant,espn
+2027-01-02T12:38:00+00:00,401882750,esp.1,SP1,2027-01-02T13:00:00+00:00,Rayo Vallecano,Atlético Madrid,Atlético Madrid,4-4-2,Jorge Castillo,184757,D,remplacant,espn
+2027-01-02T12:38:00+00:00,401882750,esp.1,SP1,2027-01-02T13:00:00+00:00,Rayo Vallecano,Atlético Madrid,Atlético Madrid,4-4-2,Juan Musso,177927,G,remplacant,espn
+2027-01-02T12:38:00+00:00,401883077,esp.2,SP2,2027-01-02T13:00:00+00:00,Eibar,Real Sociedad II,Eibar,4-2-3-1,Jon Mikel Magunagoitia,290751,G,titulaire,espn
+2027-01-02T12:38:00+00:00,401883077,esp.2,SP2,2027-01-02T13:00:00+00:00,Eibar,Real Sociedad II,Eibar,4-2-3-1,Anaitz Arbilla,150806,CD-L,titulaire,espn
+2027-01-02T12:38:00+00:00,401883077,esp.2,SP2,2027-01-02T13:00:00+00:00,Eibar,Real Sociedad II,Eibar,4-2-3-1,Unai Elgezabel,231214,CD-R,titulaire,espn
+2027-01-02T12:38:00+00:00,401883077,esp.2,SP2,2027-01-02T13:00:00+00:00,Eibar,Real Sociedad II,Eibar,4-2-3-1,Juan Bernat,164194,LB,titulaire,espn
+2027-01-02T12:38:00+00:00,401883077,esp.2,SP2,2027-01-02T13:00:00+00:00,Eibar,Real Sociedad II,Eibar,4-2-3-1,Álvaro Rodríguez Pérez,251661,RB,titulaire,espn
+2027-01-02T12:38:00+00:00,401883077,esp.2,SP2,2027-01-02T13:00:00+00:00,Eibar,Real Sociedad II,Eibar,4-2-3-1,Jon Magunacelaya,325010,AM,titulaire,espn
+2027-01-02T12:38:00+00:00,401883077,esp.2,SP2,2027-01-02T13:00:00+00:00,Eibar,Real Sociedad II,Eibar,4-2-3-1,Ander Madariaga,367721,LM,titulaire,espn
+2027-01-02T12:38:00+00:00,401883077,esp.2,SP2,2027-01-02T13:00:00+00:00,Eibar,Real Sociedad II,Eibar,4-2-3-1,Aleix Garrido,361257,RM,titulaire,espn
+2027-01-02T12:38:00+00:00,401883077,esp.2,SP2,2027-01-02T13:00:00+00:00,Eibar,Real Sociedad II,Eibar,4-2-3-1,Jon Bautista,234335,F,titulaire,espn
+2027-01-02T12:38:00+00:00,401883077,esp.2,SP2,2027-01-02T13:00:00+00:00,Eibar,Real Sociedad II,Eibar,4-2-3-1,Iván Gil,331283,AM-L,titulaire,espn
+2027-01-02T12:38:00+00:00,401883077,esp.2,SP2,2027-01-02T13:00:00+00:00,Eibar,Real Sociedad II,Eibar,4-2-3-1,Jon Guruzeta,376033,AM-R,titulaire,espn
+2027-01-02T12:38:00+00:00,401883077,esp.2,SP2,2027-01-02T13:00:00+00:00,Eibar,Real Sociedad II,Eibar,4-2-3-1,Joseba Bermejo Mager,3132587,G,remplacant,espn
+2027-01-02T12:38:00+00:00,401883077,esp.2,SP2,2027-01-02T13:00:00+00:00,Eibar,Real Sociedad II,Eibar,4-2-3-1,Arana,354555,D,remplacant,espn
+2027-01-02T12:38:00+00:00,401883077,esp.2,SP2,2027-01-02T13:00:00+00:00,Eibar,Real Sociedad II,Eibar,4-2-3-1,Lander Olaetxea,224587,M,remplacant,espn
+2027-01-02T12:38:00+00:00,401883077,esp.2,SP2,2027-01-02T13:00:00+00:00,Eibar,Real Sociedad II,Eibar,4-2-3-1,Elijah Gift,418212,F,remplacant,espn
+2027-01-02T12:38:00+00:00,401883077,esp.2,SP2,2027-01-02T13:00:00+00:00,Eibar,Real Sociedad II,Eibar,4-2-3-1,Imanol García de Albéniz,320987,D,remplacant,espn
+2027-01-02T12:38:00+00:00,401883077,esp.2,SP2,2027-01-02T13:00:00+00:00,Eibar,Real Sociedad II,Eibar,4-2-3-1,Peru Nolaskoain,271822,M,remplacant,espn
+2027-01-02T12:38:00+00:00,401883077,esp.2,SP2,2027-01-02T13:00:00+00:00,Eibar,Real Sociedad II,Eibar,4-2-3-1,Oier Llorente,395603,D,remplacant,espn
+2027-01-02T12:38:00+00:00,401883077,esp.2,SP2,2027-01-02T13:00:00+00:00,Eibar,Real Sociedad II,Eibar,4-2-3-1,Eric Pérez,385027,F,remplacant,espn
+2027-01-02T12:38:00+00:00,401883077,esp.2,SP2,2027-01-02T13:00:00+00:00,Eibar,Real Sociedad II,Eibar,4-2-3-1,Jair Amador Silos,238894,D,remplacant,espn
+2027-01-02T12:38:00+00:00,401883077,esp.2,SP2,2027-01-02T13:00:00+00:00,Eibar,Real Sociedad II,Eibar,4-2-3-1,Javier Martón,324351,F,remplacant,espn
+2027-01-02T12:38:00+00:00,401883077,esp.2,SP2,2027-01-02T13:00:00+00:00,Eibar,Real Sociedad II,Eibar,4-2-3-1,Pejiño,270597,F,remplacant,espn
+2027-01-02T12:38:00+00:00,401883077,esp.2,SP2,2027-01-02T13:00:00+00:00,Eibar,Real Sociedad II,Eibar,4-2-3-1,Sergio Cubero,300512,D,remplacant,espn
+2027-01-02T12:38:00+00:00,401883077,esp.2,SP2,2027-01-02T13:00:00+00:00,Eibar,Real Sociedad II,Real Sociedad II,4-4-2,Lander Olasagasti,406381,G,titulaire,espn
+2027-01-02T12:38:00+00:00,401883077,esp.2,SP2,2027-01-02T13:00:00+00:00,Eibar,Real Sociedad II,Real Sociedad II,4-4-2,Kazunari Kita,360178,CD-L,titulaire,espn
+2027-01-02T12:38:00+00:00,401883077,esp.2,SP2,2027-01-02T13:00:00+00:00,Eibar,Real Sociedad II,Real Sociedad II,4-4-2,Luken Beitia,396607,CD-R,titulaire,espn
+2027-01-02T12:38:00+00:00,401883077,esp.2,SP2,2027-01-02T13:00:00+00:00,Eibar,Real Sociedad II,Real Sociedad II,4-4-2,Jon Balda,396608,LB,titulaire,espn
+2027-01-02T12:38:00+00:00,401883077,esp.2,SP2,2027-01-02T13:00:00+00:00,Eibar,Real Sociedad II,Real Sociedad II,4-4-2,Iñaki Rupérez,379457,RB,titulaire,espn
+2027-01-02T12:38:00+00:00,401883077,esp.2,SP2,2027-01-02T13:00:00+00:00,Eibar,Real Sociedad II,Real Sociedad II,4-4-2,Alex Marchal,396613,CM-L,titulaire,espn
+2027-01-02T12:38:00+00:00,401883077,esp.2,SP2,2027-01-02T13:00:00+00:00,Eibar,Real Sociedad II,Real Sociedad II,4-4-2,Tomás Carbonell,406396,CM-R,titulaire,espn
+2027-01-02T12:38:00+00:00,401883077,esp.2,SP2,2027-01-02T13:00:00+00:00,Eibar,Real Sociedad II,Real Sociedad II,4-4-2,Gorka Gorosabel,406389,LM,titulaire,espn
+2027-01-02T12:38:00+00:00,401883077,esp.2,SP2,2027-01-02T13:00:00+00:00,Eibar,Real Sociedad II,Real Sociedad II,4-4-2,Andrews Adjabeng,418089,RM,titulaire,espn
+2027-01-02T12:38:00+00:00,401883077,esp.2,SP2,2027-01-02T13:00:00+00:00,Eibar,Real Sociedad II,Real Sociedad II,4-4-2,Arkaitz Mariezkurrena,396610,CF-L,titulaire,espn
+2027-01-02T12:38:00+00:00,401883077,esp.2,SP2,2027-01-02T13:00:00+00:00,Eibar,Real Sociedad II,Real Sociedad II,4-4-2,Javier Soroeta,406384,CF-R,titulaire,espn
+2027-01-02T12:38:00+00:00,401883077,esp.2,SP2,2027-01-02T13:00:00+00:00,Eibar,Real Sociedad II,Real Sociedad II,4-4-2,Joan Oleaga,411582,M,remplacant,espn
+2027-01-02T12:38:00+00:00,401883077,esp.2,SP2,2027-01-02T13:00:00+00:00,Eibar,Real Sociedad II,Real Sociedad II,4-4-2,Lander Astiazarán,406390,F,remplacant,espn
+2027-01-02T12:38:00+00:00,401883077,esp.2,SP2,2027-01-02T13:00:00+00:00,Eibar,Real Sociedad II,Real Sociedad II,4-4-2,Iker Ropero,406380,D,remplacant,espn
+2027-01-02T12:38:00+00:00,401883077,esp.2,SP2,2027-01-02T13:00:00+00:00,Eibar,Real Sociedad II,Real Sociedad II,4-4-2,Unax Larrañaga,415441,D,remplacant,espn
+2027-01-02T12:38:00+00:00,401883077,esp.2,SP2,2027-01-02T13:00:00+00:00,Eibar,Real Sociedad II,Real Sociedad II,4-4-2,Unax Agote,406377,D,remplacant,espn
+2027-01-02T12:38:00+00:00,401883077,esp.2,SP2,2027-01-02T13:00:00+00:00,Eibar,Real Sociedad II,Real Sociedad II,4-4-2,Daniel Galilea Tellaeche,3133680,G,remplacant,espn
+2027-01-02T12:38:00+00:00,401883077,esp.2,SP2,2027-01-02T13:00:00+00:00,Eibar,Real Sociedad II,Real Sociedad II,4-4-2,Sydney Osazuwa,378292,F,remplacant,espn
+2027-01-02T12:38:00+00:00,401883077,esp.2,SP2,2027-01-02T13:00:00+00:00,Eibar,Real Sociedad II,Real Sociedad II,4-4-2,Iker Calderon,411583,D,remplacant,espn
+2027-01-02T12:38:00+00:00,401883077,esp.2,SP2,2027-01-02T13:00:00+00:00,Eibar,Real Sociedad II,Real Sociedad II,4-4-2,Jon Garro,406386,D,remplacant,espn
+2027-01-02T12:38:00+00:00,401883077,esp.2,SP2,2027-01-02T13:00:00+00:00,Eibar,Real Sociedad II,Real Sociedad II,4-4-2,Jon Eceizabarrena,406385,M,remplacant,espn
